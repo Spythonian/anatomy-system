@@ -1,0 +1,88 @@
+{
+  "measuredOn": "2026-12-20T10:42:45.794Z",
+  "environment": {
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)",
+    "viewport": [
+      1280,
+      720
+    ],
+    "dpr": 1
+  },
+  "firstSkinReadyMs": 1080,
+  "idleWindowMs": 500,
+  "idleDrawCalls": 0,
+  "skinRotateRoundTripMs": {
+    "samples": [
+      95,
+      134,
+      134,
+      132,
+      134,
+      133,
+      133,
+      134,
+      133,
+      133,
+      134,
+      133
+    ],
+    "median": 133
+  },
+  "initial": {
+    "created": 3,
+    "deleted": 0,
+    "activeBuffers": 3,
+    "draws": 2
+  },
+  "cycles": [
+    {
+      "bones": {
+        "created": 609,
+        "deleted": 3,
+        "activeBuffers": 606,
+        "draws": 562
+      },
+      "returnedSkin": {
+        "created": 612,
+        "deleted": 609,
+        "activeBuffers": 3,
+        "draws": 565
+      }
+    },
+    {
+      "bones": {
+        "created": 1218,
+        "deleted": 612,
+        "activeBuffers": 606,
+        "draws": 1269
+      },
+      "returnedSkin": {
+        "created": 1221,
+        "deleted": 1218,
+        "activeBuffers": 3,
+        "draws": 1272
+      }
+    },
+    {
+      "bones": {
+        "created": 1827,
+        "deleted": 1221,
+        "activeBuffers": 606,
+        "draws": 1676
+      },
+      "returnedSkin": {
+        "created": 1830,
+        "deleted": 1827,
+        "activeBuffers": 3,
+        "draws": 1678
+      }
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Browser automation on this Mac only; not GPU frame time, physical touch or target-device certification.",
+    "Rotation duration includes automation, browser scheduling and two animation frames.",
+    "Buffer counts track WebGL buffer creation/deletion; driver allocations, textures and decoder/JS memory are excluded."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "acquiredOn": "2026-12-20T10:36:06.349007+00:00",
+  "sourceTree": "f1a3a63f110e27ff0736047d52d04dba5d3087f9",
+  "status": "Candidate only; creator credit and spatial registration require review. Not integrated.",
+  "records": [
+    {
+      "file": "third-party/hra/lung-candidate/3d-vh-m-lung.glb",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Male/v1.4/3d-vh-m-lung.glb",
+      "bytes": 10941068,
+      "gitBlobSha": "dbbfdaf4cc51ea7d75cb0887b8fa003b8da9c00a",
+      "sha256": "97fcec4753c60d5a968b9d92cdc68fe66a44ab19d85dec843cda3a66d3ab43ab"
+    },
+    {
+      "file": "third-party/hra/lung-candidate/LICENSE",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/LICENSE",
+      "bytes": 18657,
+      "gitBlobSha": "da6ab6cc8f333d7e89a99812866df8f24374d47c",
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "file": "third-party/hra/lung-candidate/README.md",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/README.md",
+      "bytes": 761,
+      "gitBlobSha": "5a61ed12df6eb770a2f0e37b1806911137ddfef8",
+      "sha256": "57519f4cfbb2b12b8bf75654231b28b44802b611e85092b1044701fa640179f6"
+    }
+  ]
+}

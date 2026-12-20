@@ -1,0 +1,53 @@
+{
+  "cause": "The retained PART-OF skeletal-system membership includes FJ1282, but both official archives identify it as an eye chamber. Cross-archive selection is not the demonstrated cause. This membership is unsuitable for an exclusive bone layer; upstream intent remains unresolved.",
+  "collision": {
+    "isa": {
+      "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ1282.obj",
+      "sourceEntry": "isa_BP3D_4.0_obj_99/FJ1282.obj",
+      "sourceMeshId": "FJ1282",
+      "tree": "isa",
+      "sourceSha256": "0a22879a72f0b5929bcb901243891ecc55cbe2c101f70d66475a8ba7edbdd80e",
+      "bytes": 187268,
+      "header": {
+        "Please refer to the following page for license information": "",
+        "https": "//dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+        "Compatibility version": "4.0",
+        "File ID": "FJ1282",
+        "Representation ID": "BP6493",
+        "Build-up logic": "FMA 3.0 is_a",
+        "Concept ID": "FMA58082",
+        "English name": "Anterior chamber of left eyeball",
+        "Bounds(mm)": "(23.405200,-165.204300,1511.406900)-(36.161300,-161.457500,1524.167000)",
+        "Volume(cm3)": "0.209000"
+      }
+    },
+    "partof": {
+      "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ1282.obj",
+      "sourceEntry": "partof_BP3D_4.0_obj_99/FJ1282.obj",
+      "sourceMeshId": "FJ1282",
+      "tree": "partof",
+      "sourceSha256": "8db9f3a0c600ac3f6501cfdf8a073f725789442c7fb5f73244e2f002dbe83d15",
+      "bytes": 187271,
+      "header": {
+        "Please refer to the following page for license information": "",
+        "https": "//dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+        "Compatibility version": "4.0",
+        "File ID": "FJ1282",
+        "Representation ID": "BP7121",
+        "Build-up logic": "FMA 3.0 part_of",
+        "Concept ID": "FMA58082",
+        "English name": "Anterior chamber of left eyeball",
+        "Bounds(mm)": "(23.405200,-165.204300,1511.406900)-(36.161300,-161.457500,1524.167000)",
+        "Volume(cm3)": "0.209000"
+      }
+    }
+  },
+  "sameBytes": false,
+  "rawTablesModified": false,
+  "correction": "Use (archive SHA-256, tree, element ID) as the mesh identity; resolve table memberships only inside the matching namespace; retain FMA concept IDs separately.",
+  "quarantinedGroup": {
+    "tree": "partof",
+    "conceptId": "FMA23881",
+    "reason": "contains eye-chamber membership; do not assemble as a skeleton"
+  }
+}

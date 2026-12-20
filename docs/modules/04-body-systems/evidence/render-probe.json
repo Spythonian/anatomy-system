@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-20",
+  "environment": "Local Chromium development browser; idle skin-only systems preview",
+  "idleSampleDurationMs": 500,
+  "idleWebGLDrawCalls": 0,
+  "drawCallsObservedAfterRotateLeft": 1,
+  "webGLMethodsRestored": true,
+  "physicalDevicePerformanceAcceptance": "pending",
+  "limitations": "Single-view draw-count observation, not FPS, sustained rendering, GPU-memory or whole-library performance certification"
+}

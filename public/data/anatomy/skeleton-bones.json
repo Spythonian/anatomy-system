@@ -1,0 +1,6443 @@
+{
+  "version": 1,
+  "assetId": "skeleton-bones",
+  "modelUrl": "/models/bodyparts3d/skeleton-bones.glb",
+  "records": [
+    {
+      "id": "bp3d:FMA52749",
+      "name": "Hyoid bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA16586",
+      "name": "Right hip bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA10037",
+      "name": "Tenth thoracic vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA10059",
+      "name": "Eleventh thoracic vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA10081",
+      "name": "Twelfth thoracic vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA13072",
+      "name": "First lumbar vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA9165",
+      "name": "First thoracic vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA13073",
+      "name": "Second lumbar vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA9187",
+      "name": "Second thoracic vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA12521",
+      "name": "Third cervical vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA13074",
+      "name": "Third lumbar vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA9209",
+      "name": "Third thoracic vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA12522",
+      "name": "Fourth cervical vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA13075",
+      "name": "Fourth lumbar vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA9248",
+      "name": "Fourth thoracic vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA12523",
+      "name": "Fifth cervical vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA13076",
+      "name": "Fifth lumbar vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA9922",
+      "name": "Fifth thoracic vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA12524",
+      "name": "Sixth cervical vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA9945",
+      "name": "Sixth thoracic vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA12525",
+      "name": "Seventh cervical vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA9968",
+      "name": "Seventh thoracic vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA9991",
+      "name": "Eighth thoracic vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA10014",
+      "name": "Ninth thoracic vertebra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA12519",
+      "name": "Atlas",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA12520",
+      "name": "Axis",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32653",
+      "name": "Distal phalanx of left second toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32655",
+      "name": "Distal phalanx of left third toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32657",
+      "name": "Distal phalanx of left fourth toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32651",
+      "name": "Distal phalanx of left big toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA23953",
+      "name": "Distal phalanx of left index finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA23959",
+      "name": "Distal phalanx of left little finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32659",
+      "name": "Distal phalanx of left little toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA23955",
+      "name": "Distal phalanx of left middle finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA23957",
+      "name": "Distal phalanx of left ring finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA23951",
+      "name": "Distal phalanx of left thumb",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32652",
+      "name": "Distal phalanx of right second toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32654",
+      "name": "Distal phalanx of right third toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32656",
+      "name": "Distal phalanx of right fourth toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32650",
+      "name": "Distal phalanx of right big toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24460",
+      "name": "Distal phalanx of right index finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24463",
+      "name": "Distal phalanx of right little finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32658",
+      "name": "Distal phalanx of right little toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24461",
+      "name": "Distal phalanx of right middle finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24462",
+      "name": "Distal phalanx of right ring finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24459",
+      "name": "Distal phalanx of right thumb",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA52740",
+      "name": "Ethmoid",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA52734",
+      "name": "Frontal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8472",
+      "name": "Left tenth rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8532",
+      "name": "Left eleventh rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8534",
+      "name": "Left twelfth rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA7987",
+      "name": "Left first rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8012",
+      "name": "Left second rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8039",
+      "name": "Left third rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8148",
+      "name": "Left fourth rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8093",
+      "name": "Left fifth rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8202",
+      "name": "Left sixth rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8256",
+      "name": "Left seventh rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8310",
+      "name": "Left eighth rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8391",
+      "name": "Left ninth rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA13323",
+      "name": "Left clavicle",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24465",
+      "name": "Left first metacarpal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24508",
+      "name": "Left first metatarsal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24467",
+      "name": "Left second metacarpal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24510",
+      "name": "Left second metatarsal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24469",
+      "name": "Left third metacarpal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24512",
+      "name": "Left third metatarsal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24471",
+      "name": "Left fourth metacarpal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24514",
+      "name": "Left fourth metatarsal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24473",
+      "name": "Left fifth metacarpal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24516",
+      "name": "Left fifth metatarsal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24498",
+      "name": "Left calcaneus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24447",
+      "name": "Left capitate",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24529",
+      "name": "Left cuboid bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24475",
+      "name": "Left femur",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24481",
+      "name": "Left fibula",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24449",
+      "name": "Left hamate",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA23131",
+      "name": "Left humerus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA54738",
+      "name": "Left inferior nasal concha",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24524",
+      "name": "Left intermediate cuneiform bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA53646",
+      "name": "Left lacrimal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA45098",
+      "name": "Sesamoid bone of left foot",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24526",
+      "name": "Left lateral cuneiform bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24438",
+      "name": "Left lunate",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA53650",
+      "name": "Left maxilla",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24522",
+      "name": "Left medial cuneiform bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA53648",
+      "name": "Left nasal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA53656",
+      "name": "Left palatine bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA52789",
+      "name": "Left parietal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24487",
+      "name": "Left patella",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24442",
+      "name": "Left pisiform",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA23465",
+      "name": "Left radius",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24436",
+      "name": "Left scaphoid",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA13396",
+      "name": "Left scapula",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24483",
+      "name": "Left talus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA52739",
+      "name": "Left temporal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24478",
+      "name": "Left tibia",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24444",
+      "name": "Left trapezium",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24445",
+      "name": "Left trapezoid",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24440",
+      "name": "Left triquetral",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA23468",
+      "name": "Left ulna",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA52893",
+      "name": "Left zygomatic bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA16587",
+      "name": "Left hip bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA52748",
+      "name": "Mandible",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA23942",
+      "name": "Middle phalanx of left ring finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24457",
+      "name": "Middle phalanx of right ring finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32643",
+      "name": "Middle phalanx of left second toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32645",
+      "name": "Middle phalanx of left third toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32647",
+      "name": "Middle phalanx of left fourth toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA23938",
+      "name": "Middle phalanx of left index finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA23944",
+      "name": "Middle phalanx of left little finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA230988",
+      "name": "Middle phalanx of left little toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA23940",
+      "name": "Middle phalanx of left middle finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32642",
+      "name": "Middle phalanx of right second toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32644",
+      "name": "Middle phalanx of right third toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32646",
+      "name": "Middle phalanx of right fourth toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24455",
+      "name": "Middle phalanx of right index finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24458",
+      "name": "Middle phalanx of right little finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA230986",
+      "name": "Middle phalanx of right little toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24456",
+      "name": "Middle phalanx of right middle finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24501",
+      "name": "Navicular bone of left foot",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24500",
+      "name": "Navicular bone of right foot",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA52735",
+      "name": "Occipital bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA43253",
+      "name": "Proximal phalanx of right big toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32637",
+      "name": "Proximal phalanx of left third toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32639",
+      "name": "Proximal phalanx of left fourth toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA71915",
+      "name": "Proximal phalanx of left index finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA66791",
+      "name": "Proximal phalanx of left little finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32641",
+      "name": "Proximal phalanx of left little toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA71908",
+      "name": "Proximal phalanx of left middle finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA71916",
+      "name": "Proximal phalanx of left ring finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA65470",
+      "name": "Proximal phalanx of left thumb",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32634",
+      "name": "Proximal phalanx of right second toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32636",
+      "name": "Proximal phalanx of right third toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32638",
+      "name": "Proximal phalanx of right fourth toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24451",
+      "name": "Proximal phalanx of right index finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24454",
+      "name": "Proximal phalanx of right little finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32640",
+      "name": "Proximal phalanx of right little toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24452",
+      "name": "Proximal phalanx of right middle finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24453",
+      "name": "Proximal phalanx of right ring finger",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24450",
+      "name": "Proximal phalanx of right thumb",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA32635",
+      "name": "Proximal phalanx of left second toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA43254",
+      "name": "Proximal phalanx of left big toe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8445",
+      "name": "Right tenth rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8531",
+      "name": "Right eleventh rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8533",
+      "name": "Right twelfth rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA7857",
+      "name": "Right first rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA7882",
+      "name": "Right second rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA7909",
+      "name": "Right third rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA7957",
+      "name": "Right fourth rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8066",
+      "name": "Right fifth rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8175",
+      "name": "Right sixth rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8229",
+      "name": "Right seventh rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8283",
+      "name": "Right eighth rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8364",
+      "name": "Right ninth rib",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA23464",
+      "name": "Right radius",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24464",
+      "name": "Right first metacarpal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24507",
+      "name": "Right first metatarsal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24466",
+      "name": "Right second metacarpal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24509",
+      "name": "Right second metatarsal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24468",
+      "name": "Right third metacarpal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24511",
+      "name": "Right third metatarsal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24470",
+      "name": "Right fourth metacarpal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24513",
+      "name": "Right fourth metatarsal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24472",
+      "name": "Right fifth metacarpal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24515",
+      "name": "Right fifth metatarsal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24497",
+      "name": "Right calcaneus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24446",
+      "name": "Right capitate",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA13322",
+      "name": "Right clavicle",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24528",
+      "name": "Right cuboid bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24474",
+      "name": "Right femur",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24480",
+      "name": "Right fibula",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24448",
+      "name": "Right hamate",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA23130",
+      "name": "Right humerus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA54737",
+      "name": "Right inferior nasal concha",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24523",
+      "name": "Right intermediate cuneiform bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA53645",
+      "name": "Right lacrimal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA45097",
+      "name": "Sesamoid bone of right foot",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24525",
+      "name": "Right lateral cuneiform bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24437",
+      "name": "Right lunate",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA53649",
+      "name": "Right maxilla",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24521",
+      "name": "Right medial cuneiform bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA53647",
+      "name": "Right nasal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA53655",
+      "name": "Right palatine bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA52788",
+      "name": "Right parietal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24486",
+      "name": "Right patella",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24441",
+      "name": "Right pisiform",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24435",
+      "name": "Right scaphoid",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA13395",
+      "name": "Right scapula",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24482",
+      "name": "Right talus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA52738",
+      "name": "Right temporal bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24477",
+      "name": "Right tibia",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24443",
+      "name": "Right trapezium",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA23725",
+      "name": "Right trapezoid",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA24439",
+      "name": "Right triquetral",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA23467",
+      "name": "Right ulna",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA52892",
+      "name": "Right zygomatic bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA16202",
+      "name": "Sacrum",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA52736",
+      "name": "Sphenoid bone",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA9710",
+      "name": "Vomer",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    }
+  ],
+  "bindings": [
+    {
+      "meshId": "isa:FJ2772",
+      "nodeName": "isa:FJ2772__Hyoid bone",
+      "recordId": "bp3d:FMA52749",
+      "sourceMeshId": "FJ2772",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA52749",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3152",
+      "nodeName": "isa:FJ3152__Right hip bone",
+      "recordId": "bp3d:FMA16586",
+      "sourceMeshId": "FJ3152",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA16586",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3154",
+      "nodeName": "isa:FJ3154__Tenth thoracic vertebra",
+      "recordId": "bp3d:FMA10037",
+      "sourceMeshId": "FJ3154",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA10037",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3155",
+      "nodeName": "isa:FJ3155__Eleventh thoracic vertebra",
+      "recordId": "bp3d:FMA10059",
+      "sourceMeshId": "FJ3155",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA10059",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3156",
+      "nodeName": "isa:FJ3156__Twelfth thoracic vertebra",
+      "recordId": "bp3d:FMA10081",
+      "sourceMeshId": "FJ3156",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA10081",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3157",
+      "nodeName": "isa:FJ3157__First lumbar vertebra",
+      "recordId": "bp3d:FMA13072",
+      "sourceMeshId": "FJ3157",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA13072",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3158",
+      "nodeName": "isa:FJ3158__First thoracic vertebra",
+      "recordId": "bp3d:FMA9165",
+      "sourceMeshId": "FJ3158",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA9165",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3159",
+      "nodeName": "isa:FJ3159__Second lumbar vertebra",
+      "recordId": "bp3d:FMA13073",
+      "sourceMeshId": "FJ3159",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA13073",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3160",
+      "nodeName": "isa:FJ3160__Second thoracic vertebra",
+      "recordId": "bp3d:FMA9187",
+      "sourceMeshId": "FJ3160",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA9187",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3161",
+      "nodeName": "isa:FJ3161__Third cervical vertebra",
+      "recordId": "bp3d:FMA12521",
+      "sourceMeshId": "FJ3161",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA12521",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3162",
+      "nodeName": "isa:FJ3162__Third lumbar vertebra",
+      "recordId": "bp3d:FMA13074",
+      "sourceMeshId": "FJ3162",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA13074",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3163",
+      "nodeName": "isa:FJ3163__Third thoracic vertebra",
+      "recordId": "bp3d:FMA9209",
+      "sourceMeshId": "FJ3163",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA9209",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3164",
+      "nodeName": "isa:FJ3164__Fourth cervical vertebra",
+      "recordId": "bp3d:FMA12522",
+      "sourceMeshId": "FJ3164",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA12522",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3165",
+      "nodeName": "isa:FJ3165__Fourth lumbar vertebra",
+      "recordId": "bp3d:FMA13075",
+      "sourceMeshId": "FJ3165",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA13075",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3166",
+      "nodeName": "isa:FJ3166__Fourth thoracic vertebra",
+      "recordId": "bp3d:FMA9248",
+      "sourceMeshId": "FJ3166",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA9248",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3167",
+      "nodeName": "isa:FJ3167__Fifth cervical vertebra",
+      "recordId": "bp3d:FMA12523",
+      "sourceMeshId": "FJ3167",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA12523",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3168",
+      "nodeName": "isa:FJ3168__Fifth lumbar vertebra",
+      "recordId": "bp3d:FMA13076",
+      "sourceMeshId": "FJ3168",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA13076",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3169",
+      "nodeName": "isa:FJ3169__Fifth thoracic vertebra",
+      "recordId": "bp3d:FMA9922",
+      "sourceMeshId": "FJ3169",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA9922",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3170",
+      "nodeName": "isa:FJ3170__Sixth cervical vertebra",
+      "recordId": "bp3d:FMA12524",
+      "sourceMeshId": "FJ3170",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA12524",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3171",
+      "nodeName": "isa:FJ3171__Sixth thoracic vertebra",
+      "recordId": "bp3d:FMA9945",
+      "sourceMeshId": "FJ3171",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA9945",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3172",
+      "nodeName": "isa:FJ3172__Seventh cervical vertebra",
+      "recordId": "bp3d:FMA12525",
+      "sourceMeshId": "FJ3172",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA12525",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3173",
+      "nodeName": "isa:FJ3173__Seventh thoracic vertebra",
+      "recordId": "bp3d:FMA9968",
+      "sourceMeshId": "FJ3173",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA9968",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3174",
+      "nodeName": "isa:FJ3174__Eighth thoracic vertebra",
+      "recordId": "bp3d:FMA9991",
+      "sourceMeshId": "FJ3174",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA9991",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3175",
+      "nodeName": "isa:FJ3175__Ninth thoracic vertebra",
+      "recordId": "bp3d:FMA10014",
+      "sourceMeshId": "FJ3175",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA10014",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3176",
+      "nodeName": "isa:FJ3176__Atlas",
+      "recordId": "bp3d:FMA12519",
+      "sourceMeshId": "FJ3176",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA12519",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3177",
+      "nodeName": "isa:FJ3177__Axis",
+      "recordId": "bp3d:FMA12520",
+      "sourceMeshId": "FJ3177",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA12520",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3179",
+      "nodeName": "isa:FJ3179__Distal phalanx of left second toe",
+      "recordId": "bp3d:FMA32653",
+      "sourceMeshId": "FJ3179",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32653",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3180",
+      "nodeName": "isa:FJ3180__Distal phalanx of left third toe",
+      "recordId": "bp3d:FMA32655",
+      "sourceMeshId": "FJ3180",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32655",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3181",
+      "nodeName": "isa:FJ3181__Distal phalanx of left fourth toe",
+      "recordId": "bp3d:FMA32657",
+      "sourceMeshId": "FJ3181",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32657",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3182",
+      "nodeName": "isa:FJ3182__Distal phalanx of left big toe",
+      "recordId": "bp3d:FMA32651",
+      "sourceMeshId": "FJ3182",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32651",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3183",
+      "nodeName": "isa:FJ3183__Distal phalanx of left index finger",
+      "recordId": "bp3d:FMA23953",
+      "sourceMeshId": "FJ3183",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA23953",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3184",
+      "nodeName": "isa:FJ3184__Distal phalanx of left little finger",
+      "recordId": "bp3d:FMA23959",
+      "sourceMeshId": "FJ3184",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA23959",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3185",
+      "nodeName": "isa:FJ3185__Distal phalanx of left little toe",
+      "recordId": "bp3d:FMA32659",
+      "sourceMeshId": "FJ3185",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32659",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3186",
+      "nodeName": "isa:FJ3186__Distal phalanx of left middle finger",
+      "recordId": "bp3d:FMA23955",
+      "sourceMeshId": "FJ3186",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA23955",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3187",
+      "nodeName": "isa:FJ3187__Distal phalanx of left ring finger",
+      "recordId": "bp3d:FMA23957",
+      "sourceMeshId": "FJ3187",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA23957",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3188",
+      "nodeName": "isa:FJ3188__Distal phalanx of left thumb",
+      "recordId": "bp3d:FMA23951",
+      "sourceMeshId": "FJ3188",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA23951",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3189",
+      "nodeName": "isa:FJ3189__Distal phalanx of right second toe",
+      "recordId": "bp3d:FMA32652",
+      "sourceMeshId": "FJ3189",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32652",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3190",
+      "nodeName": "isa:FJ3190__Distal phalanx of right third toe",
+      "recordId": "bp3d:FMA32654",
+      "sourceMeshId": "FJ3190",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32654",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3191",
+      "nodeName": "isa:FJ3191__Distal phalanx of right fourth toe",
+      "recordId": "bp3d:FMA32656",
+      "sourceMeshId": "FJ3191",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32656",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3192",
+      "nodeName": "isa:FJ3192__Distal phalanx of right big toe",
+      "recordId": "bp3d:FMA32650",
+      "sourceMeshId": "FJ3192",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32650",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3193",
+      "nodeName": "isa:FJ3193__Distal phalanx of right index finger",
+      "recordId": "bp3d:FMA24460",
+      "sourceMeshId": "FJ3193",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24460",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3194",
+      "nodeName": "isa:FJ3194__Distal phalanx of right little finger",
+      "recordId": "bp3d:FMA24463",
+      "sourceMeshId": "FJ3194",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24463",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3195",
+      "nodeName": "isa:FJ3195__Distal phalanx of right little toe",
+      "recordId": "bp3d:FMA32658",
+      "sourceMeshId": "FJ3195",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32658",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3196",
+      "nodeName": "isa:FJ3196__Distal phalanx of right middle finger",
+      "recordId": "bp3d:FMA24461",
+      "sourceMeshId": "FJ3196",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24461",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3197",
+      "nodeName": "isa:FJ3197__Distal phalanx of right ring finger",
+      "recordId": "bp3d:FMA24462",
+      "sourceMeshId": "FJ3197",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24462",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3198",
+      "nodeName": "isa:FJ3198__Distal phalanx of right thumb",
+      "recordId": "bp3d:FMA24459",
+      "sourceMeshId": "FJ3198",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24459",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3199",
+      "nodeName": "isa:FJ3199__Ethmoid",
+      "recordId": "bp3d:FMA52740",
+      "sourceMeshId": "FJ3199",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA52740",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3200",
+      "nodeName": "isa:FJ3200__Frontal bone",
+      "recordId": "bp3d:FMA52734",
+      "sourceMeshId": "FJ3200",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA52734",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3201",
+      "nodeName": "isa:FJ3201__Hyoid bone",
+      "recordId": "bp3d:FMA52749",
+      "sourceMeshId": "FJ3201",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA52749",
+      "systemIds": [
+        "system:skeletal"
+      ],
+      "aliasOf": "isa:FJ2772"
+    },
+    {
+      "meshId": "isa:FJ3225",
+      "nodeName": "isa:FJ3225__Left tenth rib",
+      "recordId": "bp3d:FMA8472",
+      "sourceMeshId": "FJ3225",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA8472",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3226",
+      "nodeName": "isa:FJ3226__Left eleventh rib",
+      "recordId": "bp3d:FMA8532",
+      "sourceMeshId": "FJ3226",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA8532",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3227",
+      "nodeName": "isa:FJ3227__Left twelfth rib",
+      "recordId": "bp3d:FMA8534",
+      "sourceMeshId": "FJ3227",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA8534",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3228",
+      "nodeName": "isa:FJ3228__Left first rib",
+      "recordId": "bp3d:FMA7987",
+      "sourceMeshId": "FJ3228",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA7987",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3229",
+      "nodeName": "isa:FJ3229__Left second rib",
+      "recordId": "bp3d:FMA8012",
+      "sourceMeshId": "FJ3229",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA8012",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3230",
+      "nodeName": "isa:FJ3230__Left third rib",
+      "recordId": "bp3d:FMA8039",
+      "sourceMeshId": "FJ3230",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA8039",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3231",
+      "nodeName": "isa:FJ3231__Left fourth rib",
+      "recordId": "bp3d:FMA8148",
+      "sourceMeshId": "FJ3231",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA8148",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3232",
+      "nodeName": "isa:FJ3232__Left fifth rib",
+      "recordId": "bp3d:FMA8093",
+      "sourceMeshId": "FJ3232",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA8093",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3233",
+      "nodeName": "isa:FJ3233__Left sixth rib",
+      "recordId": "bp3d:FMA8202",
+      "sourceMeshId": "FJ3233",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA8202",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3234",
+      "nodeName": "isa:FJ3234__Left seventh rib",
+      "recordId": "bp3d:FMA8256",
+      "sourceMeshId": "FJ3234",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA8256",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3235",
+      "nodeName": "isa:FJ3235__Left eighth rib",
+      "recordId": "bp3d:FMA8310",
+      "sourceMeshId": "FJ3235",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA8310",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3236",
+      "nodeName": "isa:FJ3236__Left ninth rib",
+      "recordId": "bp3d:FMA8391",
+      "sourceMeshId": "FJ3236",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA8391",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3237",
+      "nodeName": "isa:FJ3237__Left clavicle",
+      "recordId": "bp3d:FMA13323",
+      "sourceMeshId": "FJ3237",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA13323",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3240",
+      "nodeName": "isa:FJ3240__Left first metacarpal bone",
+      "recordId": "bp3d:FMA24465",
+      "sourceMeshId": "FJ3240",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24465",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3241",
+      "nodeName": "isa:FJ3241__Left first metatarsal bone",
+      "recordId": "bp3d:FMA24508",
+      "sourceMeshId": "FJ3241",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24508",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3243",
+      "nodeName": "isa:FJ3243__Left second metacarpal bone",
+      "recordId": "bp3d:FMA24467",
+      "sourceMeshId": "FJ3243",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24467",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3244",
+      "nodeName": "isa:FJ3244__Left second metatarsal bone",
+      "recordId": "bp3d:FMA24510",
+      "sourceMeshId": "FJ3244",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24510",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3246",
+      "nodeName": "isa:FJ3246__Left third metacarpal bone",
+      "recordId": "bp3d:FMA24469",
+      "sourceMeshId": "FJ3246",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24469",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3247",
+      "nodeName": "isa:FJ3247__Left third metatarsal bone",
+      "recordId": "bp3d:FMA24512",
+      "sourceMeshId": "FJ3247",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24512",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3249",
+      "nodeName": "isa:FJ3249__Left fourth metacarpal bone",
+      "recordId": "bp3d:FMA24471",
+      "sourceMeshId": "FJ3249",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24471",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3250",
+      "nodeName": "isa:FJ3250__Left fourth metatarsal bone",
+      "recordId": "bp3d:FMA24514",
+      "sourceMeshId": "FJ3250",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24514",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3252",
+      "nodeName": "isa:FJ3252__Left fifth metacarpal bone",
+      "recordId": "bp3d:FMA24473",
+      "sourceMeshId": "FJ3252",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24473",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3253",
+      "nodeName": "isa:FJ3253__Left fifth metatarsal bone",
+      "recordId": "bp3d:FMA24516",
+      "sourceMeshId": "FJ3253",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24516",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3256",
+      "nodeName": "isa:FJ3256__Left calcaneus",
+      "recordId": "bp3d:FMA24498",
+      "sourceMeshId": "FJ3256",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24498",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3257",
+      "nodeName": "isa:FJ3257__Left capitate",
+      "recordId": "bp3d:FMA24447",
+      "sourceMeshId": "FJ3257",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24447",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3258",
+      "nodeName": "isa:FJ3258__Left cuboid bone",
+      "recordId": "bp3d:FMA24529",
+      "sourceMeshId": "FJ3258",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24529",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3259",
+      "nodeName": "isa:FJ3259__Left femur",
+      "recordId": "bp3d:FMA24475",
+      "sourceMeshId": "FJ3259",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24475",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3260",
+      "nodeName": "isa:FJ3260__Left fibula",
+      "recordId": "bp3d:FMA24481",
+      "sourceMeshId": "FJ3260",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24481",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3261",
+      "nodeName": "isa:FJ3261__Left hamate",
+      "recordId": "bp3d:FMA24449",
+      "sourceMeshId": "FJ3261",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24449",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3262",
+      "nodeName": "isa:FJ3262__Left humerus",
+      "recordId": "bp3d:FMA23131",
+      "sourceMeshId": "FJ3262",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA23131",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3263",
+      "nodeName": "isa:FJ3263__Left inferior nasal concha",
+      "recordId": "bp3d:FMA54738",
+      "sourceMeshId": "FJ3263",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA54738",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3264",
+      "nodeName": "isa:FJ3264__Left intermediate cuneiform bone",
+      "recordId": "bp3d:FMA24524",
+      "sourceMeshId": "FJ3264",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24524",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3265",
+      "nodeName": "isa:FJ3265__Left lacrimal bone",
+      "recordId": "bp3d:FMA53646",
+      "sourceMeshId": "FJ3265",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA53646",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3266",
+      "nodeName": "isa:FJ3266__Sesamoid bone of left foot",
+      "recordId": "bp3d:FMA45098",
+      "sourceMeshId": "FJ3266",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA45098",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3267",
+      "nodeName": "isa:FJ3267__Left lateral cuneiform bone",
+      "recordId": "bp3d:FMA24526",
+      "sourceMeshId": "FJ3267",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24526",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3268",
+      "nodeName": "isa:FJ3268__Left lunate",
+      "recordId": "bp3d:FMA24438",
+      "sourceMeshId": "FJ3268",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24438",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3269",
+      "nodeName": "isa:FJ3269__Left maxilla",
+      "recordId": "bp3d:FMA53650",
+      "sourceMeshId": "FJ3269",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA53650",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3270",
+      "nodeName": "isa:FJ3270__Sesamoid bone of left foot",
+      "recordId": "bp3d:FMA45098",
+      "sourceMeshId": "FJ3270",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA45098",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3271",
+      "nodeName": "isa:FJ3271__Left medial cuneiform bone",
+      "recordId": "bp3d:FMA24522",
+      "sourceMeshId": "FJ3271",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24522",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3272",
+      "nodeName": "isa:FJ3272__Left nasal bone",
+      "recordId": "bp3d:FMA53648",
+      "sourceMeshId": "FJ3272",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA53648",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3273",
+      "nodeName": "isa:FJ3273__Left palatine bone",
+      "recordId": "bp3d:FMA53656",
+      "sourceMeshId": "FJ3273",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA53656",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3274",
+      "nodeName": "isa:FJ3274__Left parietal bone",
+      "recordId": "bp3d:FMA52789",
+      "sourceMeshId": "FJ3274",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA52789",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3275",
+      "nodeName": "isa:FJ3275__Left patella",
+      "recordId": "bp3d:FMA24487",
+      "sourceMeshId": "FJ3275",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24487",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3276",
+      "nodeName": "isa:FJ3276__Left pisiform",
+      "recordId": "bp3d:FMA24442",
+      "sourceMeshId": "FJ3276",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24442",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3277",
+      "nodeName": "isa:FJ3277__Left radius",
+      "recordId": "bp3d:FMA23465",
+      "sourceMeshId": "FJ3277",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA23465",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3278",
+      "nodeName": "isa:FJ3278__Left scaphoid",
+      "recordId": "bp3d:FMA24436",
+      "sourceMeshId": "FJ3278",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24436",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3279",
+      "nodeName": "isa:FJ3279__Left scapula",
+      "recordId": "bp3d:FMA13396",
+      "sourceMeshId": "FJ3279",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA13396",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3280",
+      "nodeName": "isa:FJ3280__Left talus",
+      "recordId": "bp3d:FMA24483",
+      "sourceMeshId": "FJ3280",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24483",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3281",
+      "nodeName": "isa:FJ3281__Left temporal bone",
+      "recordId": "bp3d:FMA52739",
+      "sourceMeshId": "FJ3281",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA52739",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3282",
+      "nodeName": "isa:FJ3282__Left tibia",
+      "recordId": "bp3d:FMA24478",
+      "sourceMeshId": "FJ3282",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24478",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3283",
+      "nodeName": "isa:FJ3283__Left trapezium",
+      "recordId": "bp3d:FMA24444",
+      "sourceMeshId": "FJ3283",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24444",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3284",
+      "nodeName": "isa:FJ3284__Left trapezoid",
+      "recordId": "bp3d:FMA24445",
+      "sourceMeshId": "FJ3284",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24445",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3285",
+      "nodeName": "isa:FJ3285__Left triquetral",
+      "recordId": "bp3d:FMA24440",
+      "sourceMeshId": "FJ3285",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24440",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3286",
+      "nodeName": "isa:FJ3286__Left ulna",
+      "recordId": "bp3d:FMA23468",
+      "sourceMeshId": "FJ3286",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA23468",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3287",
+      "nodeName": "isa:FJ3287__Left zygomatic bone",
+      "recordId": "bp3d:FMA52893",
+      "sourceMeshId": "FJ3287",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA52893",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3288",
+      "nodeName": "isa:FJ3288__Left hip bone",
+      "recordId": "bp3d:FMA16587",
+      "sourceMeshId": "FJ3288",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA16587",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3289",
+      "nodeName": "isa:FJ3289__Mandible",
+      "recordId": "bp3d:FMA52748",
+      "sourceMeshId": "FJ3289",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA52748",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3291",
+      "nodeName": "isa:FJ3291__Middle phalanx of left ring finger",
+      "recordId": "bp3d:FMA23942",
+      "sourceMeshId": "FJ3291",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA23942",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3292",
+      "nodeName": "isa:FJ3292__Middle phalanx of right ring finger",
+      "recordId": "bp3d:FMA24457",
+      "sourceMeshId": "FJ3292",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24457",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3293",
+      "nodeName": "isa:FJ3293__Middle phalanx of left second toe",
+      "recordId": "bp3d:FMA32643",
+      "sourceMeshId": "FJ3293",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32643",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3294",
+      "nodeName": "isa:FJ3294__Middle phalanx of left third toe",
+      "recordId": "bp3d:FMA32645",
+      "sourceMeshId": "FJ3294",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32645",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3295",
+      "nodeName": "isa:FJ3295__Middle phalanx of left fourth toe",
+      "recordId": "bp3d:FMA32647",
+      "sourceMeshId": "FJ3295",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32647",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3296",
+      "nodeName": "isa:FJ3296__Middle phalanx of left index finger",
+      "recordId": "bp3d:FMA23938",
+      "sourceMeshId": "FJ3296",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA23938",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3297",
+      "nodeName": "isa:FJ3297__Middle phalanx of left little finger",
+      "recordId": "bp3d:FMA23944",
+      "sourceMeshId": "FJ3297",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA23944",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3298",
+      "nodeName": "isa:FJ3298__Middle phalanx of left little toe",
+      "recordId": "bp3d:FMA230988",
+      "sourceMeshId": "FJ3298",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA230988",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3299",
+      "nodeName": "isa:FJ3299__Middle phalanx of left middle finger",
+      "recordId": "bp3d:FMA23940",
+      "sourceMeshId": "FJ3299",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA23940",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3300",
+      "nodeName": "isa:FJ3300__Middle phalanx of right second toe",
+      "recordId": "bp3d:FMA32642",
+      "sourceMeshId": "FJ3300",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32642",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3301",
+      "nodeName": "isa:FJ3301__Middle phalanx of right third toe",
+      "recordId": "bp3d:FMA32644",
+      "sourceMeshId": "FJ3301",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32644",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3302",
+      "nodeName": "isa:FJ3302__Middle phalanx of right fourth toe",
+      "recordId": "bp3d:FMA32646",
+      "sourceMeshId": "FJ3302",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32646",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3303",
+      "nodeName": "isa:FJ3303__Middle phalanx of right index finger",
+      "recordId": "bp3d:FMA24455",
+      "sourceMeshId": "FJ3303",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24455",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3304",
+      "nodeName": "isa:FJ3304__Middle phalanx of right little finger",
+      "recordId": "bp3d:FMA24458",
+      "sourceMeshId": "FJ3304",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24458",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3305",
+      "nodeName": "isa:FJ3305__Middle phalanx of right little toe",
+      "recordId": "bp3d:FMA230986",
+      "sourceMeshId": "FJ3305",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA230986",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3306",
+      "nodeName": "isa:FJ3306__Middle phalanx of right middle finger",
+      "recordId": "bp3d:FMA24456",
+      "sourceMeshId": "FJ3306",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24456",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3307",
+      "nodeName": "isa:FJ3307__Navicular bone of left foot",
+      "recordId": "bp3d:FMA24501",
+      "sourceMeshId": "FJ3307",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24501",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3308",
+      "nodeName": "isa:FJ3308__Navicular bone of right foot",
+      "recordId": "bp3d:FMA24500",
+      "sourceMeshId": "FJ3308",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24500",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3309",
+      "nodeName": "isa:FJ3309__Occipital bone",
+      "recordId": "bp3d:FMA52735",
+      "sourceMeshId": "FJ3309",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA52735",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3310",
+      "nodeName": "isa:FJ3310__Proximal phalanx of right big toe",
+      "recordId": "bp3d:FMA43253",
+      "sourceMeshId": "FJ3310",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA43253",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3311",
+      "nodeName": "isa:FJ3311__Proximal phalanx of left third toe",
+      "recordId": "bp3d:FMA32637",
+      "sourceMeshId": "FJ3311",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32637",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3312",
+      "nodeName": "isa:FJ3312__Proximal phalanx of left fourth toe",
+      "recordId": "bp3d:FMA32639",
+      "sourceMeshId": "FJ3312",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32639",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3313",
+      "nodeName": "isa:FJ3313__Proximal phalanx of left index finger",
+      "recordId": "bp3d:FMA71915",
+      "sourceMeshId": "FJ3313",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA71915",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3314",
+      "nodeName": "isa:FJ3314__Proximal phalanx of left little finger",
+      "recordId": "bp3d:FMA66791",
+      "sourceMeshId": "FJ3314",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA66791",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3315",
+      "nodeName": "isa:FJ3315__Proximal phalanx of left little toe",
+      "recordId": "bp3d:FMA32641",
+      "sourceMeshId": "FJ3315",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32641",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3316",
+      "nodeName": "isa:FJ3316__Proximal phalanx of left middle finger",
+      "recordId": "bp3d:FMA71908",
+      "sourceMeshId": "FJ3316",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA71908",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3317",
+      "nodeName": "isa:FJ3317__Proximal phalanx of left ring finger",
+      "recordId": "bp3d:FMA71916",
+      "sourceMeshId": "FJ3317",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA71916",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3318",
+      "nodeName": "isa:FJ3318__Proximal phalanx of left thumb",
+      "recordId": "bp3d:FMA65470",
+      "sourceMeshId": "FJ3318",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA65470",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3319",
+      "nodeName": "isa:FJ3319__Proximal phalanx of right second toe",
+      "recordId": "bp3d:FMA32634",
+      "sourceMeshId": "FJ3319",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32634",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3320",
+      "nodeName": "isa:FJ3320__Proximal phalanx of right third toe",
+      "recordId": "bp3d:FMA32636",
+      "sourceMeshId": "FJ3320",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32636",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3321",
+      "nodeName": "isa:FJ3321__Proximal phalanx of right fourth toe",
+      "recordId": "bp3d:FMA32638",
+      "sourceMeshId": "FJ3321",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32638",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3322",
+      "nodeName": "isa:FJ3322__Proximal phalanx of right index finger",
+      "recordId": "bp3d:FMA24451",
+      "sourceMeshId": "FJ3322",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24451",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3323",
+      "nodeName": "isa:FJ3323__Proximal phalanx of right little finger",
+      "recordId": "bp3d:FMA24454",
+      "sourceMeshId": "FJ3323",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24454",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3324",
+      "nodeName": "isa:FJ3324__Proximal phalanx of right little toe",
+      "recordId": "bp3d:FMA32640",
+      "sourceMeshId": "FJ3324",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32640",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3325",
+      "nodeName": "isa:FJ3325__Proximal phalanx of right middle finger",
+      "recordId": "bp3d:FMA24452",
+      "sourceMeshId": "FJ3325",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24452",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3326",
+      "nodeName": "isa:FJ3326__Proximal phalanx of right ring finger",
+      "recordId": "bp3d:FMA24453",
+      "sourceMeshId": "FJ3326",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24453",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3327",
+      "nodeName": "isa:FJ3327__Proximal phalanx of right thumb",
+      "recordId": "bp3d:FMA24450",
+      "sourceMeshId": "FJ3327",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24450",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3328",
+      "nodeName": "isa:FJ3328__Proximal phalanx of left second toe",
+      "recordId": "bp3d:FMA32635",
+      "sourceMeshId": "FJ3328",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA32635",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3329",
+      "nodeName": "isa:FJ3329__Proximal phalanx of left big toe",
+      "recordId": "bp3d:FMA43254",
+      "sourceMeshId": "FJ3329",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA43254",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3330",
+      "nodeName": "isa:FJ3330__Right tenth rib",
+      "recordId": "bp3d:FMA8445",
+      "sourceMeshId": "FJ3330",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA8445",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3331",
+      "nodeName": "isa:FJ3331__Right eleventh rib",
+      "recordId": "bp3d:FMA8531",
+      "sourceMeshId": "FJ3331",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA8531",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3332",
+      "nodeName": "isa:FJ3332__Right twelfth rib",
+      "recordId": "bp3d:FMA8533",
+      "sourceMeshId": "FJ3332",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA8533",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3334",
+      "nodeName": "isa:FJ3334__Right first rib",
+      "recordId": "bp3d:FMA7857",
+      "sourceMeshId": "FJ3334",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA7857",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3336",
+      "nodeName": "isa:FJ3336__Right second rib",
+      "recordId": "bp3d:FMA7882",
+      "sourceMeshId": "FJ3336",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA7882",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3338",
+      "nodeName": "isa:FJ3338__Right third rib",
+      "recordId": "bp3d:FMA7909",
+      "sourceMeshId": "FJ3338",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA7909",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3340",
+      "nodeName": "isa:FJ3340__Right fourth rib",
+      "recordId": "bp3d:FMA7957",
+      "sourceMeshId": "FJ3340",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA7957",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3342",
+      "nodeName": "isa:FJ3342__Right fifth rib",
+      "recordId": "bp3d:FMA8066",
+      "sourceMeshId": "FJ3342",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA8066",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3344",
+      "nodeName": "isa:FJ3344__Right sixth rib",
+      "recordId": "bp3d:FMA8175",
+      "sourceMeshId": "FJ3344",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA8175",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3346",
+      "nodeName": "isa:FJ3346__Right seventh rib",
+      "recordId": "bp3d:FMA8229",
+      "sourceMeshId": "FJ3346",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA8229",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3347",
+      "nodeName": "isa:FJ3347__Right eighth rib",
+      "recordId": "bp3d:FMA8283",
+      "sourceMeshId": "FJ3347",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA8283",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3348",
+      "nodeName": "isa:FJ3348__Right ninth rib",
+      "recordId": "bp3d:FMA8364",
+      "sourceMeshId": "FJ3348",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA8364",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3349",
+      "nodeName": "isa:FJ3349__Right radius",
+      "recordId": "bp3d:FMA23464",
+      "sourceMeshId": "FJ3349",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA23464",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3350",
+      "nodeName": "isa:FJ3350__Right first metacarpal bone",
+      "recordId": "bp3d:FMA24464",
+      "sourceMeshId": "FJ3350",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24464",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3351",
+      "nodeName": "isa:FJ3351__Right first metatarsal bone",
+      "recordId": "bp3d:FMA24507",
+      "sourceMeshId": "FJ3351",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24507",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3352",
+      "nodeName": "isa:FJ3352__Right second metacarpal bone",
+      "recordId": "bp3d:FMA24466",
+      "sourceMeshId": "FJ3352",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24466",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3353",
+      "nodeName": "isa:FJ3353__Right second metatarsal bone",
+      "recordId": "bp3d:FMA24509",
+      "sourceMeshId": "FJ3353",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24509",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3354",
+      "nodeName": "isa:FJ3354__Right third metacarpal bone",
+      "recordId": "bp3d:FMA24468",
+      "sourceMeshId": "FJ3354",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24468",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3355",
+      "nodeName": "isa:FJ3355__Right third metatarsal bone",
+      "recordId": "bp3d:FMA24511",
+      "sourceMeshId": "FJ3355",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24511",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3356",
+      "nodeName": "isa:FJ3356__Right fourth metacarpal bone",
+      "recordId": "bp3d:FMA24470",
+      "sourceMeshId": "FJ3356",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24470",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3357",
+      "nodeName": "isa:FJ3357__Right fourth metatarsal bone",
+      "recordId": "bp3d:FMA24513",
+      "sourceMeshId": "FJ3357",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24513",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3358",
+      "nodeName": "isa:FJ3358__Right fifth metacarpal bone",
+      "recordId": "bp3d:FMA24472",
+      "sourceMeshId": "FJ3358",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24472",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3359",
+      "nodeName": "isa:FJ3359__Right fifth metatarsal bone",
+      "recordId": "bp3d:FMA24515",
+      "sourceMeshId": "FJ3359",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24515",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3360",
+      "nodeName": "isa:FJ3360__Right calcaneus",
+      "recordId": "bp3d:FMA24497",
+      "sourceMeshId": "FJ3360",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24497",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3361",
+      "nodeName": "isa:FJ3361__Right capitate",
+      "recordId": "bp3d:FMA24446",
+      "sourceMeshId": "FJ3361",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24446",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3362",
+      "nodeName": "isa:FJ3362__Right clavicle",
+      "recordId": "bp3d:FMA13322",
+      "sourceMeshId": "FJ3362",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA13322",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3364",
+      "nodeName": "isa:FJ3364__Right cuboid bone",
+      "recordId": "bp3d:FMA24528",
+      "sourceMeshId": "FJ3364",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24528",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3365",
+      "nodeName": "isa:FJ3365__Right femur",
+      "recordId": "bp3d:FMA24474",
+      "sourceMeshId": "FJ3365",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24474",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3366",
+      "nodeName": "isa:FJ3366__Right fibula",
+      "recordId": "bp3d:FMA24480",
+      "sourceMeshId": "FJ3366",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24480",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3367",
+      "nodeName": "isa:FJ3367__Right hamate",
+      "recordId": "bp3d:FMA24448",
+      "sourceMeshId": "FJ3367",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24448",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3368",
+      "nodeName": "isa:FJ3368__Right humerus",
+      "recordId": "bp3d:FMA23130",
+      "sourceMeshId": "FJ3368",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA23130",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3369",
+      "nodeName": "isa:FJ3369__Right inferior nasal concha",
+      "recordId": "bp3d:FMA54737",
+      "sourceMeshId": "FJ3369",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA54737",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3370",
+      "nodeName": "isa:FJ3370__Right intermediate cuneiform bone",
+      "recordId": "bp3d:FMA24523",
+      "sourceMeshId": "FJ3370",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24523",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3371",
+      "nodeName": "isa:FJ3371__Right lacrimal bone",
+      "recordId": "bp3d:FMA53645",
+      "sourceMeshId": "FJ3371",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA53645",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3372",
+      "nodeName": "isa:FJ3372__Sesamoid bone of right foot",
+      "recordId": "bp3d:FMA45097",
+      "sourceMeshId": "FJ3372",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA45097",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3373",
+      "nodeName": "isa:FJ3373__Right lateral cuneiform bone",
+      "recordId": "bp3d:FMA24525",
+      "sourceMeshId": "FJ3373",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24525",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3374",
+      "nodeName": "isa:FJ3374__Right lunate",
+      "recordId": "bp3d:FMA24437",
+      "sourceMeshId": "FJ3374",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24437",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3375",
+      "nodeName": "isa:FJ3375__Right maxilla",
+      "recordId": "bp3d:FMA53649",
+      "sourceMeshId": "FJ3375",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA53649",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3376",
+      "nodeName": "isa:FJ3376__Sesamoid bone of right foot",
+      "recordId": "bp3d:FMA45097",
+      "sourceMeshId": "FJ3376",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA45097",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3377",
+      "nodeName": "isa:FJ3377__Right medial cuneiform bone",
+      "recordId": "bp3d:FMA24521",
+      "sourceMeshId": "FJ3377",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24521",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3378",
+      "nodeName": "isa:FJ3378__Right nasal bone",
+      "recordId": "bp3d:FMA53647",
+      "sourceMeshId": "FJ3378",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA53647",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3379",
+      "nodeName": "isa:FJ3379__Right palatine bone",
+      "recordId": "bp3d:FMA53655",
+      "sourceMeshId": "FJ3379",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA53655",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3380",
+      "nodeName": "isa:FJ3380__Right parietal bone",
+      "recordId": "bp3d:FMA52788",
+      "sourceMeshId": "FJ3380",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA52788",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3381",
+      "nodeName": "isa:FJ3381__Right patella",
+      "recordId": "bp3d:FMA24486",
+      "sourceMeshId": "FJ3381",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24486",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3382",
+      "nodeName": "isa:FJ3382__Right pisiform",
+      "recordId": "bp3d:FMA24441",
+      "sourceMeshId": "FJ3382",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24441",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3383",
+      "nodeName": "isa:FJ3383__Right scaphoid",
+      "recordId": "bp3d:FMA24435",
+      "sourceMeshId": "FJ3383",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24435",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3384",
+      "nodeName": "isa:FJ3384__Right scapula",
+      "recordId": "bp3d:FMA13395",
+      "sourceMeshId": "FJ3384",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA13395",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3385",
+      "nodeName": "isa:FJ3385__Right talus",
+      "recordId": "bp3d:FMA24482",
+      "sourceMeshId": "FJ3385",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24482",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3386",
+      "nodeName": "isa:FJ3386__Right temporal bone",
+      "recordId": "bp3d:FMA52738",
+      "sourceMeshId": "FJ3386",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA52738",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3387",
+      "nodeName": "isa:FJ3387__Right tibia",
+      "recordId": "bp3d:FMA24477",
+      "sourceMeshId": "FJ3387",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24477",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3388",
+      "nodeName": "isa:FJ3388__Right trapezium",
+      "recordId": "bp3d:FMA24443",
+      "sourceMeshId": "FJ3388",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24443",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3389",
+      "nodeName": "isa:FJ3389__Right trapezoid",
+      "recordId": "bp3d:FMA23725",
+      "sourceMeshId": "FJ3389",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA23725",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3390",
+      "nodeName": "isa:FJ3390__Right triquetral",
+      "recordId": "bp3d:FMA24439",
+      "sourceMeshId": "FJ3390",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA24439",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3391",
+      "nodeName": "isa:FJ3391__Right ulna",
+      "recordId": "bp3d:FMA23467",
+      "sourceMeshId": "FJ3391",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA23467",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3392",
+      "nodeName": "isa:FJ3392__Right zygomatic bone",
+      "recordId": "bp3d:FMA52892",
+      "sourceMeshId": "FJ3392",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA52892",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3393",
+      "nodeName": "isa:FJ3393__Sacrum",
+      "recordId": "bp3d:FMA16202",
+      "sourceMeshId": "FJ3393",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA16202",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3394",
+      "nodeName": "isa:FJ3394__Sphenoid bone",
+      "recordId": "bp3d:FMA52736",
+      "sourceMeshId": "FJ3394",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA52736",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    },
+    {
+      "meshId": "isa:FJ3395",
+      "nodeName": "isa:FJ3395__Vomer",
+      "recordId": "bp3d:FMA9710",
+      "sourceMeshId": "FJ3395",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA9710",
+      "systemIds": [
+        "system:skeletal"
+      ]
+    }
+  ]
+}

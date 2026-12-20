@@ -1,0 +1,148 @@
+{
+  "environment": "Node Three.js GLTFLoader, no WebGL or device FPS measurement",
+  "results": [
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/assembled-subsets.glb",
+      "bytes": 77991060,
+      "meshes": 1016,
+      "triangles": 3349336,
+      "parseMsNode": 100.33558300000001,
+      "maxBoundsErrorMeters": 5.958557136587217e-8,
+      "completePublisherMembership": true,
+      "allSourceFingerprintsMatch": true,
+      "independentVisibilityRestored": true
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/skeleton-bones.glb",
+      "bytes": 10086420,
+      "meshes": 203,
+      "triangles": 505532,
+      "parseMsNode": 12.658000000000015,
+      "maxBoundsErrorMeters": 5.958557136587217e-8,
+      "completePublisherMembership": true,
+      "allSourceFingerprintsMatch": true,
+      "independentVisibilityRestored": true
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/muscles.glb",
+      "bytes": 52021528,
+      "meshes": 323,
+      "triangles": 2086974,
+      "parseMsNode": 42.50675000000001,
+      "maxBoundsErrorMeters": 5.9547424324790654e-8,
+      "completePublisherMembership": true,
+      "allSourceFingerprintsMatch": true,
+      "independentVisibilityRestored": true
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/heart.glb",
+      "bytes": 2212732,
+      "meshes": 83,
+      "triangles": 102802,
+      "parseMsNode": 3.1829589999999826,
+      "maxBoundsErrorMeters": 5.931854252239077e-8,
+      "completePublisherMembership": true,
+      "allSourceFingerprintsMatch": true,
+      "independentVisibilityRestored": true
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/liver.glb",
+      "bytes": 3894684,
+      "meshes": 60,
+      "triangles": 191622,
+      "parseMsNode": 3.277582999999936,
+      "maxBoundsErrorMeters": 5.9280395481309256e-8,
+      "completePublisherMembership": true,
+      "allSourceFingerprintsMatch": true,
+      "independentVisibilityRestored": true
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/brain.glb",
+      "bytes": 6333440,
+      "meshes": 59,
+      "triangles": 322262,
+      "parseMsNode": 3.3694580000000087,
+      "maxBoundsErrorMeters": 5.958557136587217e-8,
+      "completePublisherMembership": true,
+      "allSourceFingerprintsMatch": true,
+      "independentVisibilityRestored": true
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/right-lung.glb",
+      "bytes": 1789212,
+      "meshes": 156,
+      "triangles": 73312,
+      "parseMsNode": 4.148957999999993,
+      "maxBoundsErrorMeters": 5.9471130242627623e-8,
+      "completePublisherMembership": true,
+      "allSourceFingerprintsMatch": true,
+      "independentVisibilityRestored": true
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/left-lung.glb",
+      "bytes": 1079636,
+      "meshes": 124,
+      "triangles": 41438,
+      "parseMsNode": 3.965332999999987,
+      "maxBoundsErrorMeters": 5.9547424324790654e-8,
+      "completePublisherMembership": true,
+      "allSourceFingerprintsMatch": true,
+      "independentVisibilityRestored": true
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/stomach.glb",
+      "bytes": 36992,
+      "meshes": 1,
+      "triangles": 1810,
+      "parseMsNode": 0.9760830000000169,
+      "maxBoundsErrorMeters": 3.7307739120251426e-8,
+      "completePublisherMembership": true,
+      "allSourceFingerprintsMatch": true,
+      "independentVisibilityRestored": true
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/right-kidney.glb",
+      "bytes": 45992,
+      "meshes": 1,
+      "triangles": 2310,
+      "parseMsNode": 0.3341249999999718,
+      "maxBoundsErrorMeters": 5.1727294891890097e-8,
+      "completePublisherMembership": true,
+      "allSourceFingerprintsMatch": true,
+      "independentVisibilityRestored": true
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/left-kidney.glb",
+      "bytes": 58036,
+      "meshes": 1,
+      "triangles": 2982,
+      "parseMsNode": 0.22516700000005585,
+      "maxBoundsErrorMeters": 3.4866332931926536e-8,
+      "completePublisherMembership": true,
+      "allSourceFingerprintsMatch": true,
+      "independentVisibilityRestored": true
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/spleen.glb",
+      "bytes": 28684,
+      "meshes": 1,
+      "triangles": 1330,
+      "parseMsNode": 0.19812500000000455,
+      "maxBoundsErrorMeters": 7.019042902456363e-9,
+      "completePublisherMembership": true,
+      "allSourceFingerprintsMatch": true,
+      "independentVisibilityRestored": true
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/pancreas.glb",
+      "bytes": 420932,
+      "meshes": 4,
+      "triangles": 16962,
+      "parseMsNode": 0.33095800000000963,
+      "maxBoundsErrorMeters": 5.554199211665889e-8,
+      "completePublisherMembership": true,
+      "allSourceFingerprintsMatch": true,
+      "independentVisibilityRestored": true
+    }
+  ]
+}

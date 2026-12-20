@@ -1,0 +1,43 @@
+{
+  "partofHeader": {
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ1282.obj",
+    "sourceEntry": "partof_BP3D_4.0_obj_99/FJ1282.obj",
+    "sourceMeshId": "FJ1282",
+    "tree": "partof",
+    "sourceSha256": "8db9f3a0c600ac3f6501cfdf8a073f725789442c7fb5f73244e2f002dbe83d15",
+    "bytes": 187271,
+    "header": {
+      "Please refer to the following page for license information": "# https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+      "Compatibility version": "4.0",
+      "File ID": "FJ1282",
+      "Representation ID": "BP7121",
+      "Build-up logic": "FMA 3.0 part_of",
+      "Concept ID": "FMA58082",
+      "English name": "Anterior chamber of left eyeball",
+      "Bounds(mm)": "(23.405200,-165.204300,1511.406900)-(36.161300,-161.457500,1524.167000)",
+      "Volume(cm3)": "0.209000"
+    }
+  },
+  "originalIsaHeaderLines": [
+    "#",
+    "# Please refer to the following page for license information:",
+    "# https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+    "#",
+    "#",
+    "# Compatibility version : 4.0",
+    "# File ID : FJ1282",
+    "# Representation ID : BP6493",
+    "# Build-up logic : FMA 3.0 is_a",
+    "# Concept ID : FMA58082",
+    "# English name : Anterior chamber of left eyeball",
+    "# Bounds(mm): (23.405200,-165.204300,1511.406900)-(36.161300,-161.457500,1524.167000)",
+    "# Volume(cm3): 0.209000",
+    "#"
+  ],
+  "partofSkeletalMembershipRow": {
+    "concept id": "FMA23881",
+    "name": "skeletal system",
+    "element file id": "FJ1282"
+  },
+  "finding": "Both headers identify an eye chamber. The skeletal compound membership is unsuitable for an exclusive bone layer; archive namespace selection alone does not explain it. Raw data preserved."
+}

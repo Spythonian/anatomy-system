@@ -1,0 +1,43 @@
+# Architecture and development status
+
+Next.js App Router and TypeScript host a single exploration environment. Tailwind handles the styling pipeline; a small shadcn-style button primitive uses class-variance-authority and tailwind-merge. React Three Fiber and Drei handle rendering and orbit controls. Zustand holds shared selection, visibility and camera commands. Search remains local React state.
+
+3D code lives in `src/anatomy-engine`, interface code in `src/features/body-explorer`, and fixture metadata in `src/data`. The renderer is loaded client-side on demand. No backend, authentication or database is needed.
+
+The main page and `/asset-review` share the explorer and the existing asset-review Zustand store. The main page selects `combined`; the review page selects `skin`. Combined mode loads all 13 BodyParts3D subsets sequentially into one scene root, preserving exported transforms without centering or scaling individual subsets. Skin renders as soon as ready. Later subsets do not reset the camera. Isolated views still load just one subset.
+
+Each mesh keeps a validated manifest mapping and one display layer: skin, muscles, skeleton or organs. These are visibility controls, not new scientific parent relationships. Shared mesh IDs and declared aliases are suppressed. Layer switches and individual mesh visibility are applied together, preserving source materials and camera position; a hidden layer clears selection. The navigation lists structures in enabled layers. Restore resets both visibility levels. Pending layers respect toggles set before loading completes.
+
+One effect owns each assembly: switching modes aborts fetches, rejects stale parse results and disposes all owned geometry/materials. Failures retain a reported partial assembly until retry reloads the current mode. Loading and error states are shared with the interface. Demand rendering and capped pixel ratio remain in use; the full muscle set and combined draw count still require physical-device qualification.
+
+Specialist anatomical review, combined spatial/intersection acceptance, unresolved source muscle identities, lung coverage and prepared dissection remain open. No geometry is generated to fill missing structures. The old procedural fixture remains in source but is not used by either page.
+
+## Delivery phases
+
+The [module index](modules/README.md) follows the latest requested five-phase plan:
+
+1. 3D foundation and verified full-body asset.
+2. Anatomical systems.
+3. Organ exploration and prepared virtual dissection.
+4. Tissues, cells and organelles.
+5. Learning resources.
+
+Each module has its own README, PLAN and TODO. Modules share one viewer, data model and interface; these are delivery boundaries, not independent applications. This sequence combines the original brief’s separate organ and dissection phases. Accurate basic information is required alongside earlier assets.
+
+Production builds explicitly use Next.js Webpack because Turbopack's CSS worker encountered local port-binding restrictions in this execution environment. Development retains the default Turbopack server. Agent rule generation is disabled so Next.js preserves the supplied AGENTS.md unchanged.
+
+## Anatomical record foundation
+
+The shared anatomical explorer consumes one mesh manifest per requested subset from `public/data/anatomy`. `src/data/anatomy` defines typed records, cited pilot content, validation and source-ID resolution. GLTFLoader may sanitize node labels; retained source identifiers resolve identity. Source collection membership is not interpreted as anatomical parentage. `prebuild` verifies generated metadata, references, relationships, asset existence and actual loader mappings. Publication and specialist acceptance remain pending; source-only records do not carry invented educational explanations.
+
+## Body systems
+
+`src/data/anatomy/system-definitions.json` records eleven source system definitions and `system-coverage.json` is generated from exact source-table/mesh intersections. Anatomical manifests now carry per-mesh `systemIds`; concept records retain the union of source-supported memberships. The main workspace defaults to skin-only systems mode. A session retains requested asset groups, adds newly enabled groups progressively, retries failed enabled sources without rebuilding successes, and disposes groups on session exit. Visibility combines system membership with independent mesh hiding; legacy combined layers remain a separate view. No geometry is independently recentered. See Module 04 for qualified acceptance and coverage limits.
+
+## Illustrative anatomy appearance
+
+Module 04 owns `src/data/anatomy/appearance.ts`, generated source-backed artery/vein concept overrides, and the viewer colour key. Appearance is applied to cloned materials at runtime; source GLBs and anatomical memberships remain intact. Selection restores the recorded palette colour. `verify:appearance` checks the retained ISA-derived mappings during prebuild. The shared asset scene uses matte materials with hemisphere/key/fill/rear illumination and no added shadow or texture passes. See the Module 04 delivery notes for conventions and acceptance limits.
+
+## Progressive batch renderer (Module 04)
+
+`asset-scene.tsx` now converts each validated arriving asset into one `AnatomyBatch`. This supersedes per-source-mesh rendering described earlier. A compact component-index attribute and per-asset floating-point state texture retain palette, individual visibility and mint selection without geometry rebuilding. Off-scene CPU pickers share the merged attributes/indices and restrict ray tests by source component bounds/ranges. R3F intersections return the batch and component slot, resolving the original selection record. Camera focus uses component bounds. Source geometry/materials are disposed after conversion and batch-owned resources on scene-session exit. The loading queue, stores, source GLBs and manifests remain unchanged. Browser shader/event/performance qualification for this continuation is pending; see Module 04 validation for local evidence, memory cost and the approval-credit blocker.

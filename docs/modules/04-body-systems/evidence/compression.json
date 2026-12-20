@@ -1,0 +1,156 @@
+[
+  {
+    "id": "skin",
+    "source": "third-party/bodyparts3d/prepared/assembly-v1/skin.glb",
+    "file": "public/models/bodyparts3d/skin.glb",
+    "sourceBytes": 4902776,
+    "bytes": 2733904,
+    "sourceSha256": "32a25cf82ef64ea5e92e215278a2ba32f8b1ef9aa053e6cd1c2a4f17181f4b02",
+    "sha256": "4fa13f925a69d664d4bb738ca75ec914ab4a9ade593c6590f239fefb36419f1f",
+    "bufferViewsVerifiedBitExact": 3,
+    "processing": "Lossless Meshopt; no quantization, decimation, filtering, topology changes or relabeling"
+  },
+  {
+    "id": "skeleton-bones",
+    "source": "third-party/bodyparts3d/prepared/subsets-v2/skeleton-bones.glb",
+    "file": "public/models/bodyparts3d/skeleton-bones.glb",
+    "sourceBytes": 10086420,
+    "bytes": 7458020,
+    "sourceSha256": "51579f6a4e65145e0dda5c39687166e6f67e64a5745f1eb2c91296c879879e15",
+    "sha256": "cb2fae9b35d1424afa395abbdd58a31bf7b1967dfc166f0f20cd25ae057cf773",
+    "bufferViewsVerifiedBitExact": 608,
+    "processing": "Lossless Meshopt; no quantization, decimation, filtering, topology changes or relabeling"
+  },
+  {
+    "id": "muscles",
+    "source": "third-party/bodyparts3d/prepared/subsets-v2/muscles.glb",
+    "file": "public/models/bodyparts3d/muscles.glb",
+    "sourceBytes": 52021528,
+    "bytes": 35967864,
+    "sourceSha256": "f83c9d60e4827adf121c6d499c983d8ce6567d94edbeb538aa1535101429b72b",
+    "sha256": "a91987c97620a268ffbcc11c9270db7d0d6319b7d01c816fae908171e61533f1",
+    "bufferViewsVerifiedBitExact": 968,
+    "processing": "Lossless Meshopt; no quantization, decimation, filtering, topology changes or relabeling"
+  },
+  {
+    "id": "heart",
+    "source": "third-party/bodyparts3d/prepared/subsets-v2/heart.glb",
+    "file": "public/models/bodyparts3d/heart.glb",
+    "sourceBytes": 2212732,
+    "bytes": 1677244,
+    "sourceSha256": "e69b8807e9982a164ffd0ef52c2046a1c6535f118a8348585a9ae53bda306ff4",
+    "sha256": "7200cc3c9b35641a6d09b54418d4e4b81c0ea702d917ff6731989c89621fe330",
+    "bufferViewsVerifiedBitExact": 249,
+    "processing": "Lossless Meshopt; no quantization, decimation, filtering, topology changes or relabeling"
+  },
+  {
+    "id": "liver",
+    "source": "third-party/bodyparts3d/prepared/subsets-v2/liver.glb",
+    "file": "public/models/bodyparts3d/liver.glb",
+    "sourceBytes": 3894684,
+    "bytes": 2773188,
+    "sourceSha256": "33ab39956343162e19213831b3255b86ac3ef70b8a988a48a3f78653b29327f4",
+    "sha256": "7248da93b550c1b4c81bd95d2f9829ff7701a8be12bc012bb9c2bcacadddd1ac",
+    "bufferViewsVerifiedBitExact": 179,
+    "processing": "Lossless Meshopt; no quantization, decimation, filtering, topology changes or relabeling"
+  },
+  {
+    "id": "brain",
+    "source": "third-party/bodyparts3d/prepared/subsets-v2/brain.glb",
+    "file": "public/models/bodyparts3d/brain.glb",
+    "sourceBytes": 6333440,
+    "bytes": 4620932,
+    "sourceSha256": "ecf93c7ac602ca2e1201a7143c29a36b9e763c0fcc7c6a62ea38badc7f6faf86",
+    "sha256": "693425f52fe0c56d2f0599155111f681d54ac15a54e3fd718ac7f2ba9c30bcf6",
+    "bufferViewsVerifiedBitExact": 177,
+    "processing": "Lossless Meshopt; no quantization, decimation, filtering, topology changes or relabeling"
+  },
+  {
+    "id": "right-lung",
+    "source": "third-party/bodyparts3d/prepared/subsets-v2/right-lung.glb",
+    "file": "public/models/bodyparts3d/right-lung.glb",
+    "sourceBytes": 1789212,
+    "bytes": 1429176,
+    "sourceSha256": "056d3184feb190988364be1548bd6d182585b14d831efbbfc02ee2ae80aaad66",
+    "sha256": "38625c7516ef548ac4403ef03e8ffabd96f1de267f149e2877761a71a8c38025",
+    "bufferViewsVerifiedBitExact": 468,
+    "processing": "Lossless Meshopt; no quantization, decimation, filtering, topology changes or relabeling"
+  },
+  {
+    "id": "left-lung",
+    "source": "third-party/bodyparts3d/prepared/subsets-v2/left-lung.glb",
+    "file": "public/models/bodyparts3d/left-lung.glb",
+    "sourceBytes": 1079636,
+    "bytes": 900200,
+    "sourceSha256": "f65f46918f7acdbe630480b30a2be697d391099edd32e644172c6872746c2cc7",
+    "sha256": "bf89e52843ddb720f04766c0abf76762c204c19dee995a061965e1e92235aa40",
+    "bufferViewsVerifiedBitExact": 372,
+    "processing": "Lossless Meshopt; no quantization, decimation, filtering, topology changes or relabeling"
+  },
+  {
+    "id": "stomach",
+    "source": "third-party/bodyparts3d/prepared/subsets-v2/stomach.glb",
+    "file": "public/models/bodyparts3d/stomach.glb",
+    "sourceBytes": 36992,
+    "bytes": 29104,
+    "sourceSha256": "84c1727345d66005a261d2f6de9b630c1d7097f2d9a7548f49b703f0dcce7a2a",
+    "sha256": "ad25e22c35f6f3ce9da0191820cedfc15746296a1539508569ae0f2bd30bdeef",
+    "bufferViewsVerifiedBitExact": 3,
+    "processing": "Lossless Meshopt; no quantization, decimation, filtering, topology changes or relabeling"
+  },
+  {
+    "id": "right-kidney",
+    "source": "third-party/bodyparts3d/prepared/subsets-v2/right-kidney.glb",
+    "file": "public/models/bodyparts3d/right-kidney.glb",
+    "sourceBytes": 45992,
+    "bytes": 34904,
+    "sourceSha256": "5b47f8babde2fda40f3e65ca1bd03c3b3205da44a1d4c5ccfc154449bded0705",
+    "sha256": "cd8775579764ccfc74c475609433e62f31cadcf9239b77ab9900ec34267628de",
+    "bufferViewsVerifiedBitExact": 3,
+    "processing": "Lossless Meshopt; no quantization, decimation, filtering, topology changes or relabeling"
+  },
+  {
+    "id": "left-kidney",
+    "source": "third-party/bodyparts3d/prepared/subsets-v2/left-kidney.glb",
+    "file": "public/models/bodyparts3d/left-kidney.glb",
+    "sourceBytes": 58036,
+    "bytes": 43660,
+    "sourceSha256": "af0b601013e712d515889e2c939286f68a179244439381fca1811508c7354853",
+    "sha256": "cf72151dbfbbada103d2d7d9e9d44e4145afc6dcb64bc484237c584c66e72059",
+    "bufferViewsVerifiedBitExact": 3,
+    "processing": "Lossless Meshopt; no quantization, decimation, filtering, topology changes or relabeling"
+  },
+  {
+    "id": "spleen",
+    "source": "third-party/bodyparts3d/prepared/subsets-v2/spleen.glb",
+    "file": "public/models/bodyparts3d/spleen.glb",
+    "sourceBytes": 28684,
+    "bytes": 22604,
+    "sourceSha256": "7725aede7245c65ba3a272699b5ece943b048d1ecfa28a5731ba9285f148bf1e",
+    "sha256": "2cfa4575440063ecfc6f90268f6793ce1447bd646866941f53c932c213175c22",
+    "bufferViewsVerifiedBitExact": 3,
+    "processing": "Lossless Meshopt; no quantization, decimation, filtering, topology changes or relabeling"
+  },
+  {
+    "id": "pancreas",
+    "source": "third-party/bodyparts3d/prepared/subsets-v2/pancreas.glb",
+    "file": "public/models/bodyparts3d/pancreas.glb",
+    "sourceBytes": 420932,
+    "bytes": 306424,
+    "sourceSha256": "fe1a9abe21ad9ee350099cf920e1aeeaccafa0a610db95d46aeccac92f8019a7",
+    "sha256": "0bd8fd3ea9d791cf73739e962710e9588529e5eb5ce414f87837aab0ad2f212e",
+    "bufferViewsVerifiedBitExact": 12,
+    "processing": "Lossless Meshopt; no quantization, decimation, filtering, topology changes or relabeling"
+  },
+  {
+    "id": "prostate",
+    "source": "third-party/bodyparts3d/prepared/systems-v4/prostate.glb",
+    "file": "public/models/bodyparts3d/prostate.glb",
+    "sourceBytes": 10216,
+    "bytes": 8652,
+    "sourceSha256": "fd3fcff60555107cad68b0880a8ea95a047cae1867bc42a20bc4f73403eb8f1d",
+    "sha256": "d5219a278d219511299e0f77fb62d8cf34f124722486240d60f7cd93e44db0c4",
+    "bufferViewsVerifiedBitExact": 3,
+    "processing": "Lossless Meshopt; no quantization, decimation, filtering, topology changes or relabeling"
+  }
+]

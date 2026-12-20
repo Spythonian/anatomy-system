@@ -1,0 +1,70 @@
+'use client';
+import dynamic from 'next/dynamic';
+import {useEffect,useState} from 'react';
+import {anatomyPalette,selectionColor} from '@/data/anatomy/appearance';
+import {discoveryRecord} from '@/data/anatomy/discovery';
+import AnatomySearch from './anatomy-search';
+import StructureInformation from './structure-information';
+import SystemNavigation from './system-navigation';
+import {bodySystems,hasVisibleSystem,isStructureVisible} from '@/data/anatomy/systems';
+import {editorialById,modelOverviews} from '@/data/anatomy/content';
+import {assets} from '@/data/asset-catalog';
+import {bodyLayers,type ModelId} from '@/data/body-layers';
+import {useAssetReview} from '@/stores/asset-review';
+import {Button} from '@/components/ui/button';
+import CameraToolbar from './camera-toolbar';
+const Viewer=dynamic(()=>import('@/anatomy-engine/viewer'),{ssr:false});
+export default function Explorer({review=false}:{review?:boolean}){
+ const s=useAssetReview();const [query,setQuery]=useState('');
+ useEffect(()=>{useAssetReview.getState().setAsset(review?'skin':'systems');},[review]);
+ const combined=s.assetId==='combined',systems=s.assetId==='systems';
+ const activeSystem=systems?bodySystems.find(x=>x.id===s.activeSystem):undefined;
+ const modelOverview=!combined&&!systems?modelOverviews[s.assetId]:undefined;
+ const systemRecord=activeSystem?editorialById.get(activeSystem.id):undefined;
+ const available=s.structures.filter(x=>(!combined||!x.layerId||!s.hiddenLayers.includes(x.layerId))&&hasVisibleSystem(x,s)&&(!systems||!s.activeSystem||x.systemIds.includes(s.activeSystem)));
+ const list=available.filter(x=>x.name.toLowerCase().includes(query.toLowerCase()));
+ const pendingRecord=s.pendingAnatomicalId?(editorialById.get(s.pendingAnatomicalId)??discoveryRecord(s.pendingAnatomicalId)):undefined;
+ const selectionHidden=s.selection&&!isStructureVisible(s.selection,s);
+ return <div className="app-shell">
+  <header className="app-header"><a className="brand" href="/">Human Anatomy <span>Explorer</span></a><span className="phase">{review?'Engineering asset review · Anatomy acceptance pending':'Explore the human body'}</span><Button onClick={s.reset}>{systems?'Reset systems':'Restore all'}</Button></header>
+  <main className="workspace">
+   <aside className="navigation" aria-label="Model navigation">
+    <div className="panel-heading"><span className="section-marker">Explore</span><h1>{review?'Asset review':'The human body'}</h1><p>{systems?'Explore available body systems and their shared structures.':combined?'Hide the skin and muscles to reveal bones and organs in the same body.':'Explore an individual model, or choose Combined body to reveal its layers.'}</p></div>
+    <AnatomySearch onNavigate={()=>setQuery('')}/>
+    <label className="search-label" htmlFor="asset">Model subset</label>
+    <select id="asset" value={s.assetId} onChange={e=>{setQuery('');s.setAsset(e.target.value as ModelId)}}>
+     <option value="systems">Body systems</option>
+     <option value="combined">Combined body</option>
+     {assets.map(a=><option key={a.id} value={a.id}>{a.name} · {(a.bytes/1000000).toFixed(2)} MB</option>)}
+    </select>
+    {systems&&<SystemNavigation onExplore={()=>setQuery('')}/>}
+    {combined&&<fieldset className="body-layers"><legend>Body layers</legend>{bodyLayers.map(layer=>{
+     const count=s.structures.filter(x=>x.layerId===layer.id).length;
+     return <label key={layer.id}><input type="checkbox" checked={!s.hiddenLayers.includes(layer.id)} onChange={()=>s.toggleLayer(layer.id)}/><span>{layer.name}</span><small>{count?`${count} structures`:'Pending'}</small></label>;
+    })}<p>Layers load progressively. Restore all brings back layers and hidden structures.</p></fieldset>}
+    <label className="search-label" htmlFor="structure">Find a source structure</label><input id="structure" type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search source names…"/>
+    <div className="list-title">{systems?(activeSystem?.name??'Visible systems'):'Structures in visible layers'} <span>{available.length}</span></div>
+    <div className="region-list">{!list.length&&<p className="empty">{s.structures.length?systems?'No matching structures in the visible system selection.':'No matching structures in visible layers.':'Structures appear after the model loads.'}</p>}{list.map(r=><div className="region-row" key={r.id}><button data-mesh-id={r.id} className="region-select" aria-pressed={s.selection?.id===r.id} onClick={()=>s.select(r)}>{r.name}</button><button className="visibility" aria-label={`${s.hidden.includes(r.id)?'Show':'Hide'} ${r.name}`} aria-pressed={!s.hidden.includes(r.id)} onClick={()=>s.toggle(r.id)}>{s.hidden.includes(r.id)?'Show':'Hide'}</button></div>)}</div>
+   </aside>
+   <section className="stage" aria-label="3D exploration">
+    <div className="stage-heading"><span role="status">{s.status}</span><span className="stage-status">BodyParts3D · Preview</span></div>
+    <Viewer mode="asset"/>
+    {s.error&&<div className={systems?'model-warning':'viewer-message'} role="alert">{s.error}<Button onClick={s.retryFailed}>{systems?'Retry unavailable models':'Retry model'}</Button></div>}
+    <CameraToolbar onCommand={s.camera}/>
+    <div className="stage-caption"><p>Drag to rotate · Scroll to zoom · Right-drag to pan</p><strong>Anatomical source models · Specialist review pending</strong></div>
+   </section>
+   <aside className="information" aria-label="Selection information">
+    <span className="section-marker">Selected source structure</span><div aria-live="polite"><h2>{s.selection?.name||pendingRecord?.name||activeSystem?.name||modelOverview?.name||'Select a structure'}</h2></div>
+    {s.selection&&<><p>{s.selection.anatomicalId}</p><p>Source: {s.selection.sourceTree} / {s.selection.sourceMeshId}</p><div className="selection-actions"><Button disabled={Boolean(selectionHidden)} onClick={()=>s.camera('Focus')}>Focus selection</Button><Button onClick={()=>s.toggle(s.selection!.id)}>{s.hidden.includes(s.selection.id)?'Show selection':'Hide selection'}</Button></div><StructureInformation record={s.selection.record}/></>}
+    {!s.selection&&pendingRecord&&<StructureInformation record={pendingRecord}/>}
+    {!s.selection&&!pendingRecord&&modelOverview&&<StructureInformation record={modelOverview}/>}
+    {!s.selection&&!pendingRecord&&activeSystem&&systemRecord&&<><p>{s.enabledSystems.includes(activeSystem.id)?'Visible':'Hidden'} · {activeSystem.meshIds.length} available source component{activeSystem.meshIds.length===1?'':'s'}</p><div className="selection-actions"><Button onClick={()=>s.exploreSystem(activeSystem.id)}>Show only this system</Button><Button onClick={()=>s.camera('Reset')}>Fit visible systems</Button></div><StructureInformation record={systemRecord}/></>}
+    {s.selection&&modelOverview&&<Button onClick={()=>s.select(null)}>Model overview</Button>}
+    <details className="colour-key"><summary>Illustrative colour key</summary><p>Colours distinguish available structures; they do not reproduce natural tissue appearance. Artery and vein colours use publisher concept mappings. Other components use their model group colour.</p><ul>{Object.entries(anatomyPalette).map(([id,entry])=><li key={id}><span className="colour-swatch" style={{backgroundColor:entry.color}}/>{entry.label}</li>)}<li><span className="colour-swatch" style={{backgroundColor:selectionColor}}/>Selected structure · mint</li></ul></details>
+    <div className="notice"><h3>About this preview</h3><p>These source-based models await specialist review, including their combined placement and intersections. Some muscle identities and lung coverage remain unresolved. Layer controls reveal available structures; tissue planes and organ cutaways are not prepared.</p></div>
+    <div className="info-block"><h3>Attribution</h3><p>BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.</p><p><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="/models/bodyparts3d/PROVENANCE.json">Asset provenance</a></p></div>
+    <p className="selection-footer">{s.hidden.length} structures hidden{combined?` · ${s.hiddenLayers.length} layers hidden`:systems?` · ${s.enabledSystems.length} systems shown`:''}</p>
+   </aside>
+  </main>
+ </div>;
+}

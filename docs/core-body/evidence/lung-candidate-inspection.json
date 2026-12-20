@@ -1,0 +1,1608 @@
+{
+  "inspectedOn": "2026-12-20T10:37:07.794Z",
+  "source": {
+    "file": "third-party/hra/lung-candidate/3d-vh-m-lung.glb",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-3d-reference-object-library/f1a3a63f110e27ff0736047d52d04dba5d3087f9/VH_Male/v1.4/3d-vh-m-lung.glb",
+    "bytes": 10941068,
+    "gitBlobSha": "dbbfdaf4cc51ea7d75cb0887b8fa003b8da9c00a",
+    "sha256": "97fcec4753c60d5a968b9d92cdc68fe66a44ab19d85dec843cda3a66d3ab43ab"
+  },
+  "sourceTree": "f1a3a63f110e27ff0736047d52d04dba5d3087f9",
+  "generator": {
+    "version": "2.0",
+    "generator": "babylon.js glTF exporter for Autodesk MAYA 2023.2 v20220923.2"
+  },
+  "bounds": {
+    "min": [
+      -0.124975659,
+      0.385611981,
+      -0.09223983
+    ],
+    "max": [
+      0.134442955,
+      0.6147493,
+      0.09747372
+    ]
+  },
+  "dimensions": [
+    0.259418614,
+    0.22913731900000006,
+    0.18971355
+  ],
+  "meshCount": 58,
+  "triangles": 224765,
+  "meshes": [
+    {
+      "name": "VH_M_hilum_L",
+      "metadata": {
+        "name": "VH_M_hilum_L",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "left lung hilus",
+        "ontologyid": "UBERON:0004887",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004887",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 726,
+      "triangles": 1362,
+      "bounds": {
+        "min": [
+          0.0279533565,
+          0.471193343,
+          -0.0472632125
+        ],
+        "max": [
+          0.06892774,
+          0.546536,
+          0.0191681
+        ]
+      }
+    },
+    {
+      "name": "VH_M_hilum_upper_L",
+      "metadata": {
+        "name": "VH_M_hilum_upper_L",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "left lung hilus",
+        "ontologyid": "UBERON:0004887",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004887",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 333,
+      "triangles": 618,
+      "bounds": {
+        "min": [
+          0.0305216014,
+          0.479509234,
+          -0.0297244061
+        ],
+        "max": [
+          0.06892774,
+          0.546536,
+          0.0191681
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_lingula_superior_bronchopulmonary_segment",
+      "metadata": {
+        "name": "VH_M_left_lingula_superior_bronchopulmonary_segment",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Superior lingular bronchopulmonary segment",
+        "ontologyid": "FMA:7374",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7374",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 485,
+      "triangles": 857,
+      "bounds": {
+        "min": [
+          0.0114086336,
+          0.431995273,
+          -0.0513277128
+        ],
+        "max": [
+          0.127781391,
+          0.527562737,
+          0.09747372
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_posterior_bronchopulmonary_segment",
+      "metadata": {
+        "name": "VH_M_left_posterior_bronchopulmonary_segment",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Left posterior bronchopulmonary segment",
+        "ontologyid": "FMA:7386",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7386",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 250,
+      "triangles": 448,
+      "bounds": {
+        "min": [
+          0.004425945,
+          0.517903,
+          -0.0703602359
+        ],
+        "max": [
+          0.110540062,
+          0.603071034,
+          -0.00696167
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_anterior_bronchopulmonary_segment",
+      "metadata": {
+        "name": "VH_M_left_anterior_bronchopulmonary_segment",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Left Anterior Bronchopulmonary Segment",
+        "ontologyid": "FMA:7373",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7373",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 397,
+      "triangles": 714,
+      "bounds": {
+        "min": [
+          0.008732472,
+          0.493611068,
+          -0.0513277128
+        ],
+        "max": [
+          0.122875042,
+          0.577639341,
+          0.08173208
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_apical_bronchopulmonary_segment",
+      "metadata": {
+        "name": "VH_M_left_apical_bronchopulmonary_segment",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Left apical bronchopulmonary segment",
+        "ontologyid": "FMA:7385",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7385",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 229,
+      "triangles": 408,
+      "bounds": {
+        "min": [
+          0.004425945,
+          0.546352267,
+          -0.0443693921
+        ],
+        "max": [
+          0.103583694,
+          0.6147493,
+          0.02872923
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_lingula_inferior_bronchopulmonary_segment",
+      "metadata": {
+        "name": "VH_M_left_lingula_inferior_bronchopulmonary_segment",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Inferior lingular bronchopulmonary segment",
+        "ontologyid": "FMA:7375",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7375",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 508,
+      "triangles": 949,
+      "bounds": {
+        "min": [
+          0.0401394069,
+          0.398756146,
+          -0.0185503662
+        ],
+        "max": [
+          0.131162316,
+          0.5053203,
+          0.09677066
+        ]
+      }
+    },
+    {
+      "name": "VH_M_hilum_lower_L",
+      "metadata": {
+        "name": "VH_M_hilum_lower_L",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "left lung hilus",
+        "ontologyid": "UBERON:0004887",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004887",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 393,
+      "triangles": 744,
+      "bounds": {
+        "min": [
+          0.0279533565,
+          0.471193343,
+          -0.0472632125
+        ],
+        "max": [
+          0.06721498,
+          0.539801359,
+          -0.0114582442
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_anterior_basal_bronchopulmonary_segment",
+      "metadata": {
+        "name": "VH_M_left_anterior_basal_bronchopulmonary_segment",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "left anterior basal bronchopulmonary segment",
+        "ontologyid": "FMA:7378",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7378",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 186,
+      "triangles": 302,
+      "bounds": {
+        "min": [
+          0.03261816,
+          0.4229523,
+          -0.06125348
+        ],
+        "max": [
+          0.134442955,
+          0.5163688,
+          0.0473889522
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_lateral_basal_bronchopulmonary_segment",
+      "metadata": {
+        "name": "VH_M_left_lateral_basal_bronchopulmonary_segment",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "left Lateral Basal Bronchopulmonary Segment",
+        "ontologyid": "FMA:7379",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7379",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 146,
+      "triangles": 225,
+      "bounds": {
+        "min": [
+          0.0556210876,
+          0.4083228,
+          -0.08505183
+        ],
+        "max": [
+          0.132003531,
+          0.4990643,
+          -0.003175144
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_medial_basal_bronchopulmonary_segment",
+      "metadata": {
+        "name": "VH_M_left_medial_basal_bronchopulmonary_segment",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Left Medial Basal Bronchopulmonary Segment",
+        "ontologyid": "FMA:7377",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7377",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 215,
+      "triangles": 371,
+      "bounds": {
+        "min": [
+          0.02903921,
+          0.4247201,
+          -0.0510343835
+        ],
+        "max": [
+          0.130380422,
+          0.5265027,
+          0.0473889522
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_posetrior_basal_bronchopulmonary_segment",
+      "metadata": {
+        "name": "VH_M_left_posetrior_basal_bronchopulmonary_segment",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Left posterior basal segmental bronchus",
+        "ontologyid": "FMA:7508",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7508",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 431,
+      "triangles": 800,
+      "bounds": {
+        "min": [
+          0.0155541794,
+          0.394072115,
+          -0.0910028
+        ],
+        "max": [
+          0.116860174,
+          0.4834827,
+          -0.00731641753
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_superior_bronchopulmonary_segment",
+      "metadata": {
+        "name": "VH_M_left_superior_bronchopulmonary_segment",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Left superior bronchopulmonary segment",
+        "ontologyid": "FMA:7376",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7376",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 545,
+      "triangles": 1026,
+      "bounds": {
+        "min": [
+          0.00753526669,
+          0.456127226,
+          -0.0908899754
+        ],
+        "max": [
+          0.104052559,
+          0.5660059,
+          -0.015646724
+        ]
+      }
+    },
+    {
+      "name": "VH_M_hilum_R",
+      "metadata": {
+        "name": "VH_M_hilum_R",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "right lung hilus",
+        "ontologyid": "UBERON:0004888",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004888",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 769,
+      "triangles": 1423,
+      "bounds": {
+        "min": [
+          -0.0638945,
+          0.460652024,
+          -0.0468960851
+        ],
+        "max": [
+          -0.0138117028,
+          0.5474125,
+          0.0187085718
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_lateral_bronchopulmonary_segment",
+      "metadata": {
+        "name": "VH_M_right_lateral_bronchopulmonary_segment",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Right Lateral Bronchopulmonary Segment",
+        "ontologyid": "FMA:7361",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7361",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 511,
+      "triangles": 954,
+      "bounds": {
+        "min": [
+          -0.120804556,
+          0.434513837,
+          -0.0281746183
+        ],
+        "max": [
+          -0.03989561,
+          0.509927452,
+          0.0644361451
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_medial_bronchopulmonary_segment",
+      "metadata": {
+        "name": "VH_M_right_medial_bronchopulmonary_segment",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Right Medial Bronchopulmonary Segment",
+        "ontologyid": "FMA:7360",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7360",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 730,
+      "triangles": 1406,
+      "bounds": {
+        "min": [
+          -0.112469137,
+          0.413497329,
+          0.009503117
+        ],
+        "max": [
+          -0.00578107825,
+          0.504929543,
+          0.09729213
+        ]
+      }
+    },
+    {
+      "name": "VH_M_hilum_middle_R",
+      "metadata": {
+        "name": "VH_M_hilum_middle_R",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "right lung hilus",
+        "ontologyid": "UBERON:0004888",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004888",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 163,
+      "triangles": 288,
+      "bounds": {
+        "min": [
+          -0.0613132827,
+          0.4852431,
+          -0.01686224
+        ],
+        "max": [
+          -0.0386683457,
+          0.506245434,
+          0.0187085718
+        ]
+      }
+    },
+    {
+      "name": "VH_M_hilum_lower_R",
+      "metadata": {
+        "name": "VH_M_hilum_lower_R",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "right lung hilus",
+        "ontologyid": "UBERON:0004888",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004888",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 436,
+      "triangles": 833,
+      "bounds": {
+        "min": [
+          -0.0638945,
+          0.460652024,
+          -0.0468960851
+        ],
+        "max": [
+          -0.0138117028,
+          0.536912262,
+          -0.00397806149
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_anterior_basal_bronchopulmonary_segment",
+      "metadata": {
+        "name": "VH_M_right_anterior_basal_bronchopulmonary_segment",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Right anterior basal bronchopulmonary segment",
+        "ontologyid": "FMA:7364",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7364",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 531,
+      "triangles": 986,
+      "bounds": {
+        "min": [
+          -0.124975659,
+          0.425151318,
+          -0.04978427
+        ],
+        "max": [
+          -0.0363487825,
+          0.505145,
+          0.0490741134
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_lateral_basal_bronchopulmonary_segment",
+      "metadata": {
+        "name": "VH_M_right_lateral_basal_bronchopulmonary_segment",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Right Lateral Basal Bronchopulmonary Segment",
+        "ontologyid": "FMA:7363",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7363",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 264,
+      "triangles": 448,
+      "bounds": {
+        "min": [
+          -0.124523945,
+          0.405386239,
+          -0.08083151
+        ],
+        "max": [
+          -0.0235656537,
+          0.491501272,
+          -0.0081062885
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_medial_basal_bronchopulmonary_segment",
+      "metadata": {
+        "name": "VH_M_right_medial_basal_bronchopulmonary_segment",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Right Medial Basal Bronchopulmonary Segment",
+        "ontologyid": "FMA:7365",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7365",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 162,
+      "triangles": 268,
+      "bounds": {
+        "min": [
+          -0.07001465,
+          0.4089996,
+          -0.02496827
+        ],
+        "max": [
+          -0.00140462874,
+          0.484994918,
+          0.03067459
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_posterior_basal_bronchopulmonary_segment",
+      "metadata": {
+        "name": "VH_M_right_posterior_basal_bronchopulmonary_segment",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Right Posterior Basal Bronchopulmonary Segment",
+        "ontologyid": "FMA:7362",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7362",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 326,
+      "triangles": 583,
+      "bounds": {
+        "min": [
+          -0.11206264,
+          0.385611981,
+          -0.09180438
+        ],
+        "max": [
+          -0.00140462874,
+          0.492591769,
+          0.000176563262
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_superior_bronchopulmonary_segment",
+      "metadata": {
+        "name": "VH_M_right_superior_bronchopulmonary_segment",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Right Superior Bronchopulmonary Segment",
+        "ontologyid": "FMA:7366",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7366",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 478,
+      "triangles": 894,
+      "bounds": {
+        "min": [
+          -0.109778494,
+          0.445453525,
+          -0.09223983
+        ],
+        "max": [
+          -0.008172359,
+          0.5495153,
+          -0.0148979276
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_apical_bronchopulmonary_segment",
+      "metadata": {
+        "name": "VH_M_right_apical_bronchopulmonary_segment",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Right Apical Bronchopulmonary Segment",
+        "ontologyid": "FMA:7338",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7338",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 148,
+      "triangles": 262,
+      "bounds": {
+        "min": [
+          -0.06656658,
+          0.5398513,
+          -0.0341742449
+        ],
+        "max": [
+          -0.0111771962,
+          0.613100231,
+          0.0216228012
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_posterior_bronchopulmonary_segment",
+      "metadata": {
+        "name": "VH_M_right_posterior_bronchopulmonary_segment",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Right Posterior Bronchopulmonary Segment",
+        "ontologyid": "FMA:7339",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7339",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 425,
+      "triangles": 782,
+      "bounds": {
+        "min": [
+          -0.117008656,
+          0.504241347,
+          -0.07416855
+        ],
+        "max": [
+          -0.0111771962,
+          0.6076292,
+          0.00587089546
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_anterior_bronchopulmonary_segment",
+      "metadata": {
+        "name": "VH_M_right_anterior_bronchopulmonary_segment",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Right Anterior Bronchopulmonary Segment",
+        "ontologyid": "FMA:7359",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7359",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 627,
+      "triangles": 1196,
+      "bounds": {
+        "min": [
+          -0.117008656,
+          0.486668736,
+          -0.0131848762
+        ],
+        "max": [
+          -0.00463945372,
+          0.5977232,
+          0.07915453
+        ]
+      }
+    },
+    {
+      "name": "VH_M_hilum_upper_R",
+      "metadata": {
+        "name": "VH_M_hilum_upper_R",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "right lung hilus",
+        "ontologyid": "UBERON:0004888",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0004888",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 170,
+      "triangles": 302,
+      "bounds": {
+        "min": [
+          -0.0584151633,
+          0.50368017,
+          -0.0273800455
+        ],
+        "max": [
+          -0.0250186715,
+          0.5474125,
+          0.0179016963
+        ]
+      }
+    },
+    {
+      "name": "VH_M_cartilage_of_the_lobar_bronchus_L",
+      "metadata": {
+        "name": "VH_M_cartilage_of_the_lobar_bronchus_L",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Cartilage of lobar bronchus",
+        "ontologyid": "FMA:62659",
+        "representation_of": "http://purl.org/sig/ont/fma/fma62659",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 8895,
+      "triangles": 2965,
+      "bounds": {
+        "min": [
+          0.0366619565,
+          0.480009824,
+          -0.04279642
+        ],
+        "max": [
+          0.06422063,
+          0.5244953,
+          0.0009631431
+        ]
+      }
+    },
+    {
+      "name": "VH_M_cartilage_of_the_tertiary_bronchus_L",
+      "metadata": {
+        "name": "VH_M_cartilage_of_the_tertiary_bronchus_L",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Cartilage of segmental bronchus",
+        "ontologyid": "FMA:62662",
+        "representation_of": "http://purl.org/sig/ont/fma/fma62662",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 80071,
+      "triangles": 26697,
+      "bounds": {
+        "min": [
+          0.031029813,
+          0.422246,
+          -0.0763589442
+        ],
+        "max": [
+          0.117335267,
+          0.5916286,
+          0.0521331728
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_superior_lobar_bronchus",
+      "metadata": {
+        "name": "VH_M_left_superior_lobar_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "lobar bronchus of left lung upper lobe",
+        "ontologyid": "UBERON:0012065",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0012065",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 462,
+      "triangles": 844,
+      "bounds": {
+        "min": [
+          0.0351436138,
+          0.505993962,
+          -0.0158472229
+        ],
+        "max": [
+          0.0588423125,
+          0.524637043,
+          0.0006700802
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_inferior_lobar_bronchus",
+      "metadata": {
+        "name": "VH_M_left_inferior_lobar_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "lobar bronchus of left lung lower lobe",
+        "ontologyid": "UBERON:0012066",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0012066",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 785,
+      "triangles": 1436,
+      "bounds": {
+        "min": [
+          0.03507214,
+          0.4810667,
+          -0.04414079
+        ],
+        "max": [
+          0.06445145,
+          0.5129399,
+          -0.013865456
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_superior_bronchus",
+      "metadata": {
+        "name": "VH_M_left_superior_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Left superior segmental bronchus",
+        "ontologyid": "FMA:7504",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7504",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 2951,
+      "triangles": 5778,
+      "bounds": {
+        "min": [
+          0.0344256237,
+          0.4971937,
+          -0.0615708828
+        ],
+        "max": [
+          0.07328793,
+          0.5274717,
+          -0.0223069955
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_posterior_basal_bronchus",
+      "metadata": {
+        "name": "VH_M_left_posterior_basal_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Left posterior basal segmental bronchus",
+        "ontologyid": "FMA:7508",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7508",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 7483,
+      "triangles": 14744,
+      "bounds": {
+        "min": [
+          0.02966937,
+          0.417755753,
+          -0.0787448362
+        ],
+        "max": [
+          0.08745166,
+          0.48927927,
+          -0.0181180239
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_medial_basal_bronchus",
+      "metadata": {
+        "name": "VH_M_left_medial_basal_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Left medial basal segmental bronchus",
+        "ontologyid": "FMA:7505",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7505",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 4017,
+      "triangles": 7924,
+      "bounds": {
+        "min": [
+          0.0348612927,
+          0.445087373,
+          -0.0300858021
+        ],
+        "max": [
+          0.11631576,
+          0.492489725,
+          0.0227023978
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_apical_bronchus",
+      "metadata": {
+        "name": "VH_M_left_apical_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Left apical segmental bronchus",
+        "ontologyid": "FMA:7426",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7426",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 3402,
+      "triangles": 6656,
+      "bounds": {
+        "min": [
+          0.04453326,
+          0.522149265,
+          -0.03548057
+        ],
+        "max": [
+          0.07655869,
+          0.5950164,
+          -0.000253442529
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_anterior_bronchus",
+      "metadata": {
+        "name": "VH_M_left_anterior_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Left anterior segmental bronchus",
+        "ontologyid": "FMA:7428",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7428",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 6991,
+      "triangles": 13748,
+      "bounds": {
+        "min": [
+          0.0311542023,
+          0.505461156,
+          -0.0155820251
+        ],
+        "max": [
+          0.111233823,
+          0.565294743,
+          0.0582403727
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_lingular_bronchus",
+      "metadata": {
+        "name": "VH_M_left_lingular_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "-",
+        "ontologyid": "-",
+        "representation_of": "-",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 420,
+      "triangles": 764,
+      "bounds": {
+        "min": [
+          0.0544157065,
+          0.488174081,
+          -0.006544032
+        ],
+        "max": [
+          0.0743645,
+          0.510195553,
+          0.013563009
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_lingula_superior_bronchus",
+      "metadata": {
+        "name": "VH_M_left_lingula_superior_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Superior lingular bronchus",
+        "ontologyid": "FMA:7430",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7430",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 1120,
+      "triangles": 2176,
+      "bounds": {
+        "min": [
+          0.06876098,
+          0.480986774,
+          0.009964666
+        ],
+        "max": [
+          0.0846505,
+          0.4957165,
+          0.0493362322
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_lingula_inferior_bronchus",
+      "metadata": {
+        "name": "VH_M_left_lingula_inferior_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Inferior lingular bronchus",
+        "ontologyid": "FMA:7431",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7431",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 1012,
+      "triangles": 1982,
+      "bounds": {
+        "min": [
+          0.0702531338,
+          0.457179159,
+          0.007118155
+        ],
+        "max": [
+          0.09892016,
+          0.489706248,
+          0.03634609
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_lateral_basal_bronchus",
+      "metadata": {
+        "name": "VH_M_left_lateral_basal_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Left lateral basal segmental bronchus",
+        "ontologyid": "FMA:7507",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7507",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 3810,
+      "triangles": 7498,
+      "bounds": {
+        "min": [
+          0.056853693,
+          0.437166274,
+          -0.0627969652
+        ],
+        "max": [
+          0.115260065,
+          0.487532258,
+          -0.0242510643
+        ]
+      }
+    },
+    {
+      "name": "VH_M_left_anterior_basal_bronchus",
+      "metadata": {
+        "name": "VH_M_left_anterior_basal_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Left anterior basal segmental bronchus",
+        "ontologyid": "FMA:7506",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7506",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 2768,
+      "triangles": 5454,
+      "bounds": {
+        "min": [
+          0.0556598157,
+          0.450812817,
+          -0.0489323623
+        ],
+        "max": [
+          0.117932364,
+          0.4939671,
+          -0.004054072
+        ]
+      }
+    },
+    {
+      "name": "VH_M_cartilage_of_the_lobar_bronchus_R",
+      "metadata": {
+        "name": "VH_M_cartilage_of_the_lobar_bronchus_R",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Cartilage of lobar bronchus",
+        "ontologyid": "FMA:62659",
+        "representation_of": "http://purl.org/sig/ont/fma/fma62659",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 11757,
+      "triangles": 3919,
+      "bounds": {
+        "min": [
+          -0.05605594,
+          0.489733964,
+          -0.0205005929
+        ],
+        "max": [
+          -0.0138255656,
+          0.543218136,
+          0.00820022
+        ]
+      }
+    },
+    {
+      "name": "VH_M_cartilage_of_the_tertiary_bronchus_R",
+      "metadata": {
+        "name": "VH_M_cartilage_of_the_tertiary_bronchus_R",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Cartilage of segmental bronchus",
+        "ontologyid": "FMA:62662",
+        "representation_of": "http://purl.org/sig/ont/fma/fma62662",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 78916,
+      "triangles": 26309,
+      "bounds": {
+        "min": [
+          -0.102872245,
+          0.423028022,
+          -0.07655599
+        ],
+        "max": [
+          -0.015558782,
+          0.5863212,
+          0.0485160574
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_intermediate_bronchus",
+      "metadata": {
+        "name": "VH_M_right_intermediate_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Interlobar bronchus",
+        "ontologyid": "FMA:7415",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7415",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 682,
+      "triangles": 1294,
+      "bounds": {
+        "min": [
+          -0.04153891,
+          0.49638927,
+          -0.02103399
+        ],
+        "max": [
+          -0.0133959064,
+          0.5318094,
+          -0.004548578
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_middle_lobar_bronchus",
+      "metadata": {
+        "name": "VH_M_right_middle_lobar_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Middle lobar bronchus",
+        "ontologyid": "FMA:7401",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7401",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 458,
+      "triangles": 844,
+      "bounds": {
+        "min": [
+          -0.057230942,
+          0.487786353,
+          -0.011293673
+        ],
+        "max": [
+          -0.0302944966,
+          0.5015129,
+          0.008942557
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_superior_lobar_bronchus",
+      "metadata": {
+        "name": "VH_M_right_superior_lobar_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Right superior lobar bronchus",
+        "ontologyid": "FMA:7397",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7397",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 434,
+      "triangles": 776,
+      "bounds": {
+        "min": [
+          -0.0456472,
+          0.5229929,
+          -0.0169838667
+        ],
+        "max": [
+          -0.0235156268,
+          0.5421209,
+          -0.00310372352
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_anterior_bronchus",
+      "metadata": {
+        "name": "VH_M_right_anterior_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Right anterior segmental bronchus",
+        "ontologyid": "FMA:7400",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7400",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 6032,
+      "triangles": 11910,
+      "bounds": {
+        "min": [
+          -0.10720703,
+          0.510176659,
+          -0.006514611
+        ],
+        "max": [
+          -0.0306394361,
+          0.55237484,
+          0.06195285
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_lateral_basal_bronchus",
+      "metadata": {
+        "name": "VH_M_right_lateral_basal_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Right lateral basal segmental bronchus",
+        "ontologyid": "FMA:7419",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7419",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 3577,
+      "triangles": 7028,
+      "bounds": {
+        "min": [
+          -0.11000599,
+          0.43524918,
+          -0.07590796
+        ],
+        "max": [
+          -0.048169177,
+          0.491393983,
+          -0.02700159
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_lateral_bronchus",
+      "metadata": {
+        "name": "VH_M_right_lateral_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Lateral segmental bronchus",
+        "ontologyid": "FMA:7402",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7402",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 1078,
+      "triangles": 2086,
+      "bounds": {
+        "min": [
+          -0.0839988142,
+          0.484218866,
+          0.0008047235
+        ],
+        "max": [
+          -0.0553138629,
+          0.496889442,
+          0.0275971889
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_lower_lobar_bronchus",
+      "metadata": {
+        "name": "VH_M_right_lower_lobar_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Right inferior lobar bronchus",
+        "ontologyid": "FMA:7404",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7404",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 508,
+      "triangles": 896,
+      "bounds": {
+        "min": [
+          -0.0523117259,
+          0.481779,
+          -0.0306557324
+        ],
+        "max": [
+          -0.0302944966,
+          0.505369842,
+          -0.00666230172
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_medial_basal_bronchus",
+      "metadata": {
+        "name": "VH_M_right_medial_basal_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Right medial basal segmental bronchus",
+        "ontologyid": "FMA:7417",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7417",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 2487,
+      "triangles": 4882,
+      "bounds": {
+        "min": [
+          -0.05421361,
+          0.425196558,
+          -0.0391625836
+        ],
+        "max": [
+          -0.0151798408,
+          0.485669345,
+          -0.00445556175
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_medial_bronchus",
+      "metadata": {
+        "name": "VH_M_right_medial_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Medial segmental bronchus",
+        "ontologyid": "FMA:7403",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7403",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 1558,
+      "triangles": 3042,
+      "bounds": {
+        "min": [
+          -0.06569878,
+          0.468916565,
+          0.006311849
+        ],
+        "max": [
+          -0.0444053821,
+          0.4935234,
+          0.0482058451
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_posterior_basal",
+      "metadata": {
+        "name": "VH_M_right_posterior_basal",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Right posterior basal segmental bronchus",
+        "ontologyid": "FMA:7420",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7420",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 2810,
+      "triangles": 5542,
+      "bounds": {
+        "min": [
+          -0.0549955629,
+          0.421887457,
+          -0.06935236
+        ],
+        "max": [
+          -0.0274054874,
+          0.4895498,
+          -0.0239509679
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_posterior_bronchus",
+      "metadata": {
+        "name": "VH_M_right_posterior_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Right posterior segmental bronchus",
+        "ontologyid": "FMA:7399",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7399",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 1905,
+      "triangles": 3712,
+      "bounds": {
+        "min": [
+          -0.07964558,
+          0.5255951,
+          -0.03980391
+        ],
+        "max": [
+          -0.0420372039,
+          0.5609323,
+          -0.0121861221
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_superior_bronchus",
+      "metadata": {
+        "name": "VH_M_right_superior_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Right superior segmental bronchus",
+        "ontologyid": "FMA:7416",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7416",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 5827,
+      "triangles": 11490,
+      "bounds": {
+        "min": [
+          -0.07686751,
+          0.4966055,
+          -0.07572852
+        ],
+        "max": [
+          -0.019804474,
+          0.5465739,
+          -0.0195228
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_apical_bronchus",
+      "metadata": {
+        "name": "VH_M_right_apical_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Right superior segmental bronchus",
+        "ontologyid": "FMA:7416",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7416",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 6976,
+      "triangles": 13906,
+      "bounds": {
+        "min": [
+          -0.0795915052,
+          0.538604856,
+          -0.0248829313
+        ],
+        "max": [
+          -0.0220468771,
+          0.5943268,
+          0.0161771458
+        ]
+      }
+    },
+    {
+      "name": "VH_M_right_anterior_basal_bronchus",
+      "metadata": {
+        "name": "VH_M_right_anterior_basal_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "Right posterior segmental bronchus",
+        "ontologyid": "FMA:7399",
+        "representation_of": "http://purl.org/sig/ont/fma/fma7399",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 3614,
+      "triangles": 7110,
+      "bounds": {
+        "min": [
+          -0.101755969,
+          0.458928317,
+          -0.03250618
+        ],
+        "max": [
+          -0.04406615,
+          0.492603362,
+          0.005308783
+        ]
+      }
+    },
+    {
+      "name": "VH_M_bronchus",
+      "metadata": {
+        "name": "VH_M_bronchus",
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMLungV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "bronchus",
+        "ontologyid": "UBERON:0002185",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002185",
+        "glb_file_of_single_organs": "3d-vh-m-lung&lf;"
+      },
+      "vertices": 980,
+      "triangles": 1904,
+      "bounds": {
+        "min": [
+          -0.043740835,
+          0.4668851,
+          -0.05209414
+        ],
+        "max": [
+          -0.01571915,
+          0.492767245,
+          -0.0285096169
+        ]
+      }
+    }
+  ],
+  "status": "Candidate retained outside public/; not integrated.",
+  "blockers": [
+    "Different source subject and coordinate frame from BodyParts3D. No anatomical registration or landmark approval exists.",
+    "Source labels/ontology annotations are retained; creator-specific attribution and educational suitability require confirmation.",
+    "No lung surface-completeness, anatomical accuracy or cross-source compatibility is certified."
+  ]
+}

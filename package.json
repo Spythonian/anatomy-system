@@ -1,0 +1,47 @@
+{
+  "name": "human-anatomy-explorer",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 3210",
+    "build": "next build --webpack",
+    "start": "next start --hostname 127.0.0.1 --port 3210",
+    "typecheck": "tsc --noEmit",
+    "verify:browser": "node scripts/verify-browser.cjs",
+    "verify:asset-review": "node scripts/verify-asset-review.cjs",
+    "verify:compressed-assets": "node scripts/verify-compressed-assets.mjs",
+    "verify:camera": "node --experimental-strip-types scripts/verify-camera.mjs",
+    "generate:anatomy-data": "node scripts/generate-anatomy-data.mjs",
+    "verify:anatomy-data": "node scripts/generate-anatomy-data.mjs --check && node --experimental-strip-types scripts/verify-anatomy-data.mjs",
+    "prebuild": "npm run verify:anatomy-data && npm run verify:systems && npm run verify:appearance",
+    "verify:appearance": "node scripts/generate-appearance.mjs --check",
+    "verify:systems": "node --experimental-strip-types scripts/verify-systems.mjs",
+    "verify:batching": "node --experimental-strip-types scripts/verify-batching.mjs",
+    "verify:batching-browser": "node scripts/verify-batching-browser.cjs",
+    "audit:assets": "node scripts/audit-core-assets.mjs"
+  },
+  "dependencies": {
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "@tailwindcss/postcss": "4.3.5",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "meshoptimizer": "^1.1.1",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwind-merge": "^3.0.0",
+    "tailwindcss": "4.3.5",
+    "three": "0.187.0",
+    "three-stdlib": "^2.36.1",
+    "zustand": "5.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "^19",
+    "@types/three": "0.187.0",
+    "typescript": "6.0.3"
+  }
+}

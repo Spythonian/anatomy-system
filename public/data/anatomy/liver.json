@@ -1,0 +1,1808 @@
+{
+  "version": 1,
+  "assetId": "liver",
+  "modelUrl": "/models/bodyparts3d/liver.glb",
+  "records": [
+    {
+      "id": "bp3d:FMA71889",
+      "name": "Caudate lobe tributary of left hepatic biliary tree",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA15415",
+      "name": "Left portal vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA15414",
+      "name": "Right portal vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA82706",
+      "name": "Caudate lobe branch of right portal vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA70447",
+      "name": "Caudate lobe branch of right hepatic artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA15745",
+      "name": "Hepatovenous segment VII",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA14339",
+      "name": "Left hepatic vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA14338",
+      "name": "Right hepatic vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA13365",
+      "name": "Caudate lobe of liver",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA15739",
+      "name": "Hepatovenous segment II",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA15741",
+      "name": "Hepatovenous segment III",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA15742",
+      "name": "Hepatovenous segment IV",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA15743",
+      "name": "Hepatovenous segment V",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA15744",
+      "name": "Hepatovenous segment VI",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA15746",
+      "name": "Hepatovenous segment VIII",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA71867",
+      "name": "Anterior superior tributary of right hepatic biliary tree",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA71868",
+      "name": "Anterior inferior tributary of right hepatic biliary tree",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA15420",
+      "name": "Anterior superior segmental branch of right portal vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA15421",
+      "name": "Anterior inferior segmental branch of right portal vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA70443",
+      "name": "Anterior inferior segmental hepatic artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA70442",
+      "name": "Anterior superior segmental hepatic artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA70455",
+      "name": "Caudate lobe branch of left hepatic artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA14772",
+      "name": "Hepatic artery proper",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA15800",
+      "name": "Anterior inferior segmental tributary of middle hepatic vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA71887",
+      "name": "Lateral superior tributary of left hepatic biliary tree",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA71888",
+      "name": "Lateral inferior tributary of left hepatic biliary tree",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA70452",
+      "name": "Lateral superior segmental hepatic artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA70453",
+      "name": "Lateral inferior segmental hepatic artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA70457",
+      "name": "Trunk of left hepatic artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA14670",
+      "name": "Left hepatic duct",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA82697",
+      "name": "Trunk of left portal vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA71886",
+      "name": "Medial inferior tributary of left hepatic biliary tree",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA71885",
+      "name": "Medial superior tributary of left hepatic biliary tree",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA70450",
+      "name": "Medial inferior segmental hepatic artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA70449",
+      "name": "Medial superior segmental hepatic artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA71870",
+      "name": "Posterior inferior tributary of right hepatic biliary tree",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA71869",
+      "name": "Posterior superior tributary of right hepatic biliary tree",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA15424",
+      "name": "Posterior inferior segmental branch of right portal vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA15423",
+      "name": "Posterior superior segmental branch of right portal vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA70446",
+      "name": "Posterior inferior segmental hepatic artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA70445",
+      "name": "Posterior superior segmental hepatic artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA70456",
+      "name": "Trunk of right hepatic artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA82695",
+      "name": "Trunk of right portal vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA14669",
+      "name": "Right hepatic duct",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA15425",
+      "name": "Caudate lobe branch of left portal vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA15432",
+      "name": "Lateral inferior segmental branch of left portal vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA15431",
+      "name": "Lateral superior segmental branch of left portal vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA15428",
+      "name": "Medial superior segmental branch of left portal vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA15429",
+      "name": "Medial inferior segmental branch of left portal vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    }
+  ],
+  "bindings": [
+    {
+      "meshId": "partof:FJ1883",
+      "nodeName": "partof:FJ1883__Caudate lobe tributary of left hepatic biliary t",
+      "recordId": "bp3d:FMA71889",
+      "sourceMeshId": "FJ1883",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA71889",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1893",
+      "nodeName": "partof:FJ1893__Left portal vein",
+      "recordId": "bp3d:FMA15415",
+      "sourceMeshId": "FJ1893",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15415",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1913",
+      "nodeName": "partof:FJ1913__Right portal vein",
+      "recordId": "bp3d:FMA15414",
+      "sourceMeshId": "FJ1913",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15414",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1914",
+      "nodeName": "partof:FJ1914__Caudate lobe branch of right portal vein",
+      "recordId": "bp3d:FMA82706",
+      "sourceMeshId": "FJ1914",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA82706",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1916",
+      "nodeName": "partof:FJ1916__Caudate lobe branch of right hepatic artery",
+      "recordId": "bp3d:FMA70447",
+      "sourceMeshId": "FJ1916",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA70447",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2386",
+      "nodeName": "partof:FJ2386__Caudate lobe branch of right hepatic artery",
+      "recordId": "bp3d:FMA70447",
+      "sourceMeshId": "FJ2386",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA70447",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ],
+      "aliasOf": "partof:FJ1916"
+    },
+    {
+      "meshId": "partof:FJ2404",
+      "nodeName": "partof:FJ2404__Left portal vein",
+      "recordId": "bp3d:FMA15415",
+      "sourceMeshId": "FJ2404",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15415",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2405",
+      "nodeName": "partof:FJ2405__Right portal vein",
+      "recordId": "bp3d:FMA15414",
+      "sourceMeshId": "FJ2405",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15414",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2409",
+      "nodeName": "partof:FJ2409__Hepatovenous segment VII",
+      "recordId": "bp3d:FMA15745",
+      "sourceMeshId": "FJ2409",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15745",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2415",
+      "nodeName": "partof:FJ2415__Left hepatic vein",
+      "recordId": "bp3d:FMA14339",
+      "sourceMeshId": "FJ2415",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA14339",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2416",
+      "nodeName": "partof:FJ2416__Right hepatic vein",
+      "recordId": "bp3d:FMA14338",
+      "sourceMeshId": "FJ2416",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA14338",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2816",
+      "nodeName": "partof:FJ2816__Caudate lobe of liver",
+      "recordId": "bp3d:FMA13365",
+      "sourceMeshId": "FJ2816",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA13365",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2818",
+      "nodeName": "partof:FJ2818__Hepatovenous segment II",
+      "recordId": "bp3d:FMA15739",
+      "sourceMeshId": "FJ2818",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15739",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2819",
+      "nodeName": "partof:FJ2819__Hepatovenous segment III",
+      "recordId": "bp3d:FMA15741",
+      "sourceMeshId": "FJ2819",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15741",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2820",
+      "nodeName": "partof:FJ2820__Hepatovenous segment IV",
+      "recordId": "bp3d:FMA15742",
+      "sourceMeshId": "FJ2820",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15742",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2821",
+      "nodeName": "partof:FJ2821__Hepatovenous segment V",
+      "recordId": "bp3d:FMA15743",
+      "sourceMeshId": "FJ2821",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15743",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2822",
+      "nodeName": "partof:FJ2822__Hepatovenous segment VI",
+      "recordId": "bp3d:FMA15744",
+      "sourceMeshId": "FJ2822",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15744",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2823",
+      "nodeName": "partof:FJ2823__Hepatovenous segment VIII",
+      "recordId": "bp3d:FMA15746",
+      "sourceMeshId": "FJ2823",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15746",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2824",
+      "nodeName": "partof:FJ2824__Hepatovenous segment VIII",
+      "recordId": "bp3d:FMA15746",
+      "sourceMeshId": "FJ2824",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15746",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3071",
+      "nodeName": "partof:FJ3071__Anterior superior tributary of right hepatic bil",
+      "recordId": "bp3d:FMA71867",
+      "sourceMeshId": "FJ3071",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA71867",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3072",
+      "nodeName": "partof:FJ3072__Anterior inferior tributary of right hepatic bil",
+      "recordId": "bp3d:FMA71868",
+      "sourceMeshId": "FJ3072",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA71868",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3073",
+      "nodeName": "partof:FJ3073__Anterior superior segmental branch of right port",
+      "recordId": "bp3d:FMA15420",
+      "sourceMeshId": "FJ3073",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15420",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3074",
+      "nodeName": "partof:FJ3074__Anterior inferior segmental branch of right port",
+      "recordId": "bp3d:FMA15421",
+      "sourceMeshId": "FJ3074",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15421",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3075",
+      "nodeName": "partof:FJ3075__Anterior inferior segmental hepatic artery",
+      "recordId": "bp3d:FMA70443",
+      "sourceMeshId": "FJ3075",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA70443",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3076",
+      "nodeName": "partof:FJ3076__Anterior superior segmental hepatic artery",
+      "recordId": "bp3d:FMA70442",
+      "sourceMeshId": "FJ3076",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA70442",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3077",
+      "nodeName": "partof:FJ3077__Caudate lobe branch of left hepatic artery",
+      "recordId": "bp3d:FMA70455",
+      "sourceMeshId": "FJ3077",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA70455",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3081",
+      "nodeName": "partof:FJ3081__Hepatic artery proper",
+      "recordId": "bp3d:FMA14772",
+      "sourceMeshId": "FJ3081",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA14772",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3083",
+      "nodeName": "partof:FJ3083__Anterior inferior segmental tributary of middle ",
+      "recordId": "bp3d:FMA15800",
+      "sourceMeshId": "FJ3083",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15800",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3086",
+      "nodeName": "partof:FJ3086__Anterior inferior segmental tributary of middle ",
+      "recordId": "bp3d:FMA15800",
+      "sourceMeshId": "FJ3086",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15800",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3088",
+      "nodeName": "partof:FJ3088__Lateral superior tributary of left hepatic bilia",
+      "recordId": "bp3d:FMA71887",
+      "sourceMeshId": "FJ3088",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA71887",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3089",
+      "nodeName": "partof:FJ3089__Lateral inferior tributary of left hepatic bilia",
+      "recordId": "bp3d:FMA71888",
+      "sourceMeshId": "FJ3089",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA71888",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3090",
+      "nodeName": "partof:FJ3090__Lateral superior tributary of left hepatic bilia",
+      "recordId": "bp3d:FMA71887",
+      "sourceMeshId": "FJ3090",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA71887",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3091",
+      "nodeName": "partof:FJ3091__Lateral superior segmental hepatic artery",
+      "recordId": "bp3d:FMA70452",
+      "sourceMeshId": "FJ3091",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA70452",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3092",
+      "nodeName": "partof:FJ3092__Lateral inferior segmental hepatic artery",
+      "recordId": "bp3d:FMA70453",
+      "sourceMeshId": "FJ3092",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA70453",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3093",
+      "nodeName": "partof:FJ3093__Lateral superior segmental hepatic artery",
+      "recordId": "bp3d:FMA70452",
+      "sourceMeshId": "FJ3093",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA70452",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3095",
+      "nodeName": "partof:FJ3095__Trunk of left hepatic artery",
+      "recordId": "bp3d:FMA70457",
+      "sourceMeshId": "FJ3095",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA70457",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3096",
+      "nodeName": "partof:FJ3096__Left hepatic duct",
+      "recordId": "bp3d:FMA14670",
+      "sourceMeshId": "FJ3096",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA14670",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3102",
+      "nodeName": "partof:FJ3102__Trunk of left portal vein",
+      "recordId": "bp3d:FMA82697",
+      "sourceMeshId": "FJ3102",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA82697",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3103",
+      "nodeName": "partof:FJ3103__Medial inferior tributary of left hepatic biliar",
+      "recordId": "bp3d:FMA71886",
+      "sourceMeshId": "FJ3103",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA71886",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3104",
+      "nodeName": "partof:FJ3104__Medial superior tributary of left hepatic biliar",
+      "recordId": "bp3d:FMA71885",
+      "sourceMeshId": "FJ3104",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA71885",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3105",
+      "nodeName": "partof:FJ3105__Medial superior tributary of left hepatic biliar",
+      "recordId": "bp3d:FMA71885",
+      "sourceMeshId": "FJ3105",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA71885",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3106",
+      "nodeName": "partof:FJ3106__Medial inferior segmental hepatic artery",
+      "recordId": "bp3d:FMA70450",
+      "sourceMeshId": "FJ3106",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA70450",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3107",
+      "nodeName": "partof:FJ3107__Medial superior segmental hepatic artery",
+      "recordId": "bp3d:FMA70449",
+      "sourceMeshId": "FJ3107",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA70449",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3108",
+      "nodeName": "partof:FJ3108__Posterior inferior tributary of right hepatic bi",
+      "recordId": "bp3d:FMA71870",
+      "sourceMeshId": "FJ3108",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA71870",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3109",
+      "nodeName": "partof:FJ3109__Posterior superior tributary of right hepatic bi",
+      "recordId": "bp3d:FMA71869",
+      "sourceMeshId": "FJ3109",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA71869",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3110",
+      "nodeName": "partof:FJ3110__Posterior superior tributary of right hepatic bi",
+      "recordId": "bp3d:FMA71869",
+      "sourceMeshId": "FJ3110",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA71869",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3111",
+      "nodeName": "partof:FJ3111__Posterior inferior segmental branch of right por",
+      "recordId": "bp3d:FMA15424",
+      "sourceMeshId": "FJ3111",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15424",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3112",
+      "nodeName": "partof:FJ3112__Posterior superior segmental branch of right por",
+      "recordId": "bp3d:FMA15423",
+      "sourceMeshId": "FJ3112",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15423",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3113",
+      "nodeName": "partof:FJ3113__Posterior superior segmental branch of right por",
+      "recordId": "bp3d:FMA15423",
+      "sourceMeshId": "FJ3113",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15423",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3114",
+      "nodeName": "partof:FJ3114__Posterior inferior segmental hepatic artery",
+      "recordId": "bp3d:FMA70446",
+      "sourceMeshId": "FJ3114",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA70446",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3115",
+      "nodeName": "partof:FJ3115__Posterior superior segmental hepatic artery",
+      "recordId": "bp3d:FMA70445",
+      "sourceMeshId": "FJ3115",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA70445",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3116",
+      "nodeName": "partof:FJ3116__Posterior superior segmental hepatic artery",
+      "recordId": "bp3d:FMA70445",
+      "sourceMeshId": "FJ3116",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA70445",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3117",
+      "nodeName": "partof:FJ3117__Trunk of right hepatic artery",
+      "recordId": "bp3d:FMA70456",
+      "sourceMeshId": "FJ3117",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA70456",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3122",
+      "nodeName": "partof:FJ3122__Trunk of right portal vein",
+      "recordId": "bp3d:FMA82695",
+      "sourceMeshId": "FJ3122",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA82695",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3123",
+      "nodeName": "partof:FJ3123__Right hepatic duct",
+      "recordId": "bp3d:FMA14669",
+      "sourceMeshId": "FJ3123",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA14669",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3124",
+      "nodeName": "partof:FJ3124__Caudate lobe branch of left portal vein",
+      "recordId": "bp3d:FMA15425",
+      "sourceMeshId": "FJ3124",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15425",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3125",
+      "nodeName": "partof:FJ3125__Lateral inferior segmental branch of left portal",
+      "recordId": "bp3d:FMA15432",
+      "sourceMeshId": "FJ3125",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15432",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3126",
+      "nodeName": "partof:FJ3126__Lateral superior segmental branch of left portal",
+      "recordId": "bp3d:FMA15431",
+      "sourceMeshId": "FJ3126",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15431",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3127",
+      "nodeName": "partof:FJ3127__Medial superior segmental branch of left portal ",
+      "recordId": "bp3d:FMA15428",
+      "sourceMeshId": "FJ3127",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15428",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3128",
+      "nodeName": "partof:FJ3128__Medial inferior segmental branch of left portal ",
+      "recordId": "bp3d:FMA15429",
+      "sourceMeshId": "FJ3128",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15429",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:digestive"
+      ]
+    }
+  ]
+}

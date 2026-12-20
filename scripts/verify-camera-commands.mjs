@@ -1,0 +1,10 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {Box3,PerspectiveCamera,Vector3} from 'three';
+import {operateCamera,cameraLimits} from '../src/anatomy-engine/camera/commands.ts';
+const box=new Box3(new Vector3(-.34,-.08,-.25),new Vector3(.34,1.65,.05));
+for(const aspect of [.4,.8,1.8])for(const view of ['Front','Back','Left','Right'])test(`fits all body bounds: aspect ${aspect}, ${view}`,()=>{
+ const camera=new PerspectiveCamera(44,aspect,.001,30);camera.position.set(0,1,4);const target=new Vector3();assert.ok(operateCamera(camera,target,box,view));
+ for(const x of[box.min.x,box.max.x])for(const y of[box.min.y,box.max.y])for(const z of[box.min.z,box.max.z]){const p=new Vector3(x,y,z).project(camera);assert.ok(Math.abs(p.x)<=1&&Math.abs(p.y)<=1&&p.z>=-1&&p.z<=1,JSON.stringify(p));}
+});
+test('zoom clamps safely without crossing target; opposite rotation restores position',()=>{const camera=new PerspectiveCamera(44,1,.001,30);camera.position.set(0,0,1);const target=new Vector3();for(let i=0;i<100;i++)operateCamera(camera,target,box,'Zoom in');assert.ok(Math.abs(camera.position.distanceTo(target)-cameraLimits.min)<1e-10);assert.ok(camera.position.z>0);for(let i=0;i<100;i++)operateCamera(camera,target,box,'Zoom out');assert.ok(Math.abs(camera.position.distanceTo(target)-cameraLimits.max)<1e-10);const before=camera.position.clone();operateCamera(camera,target,box,'Rotate left');operateCamera(camera,target,box,'Rotate right');assert.ok(before.distanceTo(camera.position)<1e-10)});
+test('focus centers a small structure; invalid bounds leave view intact',()=>{const camera=new PerspectiveCamera(44,.8,.001,30);camera.position.set(0,0,2);const target=new Vector3();const small=new Box3(new Vector3(.1,1.2,0),new Vector3(.12,1.23,.02));operateCamera(camera,target,small,'Focus');assert.ok(target.distanceTo(small.getCenter(new Vector3()))<1e-10);const before=camera.position.clone();assert.equal(operateCamera(camera,target,new Box3(),'Fit'),false);assert.deepEqual(camera.position.toArray(),before.toArray());});

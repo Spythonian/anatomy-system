@@ -1,0 +1,1771 @@
+{
+  "version": 1,
+  "assetId": "brain",
+  "modelUrl": "/models/bodyparts3d/brain.glb",
+  "records": [
+    {
+      "id": "bp3d:FMA78454",
+      "name": "Third ventricle",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA78469",
+      "name": "Fourth ventricle",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72670",
+      "name": "Left angular gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72669",
+      "name": "Right angular gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA78467",
+      "name": "Cerebral aqueduct",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72718",
+      "name": "Left cingulate gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72717",
+      "name": "Right cingulate gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA62032",
+      "name": "Habenula",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72658",
+      "name": "Left inferior frontal gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72657",
+      "name": "Right inferior frontal gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72688",
+      "name": "Left inferior temporal gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72687",
+      "name": "Right inferior temporal gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72978",
+      "name": "Left insula",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72977",
+      "name": "Right insula",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72907",
+      "name": "Left internal capsule",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72906",
+      "name": "Right internal capsule",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA260794",
+      "name": "White matter of left cerebral hemisphere",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72714",
+      "name": "Left hippocampus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA62008",
+      "name": "Hypothalamus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA73435",
+      "name": "Left inferior colliculus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA78450",
+      "name": "Left lateral ventricle",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA62004",
+      "name": "Medulla oblongata",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA61993",
+      "name": "Midbrain",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA67943",
+      "name": "Pons",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA73423",
+      "name": "Left superior colliculus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA62327",
+      "name": "Tuber cinereum",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA67944",
+      "name": "Cerebellum",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72690",
+      "name": "Left fusiform gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72689",
+      "name": "Right fusiform gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72706",
+      "name": "Left parahippocampal gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72705",
+      "name": "Right parahippocampal gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72656",
+      "name": "Left middle frontal gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72655",
+      "name": "Right middle frontal gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72686",
+      "name": "Left middle temporal gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72685",
+      "name": "Right middle temporal gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72976",
+      "name": "Left occipital lobe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72975",
+      "name": "Right occipital lobe",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA62033",
+      "name": "Pineal body",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72666",
+      "name": "Left postcentral gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72665",
+      "name": "Right postcentral gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72662",
+      "name": "Left precentral gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72661",
+      "name": "Right precentral gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA260791",
+      "name": "White matter of right cerebral hemisphere",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72713",
+      "name": "Right hippocampus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA73434",
+      "name": "Right inferior colliculus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA78449",
+      "name": "Right lateral ventricle",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA73422",
+      "name": "Right superior colliculus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72654",
+      "name": "Left superior frontal gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72653",
+      "name": "Right superior frontal gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72672",
+      "name": "Left superior parietal lobule",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72671",
+      "name": "Right superior parietal lobule",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72668",
+      "name": "Left supramarginal gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA72667",
+      "name": "Right supramarginal gyrus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:nervous"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    }
+  ],
+  "bindings": [
+    {
+      "meshId": "partof:FJ1730",
+      "nodeName": "partof:FJ1730__Third ventricle",
+      "recordId": "bp3d:FMA78454",
+      "sourceMeshId": "FJ1730",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA78454",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1731",
+      "nodeName": "partof:FJ1731__Fourth ventricle",
+      "recordId": "bp3d:FMA78469",
+      "sourceMeshId": "FJ1731",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA78469",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1732",
+      "nodeName": "partof:FJ1732__Left angular gyrus",
+      "recordId": "bp3d:FMA72670",
+      "sourceMeshId": "FJ1732",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72670",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1733",
+      "nodeName": "partof:FJ1733__Right angular gyrus",
+      "recordId": "bp3d:FMA72669",
+      "sourceMeshId": "FJ1733",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72669",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1738",
+      "nodeName": "partof:FJ1738__Cerebral aqueduct",
+      "recordId": "bp3d:FMA78467",
+      "sourceMeshId": "FJ1738",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA78467",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1739",
+      "nodeName": "partof:FJ1739__Left cingulate gyrus",
+      "recordId": "bp3d:FMA72718",
+      "sourceMeshId": "FJ1739",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72718",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1740",
+      "nodeName": "partof:FJ1740__Right cingulate gyrus",
+      "recordId": "bp3d:FMA72717",
+      "sourceMeshId": "FJ1740",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72717",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1743",
+      "nodeName": "partof:FJ1743__Habenula",
+      "recordId": "bp3d:FMA62032",
+      "sourceMeshId": "FJ1743",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA62032",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1744",
+      "nodeName": "partof:FJ1744__Left inferior frontal gyrus",
+      "recordId": "bp3d:FMA72658",
+      "sourceMeshId": "FJ1744",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72658",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1745",
+      "nodeName": "partof:FJ1745__Right inferior frontal gyrus",
+      "recordId": "bp3d:FMA72657",
+      "sourceMeshId": "FJ1745",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72657",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1746",
+      "nodeName": "partof:FJ1746__Left inferior temporal gyrus",
+      "recordId": "bp3d:FMA72688",
+      "sourceMeshId": "FJ1746",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72688",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1747",
+      "nodeName": "partof:FJ1747__Right inferior temporal gyrus",
+      "recordId": "bp3d:FMA72687",
+      "sourceMeshId": "FJ1747",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72687",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1748",
+      "nodeName": "partof:FJ1748__Left insula",
+      "recordId": "bp3d:FMA72978",
+      "sourceMeshId": "FJ1748",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72978",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1749",
+      "nodeName": "partof:FJ1749__Right insula",
+      "recordId": "bp3d:FMA72977",
+      "sourceMeshId": "FJ1749",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72977",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1750",
+      "nodeName": "partof:FJ1750__Left internal capsule",
+      "recordId": "bp3d:FMA72907",
+      "sourceMeshId": "FJ1750",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72907",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1751",
+      "nodeName": "partof:FJ1751__Right internal capsule",
+      "recordId": "bp3d:FMA72906",
+      "sourceMeshId": "FJ1751",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72906",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1758",
+      "nodeName": "partof:FJ1758__White matter of left cerebral hemisphere",
+      "recordId": "bp3d:FMA260794",
+      "sourceMeshId": "FJ1758",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA260794",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1759",
+      "nodeName": "partof:FJ1759__Left hippocampus",
+      "recordId": "bp3d:FMA72714",
+      "sourceMeshId": "FJ1759",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72714",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1760",
+      "nodeName": "partof:FJ1760__Hypothalamus",
+      "recordId": "bp3d:FMA62008",
+      "sourceMeshId": "FJ1760",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA62008",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1762",
+      "nodeName": "partof:FJ1762__Left inferior colliculus",
+      "recordId": "bp3d:FMA73435",
+      "sourceMeshId": "FJ1762",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA73435",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1767",
+      "nodeName": "partof:FJ1767__Left lateral ventricle",
+      "recordId": "bp3d:FMA78450",
+      "sourceMeshId": "FJ1767",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA78450",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1769",
+      "nodeName": "partof:FJ1769__Medulla oblongata",
+      "recordId": "bp3d:FMA62004",
+      "sourceMeshId": "FJ1769",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA62004",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1770",
+      "nodeName": "partof:FJ1770__Midbrain",
+      "recordId": "bp3d:FMA61993",
+      "sourceMeshId": "FJ1770",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA61993",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1775",
+      "nodeName": "partof:FJ1775__Pons",
+      "recordId": "bp3d:FMA67943",
+      "sourceMeshId": "FJ1775",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA67943",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1779",
+      "nodeName": "partof:FJ1779__Left superior colliculus",
+      "recordId": "bp3d:FMA73423",
+      "sourceMeshId": "FJ1779",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA73423",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1780",
+      "nodeName": "partof:FJ1780__Tuber cinereum",
+      "recordId": "bp3d:FMA62327",
+      "sourceMeshId": "FJ1780",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA62327",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1781",
+      "nodeName": "partof:FJ1781__Cerebellum",
+      "recordId": "bp3d:FMA67944",
+      "sourceMeshId": "FJ1781",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA67944",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1783",
+      "nodeName": "partof:FJ1783__Left fusiform gyrus",
+      "recordId": "bp3d:FMA72690",
+      "sourceMeshId": "FJ1783",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72690",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1784",
+      "nodeName": "partof:FJ1784__Right fusiform gyrus",
+      "recordId": "bp3d:FMA72689",
+      "sourceMeshId": "FJ1784",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72689",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1785",
+      "nodeName": "partof:FJ1785__Left parahippocampal gyrus",
+      "recordId": "bp3d:FMA72706",
+      "sourceMeshId": "FJ1785",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72706",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1786",
+      "nodeName": "partof:FJ1786__Right parahippocampal gyrus",
+      "recordId": "bp3d:FMA72705",
+      "sourceMeshId": "FJ1786",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72705",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1787",
+      "nodeName": "partof:FJ1787__Left middle frontal gyrus",
+      "recordId": "bp3d:FMA72656",
+      "sourceMeshId": "FJ1787",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72656",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1788",
+      "nodeName": "partof:FJ1788__Right middle frontal gyrus",
+      "recordId": "bp3d:FMA72655",
+      "sourceMeshId": "FJ1788",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72655",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1789",
+      "nodeName": "partof:FJ1789__Left middle temporal gyrus",
+      "recordId": "bp3d:FMA72686",
+      "sourceMeshId": "FJ1789",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72686",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1790",
+      "nodeName": "partof:FJ1790__Right middle temporal gyrus",
+      "recordId": "bp3d:FMA72685",
+      "sourceMeshId": "FJ1790",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72685",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1791",
+      "nodeName": "partof:FJ1791__Left occipital lobe",
+      "recordId": "bp3d:FMA72976",
+      "sourceMeshId": "FJ1791",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72976",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1792",
+      "nodeName": "partof:FJ1792__Right occipital lobe",
+      "recordId": "bp3d:FMA72975",
+      "sourceMeshId": "FJ1792",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72975",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1795",
+      "nodeName": "partof:FJ1795__Pineal body",
+      "recordId": "bp3d:FMA62033",
+      "sourceMeshId": "FJ1795",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA62033",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1797",
+      "nodeName": "partof:FJ1797__Left postcentral gyrus",
+      "recordId": "bp3d:FMA72666",
+      "sourceMeshId": "FJ1797",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72666",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1798",
+      "nodeName": "partof:FJ1798__Right postcentral gyrus",
+      "recordId": "bp3d:FMA72665",
+      "sourceMeshId": "FJ1798",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72665",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1800",
+      "nodeName": "partof:FJ1800__Left precentral gyrus",
+      "recordId": "bp3d:FMA72662",
+      "sourceMeshId": "FJ1800",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72662",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1801",
+      "nodeName": "partof:FJ1801__Right precentral gyrus",
+      "recordId": "bp3d:FMA72661",
+      "sourceMeshId": "FJ1801",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72661",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1806",
+      "nodeName": "partof:FJ1806__White matter of right cerebral hemisphere",
+      "recordId": "bp3d:FMA260791",
+      "sourceMeshId": "FJ1806",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA260791",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1807",
+      "nodeName": "partof:FJ1807__Right hippocampus",
+      "recordId": "bp3d:FMA72713",
+      "sourceMeshId": "FJ1807",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72713",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1808",
+      "nodeName": "partof:FJ1808__Hypothalamus",
+      "recordId": "bp3d:FMA62008",
+      "sourceMeshId": "FJ1808",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA62008",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1810",
+      "nodeName": "partof:FJ1810__Right inferior colliculus",
+      "recordId": "bp3d:FMA73434",
+      "sourceMeshId": "FJ1810",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA73434",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1814",
+      "nodeName": "partof:FJ1814__Right lateral ventricle",
+      "recordId": "bp3d:FMA78449",
+      "sourceMeshId": "FJ1814",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA78449",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1817",
+      "nodeName": "partof:FJ1817__Midbrain",
+      "recordId": "bp3d:FMA61993",
+      "sourceMeshId": "FJ1817",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA61993",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1822",
+      "nodeName": "partof:FJ1822__Pons",
+      "recordId": "bp3d:FMA67943",
+      "sourceMeshId": "FJ1822",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA67943",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1826",
+      "nodeName": "partof:FJ1826__Right superior colliculus",
+      "recordId": "bp3d:FMA73422",
+      "sourceMeshId": "FJ1826",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA73422",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1828",
+      "nodeName": "partof:FJ1828__Tuber cinereum",
+      "recordId": "bp3d:FMA62327",
+      "sourceMeshId": "FJ1828",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA62327",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1830",
+      "nodeName": "partof:FJ1830__Cerebellum",
+      "recordId": "bp3d:FMA67944",
+      "sourceMeshId": "FJ1830",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA67944",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1831",
+      "nodeName": "partof:FJ1831__Medulla oblongata",
+      "recordId": "bp3d:FMA62004",
+      "sourceMeshId": "FJ1831",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA62004",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1833",
+      "nodeName": "partof:FJ1833__Left superior frontal gyrus",
+      "recordId": "bp3d:FMA72654",
+      "sourceMeshId": "FJ1833",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72654",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1834",
+      "nodeName": "partof:FJ1834__Right superior frontal gyrus",
+      "recordId": "bp3d:FMA72653",
+      "sourceMeshId": "FJ1834",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72653",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1835",
+      "nodeName": "partof:FJ1835__Left superior parietal lobule",
+      "recordId": "bp3d:FMA72672",
+      "sourceMeshId": "FJ1835",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72672",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1836",
+      "nodeName": "partof:FJ1836__Right superior parietal lobule",
+      "recordId": "bp3d:FMA72671",
+      "sourceMeshId": "FJ1836",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72671",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1841",
+      "nodeName": "partof:FJ1841__Left supramarginal gyrus",
+      "recordId": "bp3d:FMA72668",
+      "sourceMeshId": "FJ1841",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72668",
+      "systemIds": [
+        "system:nervous"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1842",
+      "nodeName": "partof:FJ1842__Right supramarginal gyrus",
+      "recordId": "bp3d:FMA72667",
+      "sourceMeshId": "FJ1842",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA72667",
+      "systemIds": [
+        "system:nervous"
+      ]
+    }
+  ]
+}

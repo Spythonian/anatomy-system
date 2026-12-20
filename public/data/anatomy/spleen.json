@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "assetId": "spleen",
+  "modelUrl": "/models/bodyparts3d/spleen.glb",
+  "records": [
+    {
+      "id": "bp3d:FMA7196",
+      "name": "Spleen",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:lymphatic"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    }
+  ],
+  "bindings": [
+    {
+      "meshId": "isa:FJ2561",
+      "nodeName": "isa:FJ2561__Spleen",
+      "recordId": "bp3d:FMA7196",
+      "sourceMeshId": "FJ2561",
+      "sourceTree": "isa",
+      "sourceAnatomicalId": "bp3d:FMA7196",
+      "systemIds": [
+        "system:lymphatic"
+      ]
+    }
+  ]
+}

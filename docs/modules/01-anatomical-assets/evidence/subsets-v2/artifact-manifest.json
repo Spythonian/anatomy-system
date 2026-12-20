@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-20",
+  "files": [
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/subsets-v2/partof_element_parts.txt",
+      "bytes": 651179,
+      "sha256": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/subsets-v2/mapping-audit.json",
+      "bytes": 2451,
+      "sha256": "077722d3a510b985aeffbbb31b24981164a51a2209d92fadc9d08d8339cf29c7"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/subsets-v2/archive-acquisition.json",
+      "bytes": 1095267,
+      "sha256": "b2339ef9e18e82c5e7889eb87e3d0040781dc707f16ccb877d0de12b4bf0d5ed"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/subsets-v2/isa_element_parts.txt",
+      "bytes": 1142159,
+      "sha256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/subsets-v2/skeleton-front.png",
+      "bytes": 754507,
+      "sha256": "9f13eee5d3973baa6608b1c25864fa3b4dddaebc4f44e300c32258301fe3ee2b"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/subsets-v2/blender-inspection.json",
+      "bytes": 2507374,
+      "sha256": "298876bd7598cf918fc1afa12c646b3846133e29e4fd5d7f714628cc66671661"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/subsets-v2/partof-archive-acquisition.json",
+      "bytes": 1095267,
+      "sha256": "b2339ef9e18e82c5e7889eb87e3d0040781dc707f16ccb877d0de12b4bf0d5ed"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/subsets-v2/partof_parts_list_e.txt",
+      "bytes": 59351,
+      "sha256": "9224080557053e6f1322f1e13ab27f0ecde0db19bb3b505f0631afad230eeebd"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/subsets-v2/isa-archive-acquisition.json",
+      "bytes": 1917892,
+      "sha256": "1b431ceaae5a07bc60a1e9e9b59466410704b299bdddbc607d2639a4e074eda3"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/subsets-v2/isa_parts_list_e.txt",
+      "bytes": 128086,
+      "sha256": "ab7796deedd49205e77f3609a1cb8c53e2bbee14ecb5c9a6ca05227469780513"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/subsets-v2/glb-validation.json",
+      "bytes": 5047,
+      "sha256": "2715fbe2baf650693d5f794c445cc0cee570b0d8e923a08c428d761ad6b053c4"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/subsets-v2/mapping-mismatch-evidence.json",
+      "bytes": 1736,
+      "sha256": "d69f29daa573b128385c844c7a901c18017e06c739481b2d16ab857a6703b8ae"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/subsets-v2/subset-manifest.json",
+      "bytes": 1680644,
+      "sha256": "900ea0625c6c8514d89d05eb4cec78c1c269241e0ec8ca922fbec52fc276746d"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/subsets-v2/blender-run.log",
+      "bytes": 322665,
+      "sha256": "ecb220fdefe75acf60bf51282c79d2fbe839594498617c8634f724165deb3921"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/subsets-v2/muscles-front.png",
+      "bytes": 759946,
+      "sha256": "b7c932786b4805c62256be3d331ff1a44edef5ba34645ac80cbb6eb300cfee1a"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/subsets-v2/organs-front.png",
+      "bytes": 655686,
+      "sha256": "c57ca4495692e064c1890dd0f9ed792d42428083705c48977577aa6414c12aa5"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/assembly.blend",
+      "bytes": 247660775,
+      "sha256": "677abc12a9d7c0a0be94ed483edcb234b30d866b9f8962be935825e9b76fc18e"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/heart.glb",
+      "bytes": 2212732,
+      "sha256": "e69b8807e9982a164ffd0ef52c2046a1c6535f118a8348585a9ae53bda306ff4"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/pancreas.glb",
+      "bytes": 420932,
+      "sha256": "fe1a9abe21ad9ee350099cf920e1aeeaccafa0a610db95d46aeccac92f8019a7"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/PROVENANCE.json",
+      "bytes": 4302201,
+      "sha256": "71b685b8574f0340036bfbbb4c56f477252990b0e72ec7ada3110f62b14b9912"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/assembled-subsets.glb",
+      "bytes": 77991060,
+      "sha256": "bb52da40a014096327b6fbbd8fc33db3cc4ddd304c7b2ff0c60a0601ab0a613a"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/skeleton-bones.glb",
+      "bytes": 10086420,
+      "sha256": "51579f6a4e65145e0dda5c39687166e6f67e64a5745f1eb2c91296c879879e15"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/README.md",
+      "bytes": 2593,
+      "sha256": "4f9d706282d00b3cf7b35d7f263f1433a88d4acd0cd9fdf3d402065d8ee03a3a"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/stomach.glb",
+      "bytes": 36992,
+      "sha256": "84c1727345d66005a261d2f6de9b630c1d7097f2d9a7548f49b703f0dcce7a2a"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/muscles.glb",
+      "bytes": 52021528,
+      "sha256": "f83c9d60e4827adf121c6d499c983d8ce6567d94edbeb538aa1535101429b72b"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/left-kidney.glb",
+      "bytes": 58036,
+      "sha256": "af0b601013e712d515889e2c939286f68a179244439381fca1811508c7354853"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/right-kidney.glb",
+      "bytes": 45992,
+      "sha256": "5b47f8babde2fda40f3e65ca1bd03c3b3205da44a1d4c5ccfc154449bded0705"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/brain.glb",
+      "bytes": 6333440,
+      "sha256": "ecf93c7ac602ca2e1201a7143c29a36b9e763c0fcc7c6a62ea38badc7f6faf86"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/right-lung.glb",
+      "bytes": 1789212,
+      "sha256": "056d3184feb190988364be1548bd6d182585b14d831efbbfc02ee2ae80aaad66"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/left-lung.glb",
+      "bytes": 1079636,
+      "sha256": "f65f46918f7acdbe630480b30a2be697d391099edd32e644172c6872746c2cc7"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/liver.glb",
+      "bytes": 3894684,
+      "sha256": "33ab39956343162e19213831b3255b86ac3ef70b8a988a48a3f78653b29327f4"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/subsets-v2/spleen.glb",
+      "bytes": 28684,
+      "sha256": "7725aede7245c65ba3a272699b5ece943b048d1ecfa28a5731ba9285f148bf1e"
+    },
+    {
+      "file": "scripts/acquire-bodyparts3d-subsets.py",
+      "bytes": 3273,
+      "sha256": "a76c5e5cbb11027f1e2c9cf209a2d3f0e312f66b6a9837fb798ae7d5bae50bb1"
+    },
+    {
+      "file": "scripts/audit-bodyparts3d-subsets.py",
+      "bytes": 4088,
+      "sha256": "3f2fa0f5665539d900b4a0efd03cf5224309243eab7eff6d56c969463d443dee"
+    },
+    {
+      "file": "scripts/assemble-bodyparts3d-subsets.py",
+      "bytes": 8582,
+      "sha256": "f49e26d933aa2404bb981d580224165329b42fdd99697c31ecb1c915133d2ec0"
+    },
+    {
+      "file": "scripts/verify-bodyparts3d-subsets.mjs",
+      "bytes": 3238,
+      "sha256": "ceb62f25e44baff691c0a24f41673ae851756fc9f6594daee60a654055e793b5"
+    }
+  ]
+}

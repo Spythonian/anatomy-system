@@ -68,3 +68,7 @@ Run `npm run audit:assets` for fingerprints, finite/index/transform checks, boun
 Browser scripts accept `EXPLORER_URL` and `ANATOMY_BROWSER=chromium|firefox|webkit` for a running local production preview. `EXPLORER_URL` must include `/asset-review` for the isolated suite.
 
 # anatomy-system
+
+## Progressive rendering batches
+
+The shared viewer now converts each arriving anatomical asset into one merged render batch while retaining source component IDs, palette, visibility, selection and focus. `npm run verify:batching` compares all actual GLB geometry and CPU ray identities; `npm run verify:batching-browser` adds actual canvas picking, shader diagnostics and WebGL submission checks against a fresh running production build. Geometry checks pass (1,016 canonical components / 14 batches); browser performance acceptance is pending because the sandbox cannot launch Chromium and elevated approval review ran out of workspace credits. See [Module 04 validation](docs/modules/04-body-systems/VALIDATION.md) for the memory trade-off and exact qualification limits.

@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-20",
+  "validation": {
+    "typescript": "passed",
+    "productionBuild": "passed",
+    "compressedGeometry": "passed",
+    "newBrowserSuite": "not executed; browser access unavailable",
+    "anatomicalAcceptance": "pending",
+    "supplementaryLung": "not acquired; automatic review failed because workspace credits exhausted"
+  },
+  "files": [
+    {
+      "path": "docs/modules/01-anatomical-assets/evidence/completion-v3/compressed-validation.json",
+      "bytes": 2867,
+      "sha256": "e2a9cb8860907f029aa0ffbca7c236d2618b07c4feb557e91c1e1a40711454d8"
+    },
+    {
+      "path": "docs/modules/01-anatomical-assets/evidence/completion-v3/compression.json",
+      "bytes": 6838,
+      "sha256": "cdbad0e1db21c865a53cf0b385fca59388d7160d865a9ce4fd1da38dd32f54ba"
+    },
+    {
+      "path": "docs/modules/01-anatomical-assets/evidence/completion-v3/exact-geometry-duplicates.json",
+      "bytes": 524,
+      "sha256": "3a988fe0394ed184bb94a8ce16d8d85c3240ab316cff85580afbe5d117b58ac0"
+    },
+    {
+      "path": "docs/modules/01-anatomical-assets/evidence/completion-v3/cross-tree-duplicates.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "docs/modules/01-anatomical-assets/evidence/completion-v3/muscle-identity-audit.json",
+      "bytes": 3356,
+      "sha256": "f9ef52cab2ad143816093aac0bc0c026fe534a06155aadee4ddfa3009661e98f"
+    },
+    {
+      "path": "docs/modules/01-anatomical-assets/evidence/completion-v3/hra-tree.json",
+      "bytes": 236620,
+      "sha256": "4d81b4aecf727ebf62896e3ecee5536afcaec058905645e27a3959c0a8a02a8d"
+    },
+    {
+      "path": "public/models/bodyparts3d/heart.glb",
+      "bytes": 1677244,
+      "sha256": "7200cc3c9b35641a6d09b54418d4e4b81c0ea702d917ff6731989c89621fe330"
+    },
+    {
+      "path": "public/models/bodyparts3d/pancreas.glb",
+      "bytes": 306424,
+      "sha256": "0bd8fd3ea9d791cf73739e962710e9588529e5eb5ce414f87837aab0ad2f212e"
+    },
+    {
+      "path": "public/models/bodyparts3d/MESHOPT-LICENSE.md",
+      "bytes": 1079,
+      "sha256": "f03037ca7bad1e3eb7f4a63fa6084a8baabd5ba30d3c239a9a7f35705d873e26"
+    },
+    {
+      "path": "public/models/bodyparts3d/PROVENANCE.json",
+      "bytes": 7358,
+      "sha256": "f688324d7bd44582a394b78a4756dd381df66c0083f3ee511047d268d7f6ad31"
+    },
+    {
+      "path": "public/models/bodyparts3d/skin.glb",
+      "bytes": 2733904,
+      "sha256": "4fa13f925a69d664d4bb738ca75ec914ab4a9ade593c6590f239fefb36419f1f"
+    },
+    {
+      "path": "public/models/bodyparts3d/ATTRIBUTION.md",
+      "bytes": 871,
+      "sha256": "70a48c2f493d37d08ed47a8a958f4fc8aca14d68e771379201bdfcd26a62d0fd"
+    },
+    {
+      "path": "public/models/bodyparts3d/SKIN-SOURCE-PROVENANCE.json",
+      "bytes": 39588,
+      "sha256": "abb47048ae20bf45d7faff5922bdc01806e5cbb0ef0e25c525dbc008a6b84491"
+    },
+    {
+      "path": "public/models/bodyparts3d/skeleton-bones.glb",
+      "bytes": 7458020,
+      "sha256": "cb2fae9b35d1424afa395abbdd58a31bf7b1967dfc166f0f20cd25ae057cf773"
+    },
+    {
+      "path": "public/models/bodyparts3d/stomach.glb",
+      "bytes": 29104,
+      "sha256": "ad25e22c35f6f3ce9da0191820cedfc15746296a1539508569ae0f2bd30bdeef"
+    },
+    {
+      "path": "public/models/bodyparts3d/muscles.glb",
+      "bytes": 35967864,
+      "sha256": "a91987c97620a268ffbcc11c9270db7d0d6319b7d01c816fae908171e61533f1"
+    },
+    {
+      "path": "public/models/bodyparts3d/left-kidney.glb",
+      "bytes": 43660,
+      "sha256": "cf72151dbfbbada103d2d7d9e9d44e4145afc6dcb64bc484237c584c66e72059"
+    },
+    {
+      "path": "public/models/bodyparts3d/SOURCE-PROVENANCE.json",
+      "bytes": 4302201,
+      "sha256": "71b685b8574f0340036bfbbb4c56f477252990b0e72ec7ada3110f62b14b9912"
+    },
+    {
+      "path": "public/models/bodyparts3d/right-kidney.glb",
+      "bytes": 34904,
+      "sha256": "cd8775579764ccfc74c475609433e62f31cadcf9239b77ab9900ec34267628de"
+    },
+    {
+      "path": "public/models/bodyparts3d/brain.glb",
+      "bytes": 4620932,
+      "sha256": "693425f52fe0c56d2f0599155111f681d54ac15a54e3fd718ac7f2ba9c30bcf6"
+    },
+    {
+      "path": "public/models/bodyparts3d/right-lung.glb",
+      "bytes": 1429176,
+      "sha256": "38625c7516ef548ac4403ef03e8ffabd96f1de267f149e2877761a71a8c38025"
+    },
+    {
+      "path": "public/models/bodyparts3d/left-lung.glb",
+      "bytes": 900200,
+      "sha256": "bf89e52843ddb720f04766c0abf76762c204c19dee995a061965e1e92235aa40"
+    },
+    {
+      "path": "public/models/bodyparts3d/liver.glb",
+      "bytes": 2773188,
+      "sha256": "7248da93b550c1b4c81bd95d2f9829ff7701a8be12bc012bb9c2bcacadddd1ac"
+    },
+    {
+      "path": "public/models/bodyparts3d/spleen.glb",
+      "bytes": 22604,
+      "sha256": "2cfa4575440063ecfc6f90268f6793ce1447bd646866941f53c932c213175c22"
+    },
+    {
+      "path": "src/anatomy-engine/asset-scene.tsx",
+      "bytes": 4411,
+      "sha256": "2cdc9302fbef78319bbeadf34b45cbf61b11806732335a126444c8da7c536870"
+    },
+    {
+      "path": "src/anatomy-engine/viewer.tsx",
+      "bytes": 3436,
+      "sha256": "36cdd75e3e2d97310a96f25895e189c4477d5e9898b3297edee0a5bc823ae9b6"
+    },
+    {
+      "path": "src/features/body-explorer/asset-review.tsx",
+      "bytes": 3727,
+      "sha256": "9b34531975de6a01ff8c161a65f14e3b7e3702ab6db35b648ce877ea7eeedabf"
+    },
+    {
+      "path": "src/stores/asset-review.ts",
+      "bytes": 1331,
+      "sha256": "957cb62b16753f9f912c687fce19a2e803aba505bb633011dd6966332f7de72c"
+    },
+    {
+      "path": "scripts/prepare-browser-assets.mjs",
+      "bytes": 4573,
+      "sha256": "f9664117de214ae5a55d48a831059bf19e2f39d7cad8eb2473fae2c5c64ba092"
+    },
+    {
+      "path": "scripts/verify-compressed-assets.mjs",
+      "bytes": 1929,
+      "sha256": "65dbc4757b1738838e59ba023f0d48646921fa6ef94a480ee9529cc69565e0c7"
+    },
+    {
+      "path": "scripts/verify-asset-review.cjs",
+      "bytes": 2711,
+      "sha256": "bc1ee2be805a835632ff27c52a7443cf2d3ebb712f770fe2e4c2552a3edae30d"
+    }
+  ]
+}

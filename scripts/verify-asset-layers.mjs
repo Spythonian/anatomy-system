@@ -1,0 +1,10 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import assert from 'node:assert/strict';
+import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';
+const bytes=readFileSync('third-party/bodyparts3d/prepared/assembly-v1/assembly-compact.glb');
+const {scene}=await new GLTFLoader().parseAsync(bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength),'');
+const count=()=>{let n=0;scene.traverseVisible(o=>{if(o.isMesh)n++});return n};
+const initial=count(),results=[];assert.equal(initial,15);
+scene.traverse(group=>{if(!group.isMesh&&group.userData.layerId){let descendants=0;group.traverse(o=>{if(o.isMesh)descendants++});group.visible=false;const hiddenCount=count();assert.equal(hiddenCount,initial-descendants);group.visible=true;assert.equal(count(),initial);results.push({layerId:group.userData.layerId,descendants,visibleAfterHide:hiddenCount,restored:true})}});
+assert.equal(results.length,5);writeFileSync('docs/modules/01-anatomical-assets/evidence/assembly-v1/layer-restoration.json',JSON.stringify(results,null,2)+'\n');
+console.log('PASS: all five evaluation layer groups independently hide and restore their descendants.');

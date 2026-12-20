@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "assetId": "prostate",
+  "modelUrl": "/models/bodyparts3d/prostate.glb",
+  "records": [
+    {
+      "id": "bp3d:FMA9600",
+      "name": "Prostate",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:reproductive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    }
+  ],
+  "bindings": [
+    {
+      "meshId": "partof:FJ3139",
+      "nodeName": "partof:FJ3139__Prostate",
+      "recordId": "bp3d:FMA9600",
+      "sourceMeshId": "FJ3139",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9600",
+      "systemIds": [
+        "system:reproductive"
+      ]
+    }
+  ]
+}

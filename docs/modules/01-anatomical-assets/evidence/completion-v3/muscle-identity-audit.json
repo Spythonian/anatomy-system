@@ -1,0 +1,148 @@
+[
+  {
+    "sourceMeshId": "FJ1450",
+    "status": "Unresolved leaf identity; minimum source-group memberships documented",
+    "smallestSourceGroups": [
+      {
+        "conceptId": "FMA9623",
+        "name": "perineal muscle",
+        "memberCount": 4,
+        "members": [
+          "FJ1450",
+          "FJ1450M",
+          "FJ2543",
+          "FJ2548"
+        ]
+      },
+      {
+        "conceptId": "FMA19728",
+        "name": "superficial perineal muscle",
+        "memberCount": 4,
+        "members": [
+          "FJ1450",
+          "FJ1450M",
+          "FJ2543",
+          "FJ2548"
+        ]
+      },
+      {
+        "conceptId": "FMA21930",
+        "name": "external anal sphincter",
+        "memberCount": 4,
+        "members": [
+          "FJ1450",
+          "FJ1450M",
+          "FJ2543",
+          "FJ2548"
+        ]
+      }
+    ]
+  },
+  {
+    "sourceMeshId": "FJ1451",
+    "status": "Unresolved leaf identity; minimum source-group memberships documented",
+    "smallestSourceGroups": [
+      {
+        "conceptId": "FMA9756",
+        "name": "external intercostal muscle",
+        "memberCount": 2,
+        "members": [
+          "FJ1451",
+          "FJ1451M"
+        ]
+      }
+    ]
+  },
+  {
+    "sourceMeshId": "FJ1454",
+    "status": "Unresolved leaf identity; minimum source-group memberships documented",
+    "smallestSourceGroups": [
+      {
+        "conceptId": "FMA9758",
+        "name": "innermost intercostal muscle",
+        "memberCount": 2,
+        "members": [
+          "FJ1454",
+          "FJ1454M"
+        ]
+      }
+    ]
+  },
+  {
+    "sourceMeshId": "FJ1455",
+    "status": "Unresolved leaf identity; minimum source-group memberships documented",
+    "smallestSourceGroups": [
+      {
+        "conceptId": "FMA9757",
+        "name": "internal intercostal muscle",
+        "memberCount": 2,
+        "members": [
+          "FJ1455",
+          "FJ1455M"
+        ]
+      }
+    ]
+  },
+  {
+    "sourceMeshId": "FJ1525",
+    "status": "Unresolved leaf identity; minimum source-group memberships documented",
+    "smallestSourceGroups": [
+      {
+        "conceptId": "FMA23083",
+        "name": "thoracic rotator",
+        "memberCount": 2,
+        "members": [
+          "FJ1525",
+          "FJ1525M"
+        ]
+      }
+    ]
+  },
+  {
+    "sourceMeshId": "FJ1543",
+    "status": "Unresolved leaf identity; minimum source-group memberships documented",
+    "smallestSourceGroups": [
+      {
+        "conceptId": "FMA77179",
+        "name": "spinalis",
+        "memberCount": 4,
+        "members": [
+          "FJ1543",
+          "FJ1543M",
+          "FJ1544",
+          "FJ1544M"
+        ]
+      }
+    ]
+  },
+  {
+    "sourceMeshId": "FJ1547",
+    "status": "Unresolved leaf identity; minimum source-group memberships documented",
+    "smallestSourceGroups": [
+      {
+        "conceptId": "FMA22850",
+        "name": "lateral lumbar intertransversarius",
+        "memberCount": 2,
+        "members": [
+          "FJ1547",
+          "FJ1547M"
+        ]
+      }
+    ]
+  },
+  {
+    "sourceMeshId": "FJ1548",
+    "status": "Unresolved leaf identity; minimum source-group memberships documented",
+    "smallestSourceGroups": [
+      {
+        "conceptId": "FMA22851",
+        "name": "medial lumbar intertransversarius",
+        "memberCount": 2,
+        "members": [
+          "FJ1548",
+          "FJ1548M"
+        ]
+      }
+    ]
+  }
+]

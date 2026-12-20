@@ -1,0 +1,15 @@
+{
+  "method": "Exact text equality of positions, normals, face indices and material slots; no tolerance-based spatial or intersection claims",
+  "duplicates": [
+    {
+      "a": "isa:FJ2772",
+      "b": "isa:FJ3201",
+      "finding": "Exact source-geometry text match after removing comments; do not co-render duplicate geometry"
+    },
+    {
+      "a": "partof:FJ1916",
+      "b": "partof:FJ2386",
+      "finding": "Exact source-geometry text match after removing comments; do not co-render duplicate geometry"
+    }
+  ]
+}

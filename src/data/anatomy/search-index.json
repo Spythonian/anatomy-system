@@ -1,0 +1,7660 @@
+[
+  {
+    "id": "bp3d:FMA7163",
+    "name": "Skin",
+    "assetIds": [
+      "skin"
+    ],
+    "meshIds": [
+      "FJ2810"
+    ]
+  },
+  {
+    "id": "bp3d:FMA52749",
+    "name": "Hyoid bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ2772"
+    ]
+  },
+  {
+    "id": "bp3d:FMA16586",
+    "name": "Right hip bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3152"
+    ]
+  },
+  {
+    "id": "bp3d:FMA10037",
+    "name": "Tenth thoracic vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3154"
+    ]
+  },
+  {
+    "id": "bp3d:FMA10059",
+    "name": "Eleventh thoracic vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3155"
+    ]
+  },
+  {
+    "id": "bp3d:FMA10081",
+    "name": "Twelfth thoracic vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3156"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13072",
+    "name": "First lumbar vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3157"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9165",
+    "name": "First thoracic vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3158"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13073",
+    "name": "Second lumbar vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3159"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9187",
+    "name": "Second thoracic vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3160"
+    ]
+  },
+  {
+    "id": "bp3d:FMA12521",
+    "name": "Third cervical vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3161"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13074",
+    "name": "Third lumbar vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3162"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9209",
+    "name": "Third thoracic vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3163"
+    ]
+  },
+  {
+    "id": "bp3d:FMA12522",
+    "name": "Fourth cervical vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3164"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13075",
+    "name": "Fourth lumbar vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3165"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9248",
+    "name": "Fourth thoracic vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3166"
+    ]
+  },
+  {
+    "id": "bp3d:FMA12523",
+    "name": "Fifth cervical vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3167"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13076",
+    "name": "Fifth lumbar vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3168"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9922",
+    "name": "Fifth thoracic vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3169"
+    ]
+  },
+  {
+    "id": "bp3d:FMA12524",
+    "name": "Sixth cervical vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3170"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9945",
+    "name": "Sixth thoracic vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3171"
+    ]
+  },
+  {
+    "id": "bp3d:FMA12525",
+    "name": "Seventh cervical vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3172"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9968",
+    "name": "Seventh thoracic vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3173"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9991",
+    "name": "Eighth thoracic vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3174"
+    ]
+  },
+  {
+    "id": "bp3d:FMA10014",
+    "name": "Ninth thoracic vertebra",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3175"
+    ]
+  },
+  {
+    "id": "bp3d:FMA12519",
+    "name": "Atlas",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3176"
+    ]
+  },
+  {
+    "id": "bp3d:FMA12520",
+    "name": "Axis",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3177"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32653",
+    "name": "Distal phalanx of left second toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3179"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32655",
+    "name": "Distal phalanx of left third toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3180"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32657",
+    "name": "Distal phalanx of left fourth toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3181"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32651",
+    "name": "Distal phalanx of left big toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3182"
+    ]
+  },
+  {
+    "id": "bp3d:FMA23953",
+    "name": "Distal phalanx of left index finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3183"
+    ]
+  },
+  {
+    "id": "bp3d:FMA23959",
+    "name": "Distal phalanx of left little finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3184"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32659",
+    "name": "Distal phalanx of left little toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3185"
+    ]
+  },
+  {
+    "id": "bp3d:FMA23955",
+    "name": "Distal phalanx of left middle finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3186"
+    ]
+  },
+  {
+    "id": "bp3d:FMA23957",
+    "name": "Distal phalanx of left ring finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3187"
+    ]
+  },
+  {
+    "id": "bp3d:FMA23951",
+    "name": "Distal phalanx of left thumb",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3188"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32652",
+    "name": "Distal phalanx of right second toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3189"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32654",
+    "name": "Distal phalanx of right third toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3190"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32656",
+    "name": "Distal phalanx of right fourth toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3191"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32650",
+    "name": "Distal phalanx of right big toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3192"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24460",
+    "name": "Distal phalanx of right index finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3193"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24463",
+    "name": "Distal phalanx of right little finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3194"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32658",
+    "name": "Distal phalanx of right little toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3195"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24461",
+    "name": "Distal phalanx of right middle finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3196"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24462",
+    "name": "Distal phalanx of right ring finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3197"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24459",
+    "name": "Distal phalanx of right thumb",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3198"
+    ]
+  },
+  {
+    "id": "bp3d:FMA52740",
+    "name": "Ethmoid",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3199"
+    ]
+  },
+  {
+    "id": "bp3d:FMA52734",
+    "name": "Frontal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3200"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8472",
+    "name": "Left tenth rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3225"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8532",
+    "name": "Left eleventh rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3226"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8534",
+    "name": "Left twelfth rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3227"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7987",
+    "name": "Left first rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3228"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8012",
+    "name": "Left second rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3229"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8039",
+    "name": "Left third rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3230"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8148",
+    "name": "Left fourth rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3231"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8093",
+    "name": "Left fifth rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3232"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8202",
+    "name": "Left sixth rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3233"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8256",
+    "name": "Left seventh rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3234"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8310",
+    "name": "Left eighth rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3235"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8391",
+    "name": "Left ninth rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3236"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13323",
+    "name": "Left clavicle",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3237"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24465",
+    "name": "Left first metacarpal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3240"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24508",
+    "name": "Left first metatarsal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3241"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24467",
+    "name": "Left second metacarpal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3243"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24510",
+    "name": "Left second metatarsal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3244"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24469",
+    "name": "Left third metacarpal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3246"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24512",
+    "name": "Left third metatarsal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3247"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24471",
+    "name": "Left fourth metacarpal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3249"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24514",
+    "name": "Left fourth metatarsal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3250"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24473",
+    "name": "Left fifth metacarpal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3252"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24516",
+    "name": "Left fifth metatarsal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3253"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24498",
+    "name": "Left calcaneus",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3256"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24447",
+    "name": "Left capitate",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3257"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24529",
+    "name": "Left cuboid bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3258"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24475",
+    "name": "Left femur",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3259"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24481",
+    "name": "Left fibula",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3260"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24449",
+    "name": "Left hamate",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3261"
+    ]
+  },
+  {
+    "id": "bp3d:FMA23131",
+    "name": "Left humerus",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3262"
+    ]
+  },
+  {
+    "id": "bp3d:FMA54738",
+    "name": "Left inferior nasal concha",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3263"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24524",
+    "name": "Left intermediate cuneiform bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3264"
+    ]
+  },
+  {
+    "id": "bp3d:FMA53646",
+    "name": "Left lacrimal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3265"
+    ]
+  },
+  {
+    "id": "bp3d:FMA45098",
+    "name": "Sesamoid bone of left foot",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3266",
+      "isa:FJ3270"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24526",
+    "name": "Left lateral cuneiform bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3267"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24438",
+    "name": "Left lunate",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3268"
+    ]
+  },
+  {
+    "id": "bp3d:FMA53650",
+    "name": "Left maxilla",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3269"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24522",
+    "name": "Left medial cuneiform bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3271"
+    ]
+  },
+  {
+    "id": "bp3d:FMA53648",
+    "name": "Left nasal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3272"
+    ]
+  },
+  {
+    "id": "bp3d:FMA53656",
+    "name": "Left palatine bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3273"
+    ]
+  },
+  {
+    "id": "bp3d:FMA52789",
+    "name": "Left parietal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3274"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24487",
+    "name": "Left patella",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3275"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24442",
+    "name": "Left pisiform",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3276"
+    ]
+  },
+  {
+    "id": "bp3d:FMA23465",
+    "name": "Left radius",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3277"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24436",
+    "name": "Left scaphoid",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3278"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13396",
+    "name": "Left scapula",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3279"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24483",
+    "name": "Left talus",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3280"
+    ]
+  },
+  {
+    "id": "bp3d:FMA52739",
+    "name": "Left temporal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3281"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24478",
+    "name": "Left tibia",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3282"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24444",
+    "name": "Left trapezium",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3283"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24445",
+    "name": "Left trapezoid",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3284"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24440",
+    "name": "Left triquetral",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3285"
+    ]
+  },
+  {
+    "id": "bp3d:FMA23468",
+    "name": "Left ulna",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3286"
+    ]
+  },
+  {
+    "id": "bp3d:FMA52893",
+    "name": "Left zygomatic bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3287"
+    ]
+  },
+  {
+    "id": "bp3d:FMA16587",
+    "name": "Left hip bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3288"
+    ]
+  },
+  {
+    "id": "bp3d:FMA52748",
+    "name": "Mandible",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3289"
+    ]
+  },
+  {
+    "id": "bp3d:FMA23942",
+    "name": "Middle phalanx of left ring finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3291"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24457",
+    "name": "Middle phalanx of right ring finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3292"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32643",
+    "name": "Middle phalanx of left second toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3293"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32645",
+    "name": "Middle phalanx of left third toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3294"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32647",
+    "name": "Middle phalanx of left fourth toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3295"
+    ]
+  },
+  {
+    "id": "bp3d:FMA23938",
+    "name": "Middle phalanx of left index finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3296"
+    ]
+  },
+  {
+    "id": "bp3d:FMA23944",
+    "name": "Middle phalanx of left little finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3297"
+    ]
+  },
+  {
+    "id": "bp3d:FMA230988",
+    "name": "Middle phalanx of left little toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3298"
+    ]
+  },
+  {
+    "id": "bp3d:FMA23940",
+    "name": "Middle phalanx of left middle finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3299"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32642",
+    "name": "Middle phalanx of right second toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3300"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32644",
+    "name": "Middle phalanx of right third toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3301"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32646",
+    "name": "Middle phalanx of right fourth toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3302"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24455",
+    "name": "Middle phalanx of right index finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3303"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24458",
+    "name": "Middle phalanx of right little finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3304"
+    ]
+  },
+  {
+    "id": "bp3d:FMA230986",
+    "name": "Middle phalanx of right little toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3305"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24456",
+    "name": "Middle phalanx of right middle finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3306"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24501",
+    "name": "Navicular bone of left foot",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3307"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24500",
+    "name": "Navicular bone of right foot",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3308"
+    ]
+  },
+  {
+    "id": "bp3d:FMA52735",
+    "name": "Occipital bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3309"
+    ]
+  },
+  {
+    "id": "bp3d:FMA43253",
+    "name": "Proximal phalanx of right big toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3310"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32637",
+    "name": "Proximal phalanx of left third toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3311"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32639",
+    "name": "Proximal phalanx of left fourth toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3312"
+    ]
+  },
+  {
+    "id": "bp3d:FMA71915",
+    "name": "Proximal phalanx of left index finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3313"
+    ]
+  },
+  {
+    "id": "bp3d:FMA66791",
+    "name": "Proximal phalanx of left little finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3314"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32641",
+    "name": "Proximal phalanx of left little toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3315"
+    ]
+  },
+  {
+    "id": "bp3d:FMA71908",
+    "name": "Proximal phalanx of left middle finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3316"
+    ]
+  },
+  {
+    "id": "bp3d:FMA71916",
+    "name": "Proximal phalanx of left ring finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3317"
+    ]
+  },
+  {
+    "id": "bp3d:FMA65470",
+    "name": "Proximal phalanx of left thumb",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3318"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32634",
+    "name": "Proximal phalanx of right second toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3319"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32636",
+    "name": "Proximal phalanx of right third toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3320"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32638",
+    "name": "Proximal phalanx of right fourth toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3321"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24451",
+    "name": "Proximal phalanx of right index finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3322"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24454",
+    "name": "Proximal phalanx of right little finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3323"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32640",
+    "name": "Proximal phalanx of right little toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3324"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24452",
+    "name": "Proximal phalanx of right middle finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3325"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24453",
+    "name": "Proximal phalanx of right ring finger",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3326"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24450",
+    "name": "Proximal phalanx of right thumb",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3327"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32635",
+    "name": "Proximal phalanx of left second toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3328"
+    ]
+  },
+  {
+    "id": "bp3d:FMA43254",
+    "name": "Proximal phalanx of left big toe",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3329"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8445",
+    "name": "Right tenth rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3330"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8531",
+    "name": "Right eleventh rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3331"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8533",
+    "name": "Right twelfth rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3332"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7857",
+    "name": "Right first rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3334"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7882",
+    "name": "Right second rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3336"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7909",
+    "name": "Right third rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3338"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7957",
+    "name": "Right fourth rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3340"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8066",
+    "name": "Right fifth rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3342"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8175",
+    "name": "Right sixth rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3344"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8229",
+    "name": "Right seventh rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3346"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8283",
+    "name": "Right eighth rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3347"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8364",
+    "name": "Right ninth rib",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3348"
+    ]
+  },
+  {
+    "id": "bp3d:FMA23464",
+    "name": "Right radius",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3349"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24464",
+    "name": "Right first metacarpal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3350"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24507",
+    "name": "Right first metatarsal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3351"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24466",
+    "name": "Right second metacarpal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3352"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24509",
+    "name": "Right second metatarsal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3353"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24468",
+    "name": "Right third metacarpal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3354"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24511",
+    "name": "Right third metatarsal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3355"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24470",
+    "name": "Right fourth metacarpal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3356"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24513",
+    "name": "Right fourth metatarsal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3357"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24472",
+    "name": "Right fifth metacarpal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3358"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24515",
+    "name": "Right fifth metatarsal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3359"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24497",
+    "name": "Right calcaneus",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3360"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24446",
+    "name": "Right capitate",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3361"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13322",
+    "name": "Right clavicle",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3362"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24528",
+    "name": "Right cuboid bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3364"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24474",
+    "name": "Right femur",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3365"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24480",
+    "name": "Right fibula",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3366"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24448",
+    "name": "Right hamate",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3367"
+    ]
+  },
+  {
+    "id": "bp3d:FMA23130",
+    "name": "Right humerus",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3368"
+    ]
+  },
+  {
+    "id": "bp3d:FMA54737",
+    "name": "Right inferior nasal concha",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3369"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24523",
+    "name": "Right intermediate cuneiform bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3370"
+    ]
+  },
+  {
+    "id": "bp3d:FMA53645",
+    "name": "Right lacrimal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3371"
+    ]
+  },
+  {
+    "id": "bp3d:FMA45097",
+    "name": "Sesamoid bone of right foot",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3372",
+      "isa:FJ3376"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24525",
+    "name": "Right lateral cuneiform bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3373"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24437",
+    "name": "Right lunate",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3374"
+    ]
+  },
+  {
+    "id": "bp3d:FMA53649",
+    "name": "Right maxilla",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3375"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24521",
+    "name": "Right medial cuneiform bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3377"
+    ]
+  },
+  {
+    "id": "bp3d:FMA53647",
+    "name": "Right nasal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3378"
+    ]
+  },
+  {
+    "id": "bp3d:FMA53655",
+    "name": "Right palatine bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3379"
+    ]
+  },
+  {
+    "id": "bp3d:FMA52788",
+    "name": "Right parietal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3380"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24486",
+    "name": "Right patella",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3381"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24441",
+    "name": "Right pisiform",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3382"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24435",
+    "name": "Right scaphoid",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3383"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13395",
+    "name": "Right scapula",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3384"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24482",
+    "name": "Right talus",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3385"
+    ]
+  },
+  {
+    "id": "bp3d:FMA52738",
+    "name": "Right temporal bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3386"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24477",
+    "name": "Right tibia",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3387"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24443",
+    "name": "Right trapezium",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3388"
+    ]
+  },
+  {
+    "id": "bp3d:FMA23725",
+    "name": "Right trapezoid",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3389"
+    ]
+  },
+  {
+    "id": "bp3d:FMA24439",
+    "name": "Right triquetral",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3390"
+    ]
+  },
+  {
+    "id": "bp3d:FMA23467",
+    "name": "Right ulna",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3391"
+    ]
+  },
+  {
+    "id": "bp3d:FMA52892",
+    "name": "Right zygomatic bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3392"
+    ]
+  },
+  {
+    "id": "bp3d:FMA16202",
+    "name": "Sacrum",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3393"
+    ]
+  },
+  {
+    "id": "bp3d:FMA52736",
+    "name": "Sphenoid bone",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3394"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9710",
+    "name": "Vomer",
+    "assetIds": [
+      "skeleton-bones"
+    ],
+    "meshIds": [
+      "isa:FJ3395"
+    ]
+  },
+  {
+    "id": "bp3d:FMA49051",
+    "name": "Left inferior oblique",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1294"
+    ]
+  },
+  {
+    "id": "bp3d:FMA49047",
+    "name": "Left inferior rectus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1295"
+    ]
+  },
+  {
+    "id": "bp3d:FMA49055",
+    "name": "Left lateral rectus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1304"
+    ]
+  },
+  {
+    "id": "bp3d:FMA49049",
+    "name": "Left levator palpebrae superioris",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1306"
+    ]
+  },
+  {
+    "id": "bp3d:FMA49057",
+    "name": "Left medial rectus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1308"
+    ]
+  },
+  {
+    "id": "bp3d:FMA49053",
+    "name": "Left superior oblique",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1322"
+    ]
+  },
+  {
+    "id": "bp3d:FMA49045",
+    "name": "Left superior rectus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1323"
+    ]
+  },
+  {
+    "id": "bp3d:FMA49050",
+    "name": "Right inferior oblique",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1345"
+    ]
+  },
+  {
+    "id": "bp3d:FMA49046",
+    "name": "Right inferior rectus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1346"
+    ]
+  },
+  {
+    "id": "bp3d:FMA49054",
+    "name": "Right lateral rectus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1355"
+    ]
+  },
+  {
+    "id": "bp3d:FMA49048",
+    "name": "Right levator palpebrae superioris",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1357"
+    ]
+  },
+  {
+    "id": "bp3d:FMA49056",
+    "name": "Right medial rectus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1359"
+    ]
+  },
+  {
+    "id": "bp3d:FMA49052",
+    "name": "Right superior oblique",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1373"
+    ]
+  },
+  {
+    "id": "bp3d:FMA49044",
+    "name": "Right superior rectus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1374"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37717",
+    "name": "First lumbrical of right foot",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1383"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37718",
+    "name": "First lumbrical of left foot",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1383M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37745",
+    "name": "First plantar interosseous of right foot",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1384"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37746",
+    "name": "First plantar interosseous of left foot",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1384M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37719",
+    "name": "Second lumbrical of right foot",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1385"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37720",
+    "name": "Second lumbrical of left foot",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1385M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37743",
+    "name": "Second plantar interosseous of right foot",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1386"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37744",
+    "name": "Second plantar interosseous of left foot",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1386M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37485",
+    "name": "Third lumbrical of right foot",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1387"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37486",
+    "name": "Third lumbrical of left foot",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1387M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37741",
+    "name": "Third plantar interosseous of right foot",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1388"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37742",
+    "name": "Third plantar interosseous of left foot",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1388M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37483",
+    "name": "Fourth lumbrical of right foot",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1389"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37484",
+    "name": "Fourth lumbrical of left foot",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1389M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37463",
+    "name": "Abductor digiti minimi of right foot",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1390"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37464",
+    "name": "Abductor digiti minimi of left foot",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1390M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37471",
+    "name": "Flexor digiti minimi brevis of right foot",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1391"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37472",
+    "name": "Flexor digiti minimi brevis of left foot",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1391M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA86034",
+    "name": "Opponens digiti minimi of right foot",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1399"
+    ]
+  },
+  {
+    "id": "bp3d:FMA86035",
+    "name": "Opponens digiti minimi of left foot",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1399M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37459",
+    "name": "Right abductor hallucis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1400"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37460",
+    "name": "Left abductor hallucis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1400M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22452",
+    "name": "Right adductor brevis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1401"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22454",
+    "name": "Left adductor brevis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1401M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22456",
+    "name": "Right adductor longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1402"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22457",
+    "name": "Left adductor longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1402M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22459",
+    "name": "Right adductor magnus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1403"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22460",
+    "name": "Left adductor magnus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1403M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA43886",
+    "name": "Right adductor minimus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1404"
+    ]
+  },
+  {
+    "id": "bp3d:FMA43887",
+    "name": "Left adductor minimus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1404M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22548",
+    "name": "Right extensor digitorum longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1406"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22549",
+    "name": "Left extensor digitorum longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1406M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA51144",
+    "name": "Right extensor hallucis brevis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1407"
+    ]
+  },
+  {
+    "id": "bp3d:FMA51145",
+    "name": "Left extensor hallucis brevis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1407M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22546",
+    "name": "Right extensor hallucis longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1408"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22547",
+    "name": "Left extensor hallucis longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1408M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22554",
+    "name": "Right fibularis brevis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1409"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22555",
+    "name": "Left fibularis brevis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1409M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22552",
+    "name": "Right fibularis longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1410"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22553",
+    "name": "Left fibularis longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1410M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22550",
+    "name": "Right fibularis tertius",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1411"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22551",
+    "name": "Left fibularis tertius",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1411M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37465",
+    "name": "Right flexor accessorius",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1412"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37466",
+    "name": "Left flexor accessorius",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1412M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37461",
+    "name": "Right flexor digitorum brevis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1413"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37462",
+    "name": "Left flexor digitorum brevis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1413M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA65016",
+    "name": "Right flexor digitorum longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1414"
+    ]
+  },
+  {
+    "id": "bp3d:FMA65017",
+    "name": "Left flexor digitorum longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1414M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA65014",
+    "name": "Right flexor hallucis longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1415"
+    ]
+  },
+  {
+    "id": "bp3d:FMA65015",
+    "name": "Left flexor hallucis longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1415M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22336",
+    "name": "Right gemellus inferior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1416"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22337",
+    "name": "Left gemellus inferior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1416M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22334",
+    "name": "Right gemellus superior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1417"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22335",
+    "name": "Left gemellus superior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1417M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22328",
+    "name": "Right gluteus maximus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1418"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22329",
+    "name": "Left gluteus maximus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1418M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22330",
+    "name": "Right gluteus medius",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1419"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22331",
+    "name": "Left gluteus medius",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1419M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22332",
+    "name": "Right gluteus minimus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1420"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22333",
+    "name": "Left gluteus minimus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1420M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA43883",
+    "name": "Right gracilis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1421"
+    ]
+  },
+  {
+    "id": "bp3d:FMA43884",
+    "name": "Left gracilis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1421M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22322",
+    "name": "Right iliacus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1422"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22323",
+    "name": "Left iliacus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1422M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22326",
+    "name": "Right obturator externus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1425"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22327",
+    "name": "Left obturator externus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1425M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22324",
+    "name": "Right obturator internus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1426"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22325",
+    "name": "Left obturator internus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1426M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22450",
+    "name": "Right pectineus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1427"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22451",
+    "name": "Left pectineus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1427M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22340",
+    "name": "Right piriformis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1428"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22341",
+    "name": "Left piriformis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1428M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22560",
+    "name": "Right plantaris",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1429"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22561",
+    "name": "Left plantaris",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1429M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22591",
+    "name": "Right popliteus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1430"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22592",
+    "name": "Left popliteus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1430M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22342",
+    "name": "Right psoas major",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1431"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22343",
+    "name": "Left psoas major",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1431M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22338",
+    "name": "Right quadratus femoris",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1432"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22339",
+    "name": "Left quadratus femoris",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1432M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22354",
+    "name": "Right sartorius",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1434"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22355",
+    "name": "Left sartorius",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1434M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22448",
+    "name": "Right semimembranosus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1435"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22449",
+    "name": "Left semimembranosus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1435M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22358",
+    "name": "Right semitendinosus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1436"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22359",
+    "name": "Left semitendinosus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1436M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22558",
+    "name": "Right soleus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1437"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22559",
+    "name": "Left soleus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1437M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22425",
+    "name": "Right tensor fasciae latae",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1438"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22426",
+    "name": "Left tensor fasciae latae",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1438M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22544",
+    "name": "Right tibialis anterior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1439"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22545",
+    "name": "Left tibialis anterior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1439M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA65018",
+    "name": "Right tibialis posterior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1440"
+    ]
+  },
+  {
+    "id": "bp3d:FMA65019",
+    "name": "Left tibialis posterior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1440M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46444",
+    "name": "Left coccygeus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1449M",
+      "isa:FJ2542"
+    ]
+  },
+  {
+    "id": "bp3d:unresolved:isa:FJ1450",
+    "name": "Unidentified source mesh FJ1450",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1450"
+    ]
+  },
+  {
+    "id": "bp3d:FMA21930",
+    "name": "External anal sphincter",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1450M",
+      "isa:FJ2543",
+      "isa:FJ2548"
+    ]
+  },
+  {
+    "id": "bp3d:unresolved:isa:FJ1451",
+    "name": "Unidentified source mesh FJ1451",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1451"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9756",
+    "name": "External intercostal muscle",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1451M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13336",
+    "name": "Right external oblique",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1452"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13337",
+    "name": "Left external oblique",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1452M"
+    ]
+  },
+  {
+    "id": "bp3d:unresolved:isa:FJ1454",
+    "name": "Unidentified source mesh FJ1454",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1454"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9758",
+    "name": "Innermost intercostal muscle",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1454M"
+    ]
+  },
+  {
+    "id": "bp3d:unresolved:isa:FJ1455",
+    "name": "Unidentified source mesh FJ1455",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1455"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9757",
+    "name": "Internal intercostal muscle",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1455M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13375",
+    "name": "Right pectoralis minor",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1456"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13376",
+    "name": "Left pectoralis minor",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1456M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13398",
+    "name": "Right serratus anterior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1459"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13399",
+    "name": "Left serratus anterior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1459M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13412",
+    "name": "Right subclavius",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1460"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13411",
+    "name": "Left subclavius",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1460M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9761",
+    "name": "Right transversus thoracis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1461"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9762",
+    "name": "Left transversus thoracis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1461M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37396",
+    "name": "Abductor digiti minimi of right hand",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1466"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37397",
+    "name": "Abductor digiti minimi of left hand",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1466M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37389",
+    "name": "Left flexor pollicis brevis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1469"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37388",
+    "name": "Right flexor pollicis brevis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1469M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37398",
+    "name": "Flexor digiti minimi brevis of right hand",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1470"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37399",
+    "name": "Flexor digiti minimi brevis of left hand",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1470M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38507",
+    "name": "Right extensor carpi ulnaris",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1472",
+      "isa:FJ1517"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38508",
+    "name": "Left extensor carpi ulnaris",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1472M",
+      "isa:FJ1517M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38470",
+    "name": "Right flexor digitorum superficialis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1475",
+      "isa:FJ1499"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38471",
+    "name": "Left flexor digitorum superficialis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1475M",
+      "isa:FJ1499M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37400",
+    "name": "Opponens digiti minimi of right hand",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1482"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37401",
+    "name": "Opponens digiti minimi of left hand",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1482M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37386",
+    "name": "Right abductor pollicis brevis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1483"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37387",
+    "name": "Left abductor pollicis brevis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1483M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38516",
+    "name": "Right abductor pollicis longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1484"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38517",
+    "name": "Left abductor pollicis longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1484M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37705",
+    "name": "Right anconeus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1485"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37706",
+    "name": "Left anconeus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1485M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37668",
+    "name": "Right brachialis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1486"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37669",
+    "name": "Left brachialis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1486M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38486",
+    "name": "Right brachioradialis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1487"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38487",
+    "name": "Left brachioradialis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1487M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37665",
+    "name": "Right coracobrachialis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1488"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37666",
+    "name": "Left coracobrachialis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1488M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38498",
+    "name": "Right extensor carpi radialis brevis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1489"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38499",
+    "name": "Left extensor carpi radialis brevis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1489M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38495",
+    "name": "Right extensor carpi radialis longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1490"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38496",
+    "name": "Left extensor carpi radialis longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1490M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38504",
+    "name": "Right extensor digiti minimi",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1491"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38505",
+    "name": "Left extensor digiti minimi",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1491M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38501",
+    "name": "Right extensor digitorum",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1492"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38502",
+    "name": "Left extensor digitorum",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1492M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38525",
+    "name": "Right extensor indicis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1493"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38526",
+    "name": "Left extensor indicis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1493M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38519",
+    "name": "Right extensor pollicis brevis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1494"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38520",
+    "name": "Left extensor pollicis brevis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1494M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38522",
+    "name": "Right extensor pollicis longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1495"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38523",
+    "name": "Left extensor pollicis longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1495M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38460",
+    "name": "Right flexor carpi radialis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1496"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38461",
+    "name": "Left flexor carpi radialis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1496M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38479",
+    "name": "Right flexor digitorum profundus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1497"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38480",
+    "name": "Left flexor digitorum profundus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1497M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38482",
+    "name": "Right flexor pollicis longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1498"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38484",
+    "name": "Left flexor pollicis longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1498M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32547",
+    "name": "Right infraspinatus muscle",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1500"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32548",
+    "name": "Left infraspinatus muscle",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1500M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37390",
+    "name": "Right opponens pollicis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1501"
+    ]
+  },
+  {
+    "id": "bp3d:FMA37391",
+    "name": "Left opponens pollicis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1501M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38463",
+    "name": "Right palmaris longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1502"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38464",
+    "name": "Left palmaris longus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1502M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38454",
+    "name": "Right pronator quadratus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1503"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38455",
+    "name": "Left pronator quadratus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1503M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13414",
+    "name": "Right subscapularis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1504"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13415",
+    "name": "Left subscapularis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1504M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38513",
+    "name": "Right supinator",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1505"
+    ]
+  },
+  {
+    "id": "bp3d:FMA38514",
+    "name": "Left supinator",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1505M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32544",
+    "name": "Right supraspinatus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1506"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32545",
+    "name": "Left supraspinatus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1506M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32551",
+    "name": "Right teres major",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1507"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32552",
+    "name": "Left teres major",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1507M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32553",
+    "name": "Right teres minor",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1508"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32554",
+    "name": "Left teres minor",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1508M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA23089",
+    "name": "Right lumbar rotator",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1522"
+    ]
+  },
+  {
+    "id": "bp3d:FMA23090",
+    "name": "Left lumbar rotator",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1522M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA81752",
+    "name": "Right cervical rotator",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1524"
+    ]
+  },
+  {
+    "id": "bp3d:FMA81753",
+    "name": "Left cervical rotator",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1524M"
+    ]
+  },
+  {
+    "id": "bp3d:unresolved:isa:FJ1525",
+    "name": "Unidentified source mesh FJ1525",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1525"
+    ]
+  },
+  {
+    "id": "bp3d:FMA23083",
+    "name": "Thoracic rotator",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1525M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22744",
+    "name": "Right iliocostalis cervicis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1526"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22745",
+    "name": "Left iliocostalis cervicis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1526M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22740",
+    "name": "Right iliocostalis lumborum",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1527"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22741",
+    "name": "Left iliocostalis lumborum",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1527M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22742",
+    "name": "Right iliocostalis thoracis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1528"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22743",
+    "name": "Left iliocostalis thoracis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1528M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32540",
+    "name": "Right levator scapulae",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1532"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32541",
+    "name": "Left levator scapulae",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1532M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22754",
+    "name": "Right longissimus capitis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1533"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22756",
+    "name": "Left longissimus capitis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1533M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22757",
+    "name": "Right longissimus cervicis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1534"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22758",
+    "name": "Left longissimus cervicis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1534M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22751",
+    "name": "Right longissimus thoracis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1535"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22753",
+    "name": "Left longissimus thoracis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1535M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13381",
+    "name": "Right rhomboid major",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1536"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13382",
+    "name": "Left rhomboid major",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1536M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13383",
+    "name": "Right rhomboid minor",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1537"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13384",
+    "name": "Left rhomboid minor",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1537M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22876",
+    "name": "Right semispinalis capitis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1538"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22877",
+    "name": "Left semispinalis capitis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1538M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22874",
+    "name": "Right semispinalis cervicis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1539"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22875",
+    "name": "Left semispinalis cervicis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1539M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22872",
+    "name": "Right semispinalis thoracis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1540"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22873",
+    "name": "Left semispinalis thoracis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1540M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13405",
+    "name": "Right serratus posterior inferior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1541"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13406",
+    "name": "Left serratus posterior inferior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1541M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13403",
+    "name": "Right serratus posterior superior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1542"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13404",
+    "name": "Left serratus posterior superior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1542M"
+    ]
+  },
+  {
+    "id": "bp3d:unresolved:isa:FJ1543",
+    "name": "Unidentified source mesh FJ1543",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1543"
+    ]
+  },
+  {
+    "id": "bp3d:FMA77179",
+    "name": "Spinalis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1543M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22779",
+    "name": "Right spinalis thoracis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1544"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22780",
+    "name": "Left spinalis thoracis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1544M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22728",
+    "name": "Right splenius capitis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1545"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22729",
+    "name": "Left splenius capitis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1545M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22726",
+    "name": "Right splenius cervicis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1546"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22727",
+    "name": "Left splenius cervicis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1546M"
+    ]
+  },
+  {
+    "id": "bp3d:unresolved:isa:FJ1547",
+    "name": "Unidentified source mesh FJ1547",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1547"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22850",
+    "name": "Lateral lumbar intertransversarius",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1547M"
+    ]
+  },
+  {
+    "id": "bp3d:unresolved:isa:FJ1548",
+    "name": "Unidentified source mesh FJ1548",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1548"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22851",
+    "name": "Medial lumbar intertransversarius",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1548M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22890",
+    "name": "Right interspinalis thoracis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1551"
+    ]
+  },
+  {
+    "id": "bp3d:FMA22891",
+    "name": "Left interspinalis thoracis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1551M"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46293",
+    "name": "Left digastric",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1555",
+      "isa:FJ1560",
+      "isa:FJ1578"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46292",
+    "name": "Right digastric",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1556",
+      "isa:FJ1579"
+    ]
+  },
+  {
+    "id": "bp3d:FMA45740",
+    "name": "Left platysma",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1558"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46327",
+    "name": "Left geniohyoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1559"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46310",
+    "name": "Left longus capitis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1561"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46322",
+    "name": "Left mylohyoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1562"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32537",
+    "name": "Left obliquus capitis inferior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1563"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32535",
+    "name": "Left obliquus capitis superior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1564"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13349",
+    "name": "Left omohyoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1565"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46314",
+    "name": "Left rectus capitis anterior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1566"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32531",
+    "name": "Left rectus capitis posterior major",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1567"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32533",
+    "name": "Left rectus capitis posterior minor",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1568"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46318",
+    "name": "Left rectus capitis lateralis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1569"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13393",
+    "name": "Left scalenus anterior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1570"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13391",
+    "name": "Left scalenus medius",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1571"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13389",
+    "name": "Left scalenus posterior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1572"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13409",
+    "name": "Left sternocleidomastoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1573"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13347",
+    "name": "Left sternohyoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1574"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13351",
+    "name": "Left sternothyroid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1575"
+    ]
+  },
+  {
+    "id": "bp3d:FMA45827",
+    "name": "Left stylohyoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1576"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13353",
+    "name": "Left thyrohyoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1577"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46326",
+    "name": "Right geniohyoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1580"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46309",
+    "name": "Right longus capitis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1582"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46321",
+    "name": "Right mylohyoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1583"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32536",
+    "name": "Right obliquus capitis inferior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1584"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32534",
+    "name": "Right obliquus capitis superior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1585"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13348",
+    "name": "Right omohyoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1586"
+    ]
+  },
+  {
+    "id": "bp3d:FMA45739",
+    "name": "Right platysma",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1587"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46313",
+    "name": "Right rectus capitis anterior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1588"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32530",
+    "name": "Right rectus capitis posterior major",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1589"
+    ]
+  },
+  {
+    "id": "bp3d:FMA32532",
+    "name": "Right rectus capitis posterior minor",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1590"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46317",
+    "name": "Right rectus capitis lateralis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1591"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13392",
+    "name": "Right scalenus anterior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1592"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13390",
+    "name": "Right scalenus medius",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1593"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13388",
+    "name": "Right scalenus posterior",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1594"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13408",
+    "name": "Right sternocleidomastoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1595"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13346",
+    "name": "Right sternohyoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1596"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13350",
+    "name": "Right sternothyroid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1597"
+    ]
+  },
+  {
+    "id": "bp3d:FMA45826",
+    "name": "Right stylohyoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1598"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13352",
+    "name": "Right thyrohyoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ1599"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46443",
+    "name": "Right coccygeus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2547"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46702",
+    "name": "Left genioglossus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2738"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46704",
+    "name": "Left hyoglossus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2739"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46636",
+    "name": "Left inferior pharyngeal constrictor",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2740"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46729",
+    "name": "Left levator veli palatini",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2741"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46633",
+    "name": "Right middle pharyngeal constrictor",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2742"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46672",
+    "name": "Left palatopharyngeus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2743"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46670",
+    "name": "Left salpingopharyngeus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2745"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46668",
+    "name": "Left stylopharyngeus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2746"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46632",
+    "name": "Left superior pharyngeal constrictor",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2747"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46732",
+    "name": "Left tensor veli palatini",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2748"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46698",
+    "name": "Right genioglossus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2750"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46703",
+    "name": "Right hyoglossus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2751"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46635",
+    "name": "Right inferior pharyngeal constrictor",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2752"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46728",
+    "name": "Right levator veli palatini",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2753"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46634",
+    "name": "Left middle pharyngeal constrictor",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2754"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46671",
+    "name": "Right palatopharyngeus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2755"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46669",
+    "name": "Right salpingopharyngeus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2757"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46667",
+    "name": "Right stylopharyngeus",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2758"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46631",
+    "name": "Right superior pharyngeal constrictor",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2759"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46731",
+    "name": "Right tensor veli palatini",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2760"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46733",
+    "name": "Uvular muscle",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2762"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46581",
+    "name": "Left lateral crico-arytenoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2778"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46585",
+    "name": "Left oblique arytenoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2780"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46578",
+    "name": "Left posterior crico-arytenoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2782"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46590",
+    "name": "Left thyro-arytenoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2784",
+      "isa:FJ2785"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46593",
+    "name": "Left vocalis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2788"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46580",
+    "name": "Right lateral crico-arytenoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2796"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46584",
+    "name": "Right oblique arytenoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2798"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46577",
+    "name": "Right posterior crico-arytenoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2800"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46589",
+    "name": "Right thyro-arytenoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2802",
+      "isa:FJ2803"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46592",
+    "name": "Right vocalis",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2806"
+    ]
+  },
+  {
+    "id": "bp3d:FMA46582",
+    "name": "Transverse arytenoid",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ2809"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13295",
+    "name": "Diaphragm",
+    "assetIds": [
+      "muscles"
+    ],
+    "meshIds": [
+      "isa:FJ3131"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7247",
+    "name": "Left anterior cusp of pulmonary valve",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2417"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7265",
+    "name": "Anterolateral head of lateral papillary muscle of left ventricle",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2418"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7260",
+    "name": "Anterior papillary muscle of right ventricle",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2419"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7242",
+    "name": "Anterior leaflet of mitral valve",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2420"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7238",
+    "name": "Anterior leaflet of tricuspid valve",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2421"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9466",
+    "name": "Cavity of left ventricle",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2422"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9291",
+    "name": "Cavity of right ventricle",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2423"
+    ]
+  },
+  {
+    "id": "bp3d:FMA11359",
+    "name": "Cavity of right atrium",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2424"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9465",
+    "name": "Cavity of left atrium",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2425"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7254",
+    "name": "Left posterior cusp of aortic valve",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2426"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7250",
+    "name": "Posterior cusp of pulmonary valve",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2427"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7264",
+    "name": "Lateral papillary muscle of left ventricle",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2429"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7261",
+    "name": "Posterior papillary muscle of right ventricle",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2430"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7252",
+    "name": "Right posterior cusp of aortic valve",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2431"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7243",
+    "name": "Posterior leaflet of mitral valve",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2432"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7239",
+    "name": "Posterior leaflet of tricuspid valve",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2433"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7249",
+    "name": "Right anterior cusp of pulmonary valve",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2434"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7253",
+    "name": "Anterior cusp of aortic valve",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2435"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7240",
+    "name": "Septal leaflet of tricuspid valve",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2436"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7262",
+    "name": "Septal papillary muscle of right ventricle",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2437"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9531",
+    "name": "Wall of left atrium",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2438"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9457",
+    "name": "Wall of right atrium",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2439"
+    ]
+  },
+  {
+    "id": "bp3d:FMA74912",
+    "name": "Trunk of anterior interventricular branch of left coronary artery",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2631"
+    ]
+  },
+  {
+    "id": "bp3d:FMA3872",
+    "name": "First right anterior branch of anterior interventricular branch of left coronary artery",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2632",
+      "partof:FJ2645"
+    ]
+  },
+  {
+    "id": "bp3d:FMA3860",
+    "name": "Diagonal branch of anterior descending branch of left coronary artery",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2633",
+      "partof:FJ2634",
+      "partof:FJ2635",
+      "partof:FJ2636",
+      "partof:FJ2637",
+      "partof:FJ2638",
+      "partof:FJ2639",
+      "partof:FJ2640",
+      "partof:FJ2642",
+      "partof:FJ2648"
+    ]
+  },
+  {
+    "id": "bp3d:FMA3876",
+    "name": "Third right anterior branch of anterior interventricular branch of left coronary artery",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2641",
+      "partof:FJ2647"
+    ]
+  },
+  {
+    "id": "bp3d:FMA3868",
+    "name": "Conus branch of anterior interventricular branch of left coronary artery",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2643",
+      "partof:FJ2644"
+    ]
+  },
+  {
+    "id": "bp3d:FMA3874",
+    "name": "Second right anterior branch of anterior interventricular branch of left coronary artery",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2646"
+    ]
+  },
+  {
+    "id": "bp3d:FMA3895",
+    "name": "Circumflex branch of left coronary artery",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2649",
+      "partof:FJ2650",
+      "partof:FJ2651",
+      "partof:FJ2652",
+      "partof:FJ2653",
+      "partof:FJ2654"
+    ]
+  },
+  {
+    "id": "bp3d:FMA4706",
+    "name": "Coronary sinus",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2655"
+    ]
+  },
+  {
+    "id": "bp3d:FMA4707",
+    "name": "Great cardiac vein",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2656"
+    ]
+  },
+  {
+    "id": "bp3d:FMA3818",
+    "name": "Marginal branch of right coronary artery",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2667",
+      "partof:FJ2668",
+      "partof:FJ2672",
+      "partof:FJ2674",
+      "partof:FJ2675"
+    ]
+  },
+  {
+    "id": "bp3d:FMA3807",
+    "name": "Right conus artery",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2670",
+      "partof:FJ2676"
+    ]
+  },
+  {
+    "id": "bp3d:FMA3815",
+    "name": "First anterior ventricular branch of right coronary artery",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2671",
+      "partof:FJ2673",
+      "partof:FJ2677"
+    ]
+  },
+  {
+    "id": "bp3d:FMA3840",
+    "name": "Posterior interventricular branch of right coronary artery",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2692",
+      "partof:FJ2693",
+      "partof:FJ2694",
+      "partof:FJ2695",
+      "partof:FJ2696",
+      "partof:FJ2697",
+      "partof:FJ2698",
+      "partof:FJ2699",
+      "partof:FJ2700"
+    ]
+  },
+  {
+    "id": "bp3d:FMA3837",
+    "name": "First posterior ventricular branch of right coronary artery",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2714",
+      "partof:FJ2715",
+      "partof:FJ2716",
+      "partof:FJ2717",
+      "partof:FJ2718",
+      "partof:FJ2719",
+      "partof:FJ2720",
+      "partof:FJ2721",
+      "partof:FJ2722"
+    ]
+  },
+  {
+    "id": "bp3d:FMA3802",
+    "name": "Trunk of right coronary artery",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2723"
+    ]
+  },
+  {
+    "id": "bp3d:FMA4714",
+    "name": "Small cardiac vein",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2724",
+      "partof:FJ2731"
+    ]
+  },
+  {
+    "id": "bp3d:FMA4716",
+    "name": "Right marginal vein",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2727",
+      "partof:FJ2728",
+      "partof:FJ2729"
+    ]
+  },
+  {
+    "id": "bp3d:FMA3855",
+    "name": "Trunk of left coronary artery",
+    "assetIds": [
+      "heart"
+    ],
+    "meshIds": [
+      "partof:FJ2737"
+    ]
+  },
+  {
+    "id": "bp3d:FMA71889",
+    "name": "Caudate lobe tributary of left hepatic biliary tree",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ1883"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15415",
+    "name": "Left portal vein",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ1893",
+      "partof:FJ2404"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15414",
+    "name": "Right portal vein",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ1913",
+      "partof:FJ2405"
+    ]
+  },
+  {
+    "id": "bp3d:FMA82706",
+    "name": "Caudate lobe branch of right portal vein",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ1914"
+    ]
+  },
+  {
+    "id": "bp3d:FMA70447",
+    "name": "Caudate lobe branch of right hepatic artery",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ1916"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15745",
+    "name": "Hepatovenous segment VII",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ2409"
+    ]
+  },
+  {
+    "id": "bp3d:FMA14339",
+    "name": "Left hepatic vein",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ2415"
+    ]
+  },
+  {
+    "id": "bp3d:FMA14338",
+    "name": "Right hepatic vein",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ2416"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13365",
+    "name": "Caudate lobe of liver",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ2816"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15739",
+    "name": "Hepatovenous segment II",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ2818"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15741",
+    "name": "Hepatovenous segment III",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ2819"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15742",
+    "name": "Hepatovenous segment IV",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ2820"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15743",
+    "name": "Hepatovenous segment V",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ2821"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15744",
+    "name": "Hepatovenous segment VI",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ2822"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15746",
+    "name": "Hepatovenous segment VIII",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ2823",
+      "partof:FJ2824"
+    ]
+  },
+  {
+    "id": "bp3d:FMA71867",
+    "name": "Anterior superior tributary of right hepatic biliary tree",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3071"
+    ]
+  },
+  {
+    "id": "bp3d:FMA71868",
+    "name": "Anterior inferior tributary of right hepatic biliary tree",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3072"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15420",
+    "name": "Anterior superior segmental branch of right portal vein",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3073"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15421",
+    "name": "Anterior inferior segmental branch of right portal vein",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3074"
+    ]
+  },
+  {
+    "id": "bp3d:FMA70443",
+    "name": "Anterior inferior segmental hepatic artery",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3075"
+    ]
+  },
+  {
+    "id": "bp3d:FMA70442",
+    "name": "Anterior superior segmental hepatic artery",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3076"
+    ]
+  },
+  {
+    "id": "bp3d:FMA70455",
+    "name": "Caudate lobe branch of left hepatic artery",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3077"
+    ]
+  },
+  {
+    "id": "bp3d:FMA14772",
+    "name": "Hepatic artery proper",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3081"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15800",
+    "name": "Anterior inferior segmental tributary of middle hepatic vein",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3083",
+      "partof:FJ3086"
+    ]
+  },
+  {
+    "id": "bp3d:FMA71887",
+    "name": "Lateral superior tributary of left hepatic biliary tree",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3088",
+      "partof:FJ3090"
+    ]
+  },
+  {
+    "id": "bp3d:FMA71888",
+    "name": "Lateral inferior tributary of left hepatic biliary tree",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3089"
+    ]
+  },
+  {
+    "id": "bp3d:FMA70452",
+    "name": "Lateral superior segmental hepatic artery",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3091",
+      "partof:FJ3093"
+    ]
+  },
+  {
+    "id": "bp3d:FMA70453",
+    "name": "Lateral inferior segmental hepatic artery",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3092"
+    ]
+  },
+  {
+    "id": "bp3d:FMA70457",
+    "name": "Trunk of left hepatic artery",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3095"
+    ]
+  },
+  {
+    "id": "bp3d:FMA14670",
+    "name": "Left hepatic duct",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3096"
+    ]
+  },
+  {
+    "id": "bp3d:FMA82697",
+    "name": "Trunk of left portal vein",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3102"
+    ]
+  },
+  {
+    "id": "bp3d:FMA71886",
+    "name": "Medial inferior tributary of left hepatic biliary tree",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3103"
+    ]
+  },
+  {
+    "id": "bp3d:FMA71885",
+    "name": "Medial superior tributary of left hepatic biliary tree",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3104",
+      "partof:FJ3105"
+    ]
+  },
+  {
+    "id": "bp3d:FMA70450",
+    "name": "Medial inferior segmental hepatic artery",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3106"
+    ]
+  },
+  {
+    "id": "bp3d:FMA70449",
+    "name": "Medial superior segmental hepatic artery",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3107"
+    ]
+  },
+  {
+    "id": "bp3d:FMA71870",
+    "name": "Posterior inferior tributary of right hepatic biliary tree",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3108"
+    ]
+  },
+  {
+    "id": "bp3d:FMA71869",
+    "name": "Posterior superior tributary of right hepatic biliary tree",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3109",
+      "partof:FJ3110"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15424",
+    "name": "Posterior inferior segmental branch of right portal vein",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3111"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15423",
+    "name": "Posterior superior segmental branch of right portal vein",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3112",
+      "partof:FJ3113"
+    ]
+  },
+  {
+    "id": "bp3d:FMA70446",
+    "name": "Posterior inferior segmental hepatic artery",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3114"
+    ]
+  },
+  {
+    "id": "bp3d:FMA70445",
+    "name": "Posterior superior segmental hepatic artery",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3115",
+      "partof:FJ3116"
+    ]
+  },
+  {
+    "id": "bp3d:FMA70456",
+    "name": "Trunk of right hepatic artery",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3117"
+    ]
+  },
+  {
+    "id": "bp3d:FMA82695",
+    "name": "Trunk of right portal vein",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3122"
+    ]
+  },
+  {
+    "id": "bp3d:FMA14669",
+    "name": "Right hepatic duct",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3123"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15425",
+    "name": "Caudate lobe branch of left portal vein",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3124"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15432",
+    "name": "Lateral inferior segmental branch of left portal vein",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3125"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15431",
+    "name": "Lateral superior segmental branch of left portal vein",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3126"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15428",
+    "name": "Medial superior segmental branch of left portal vein",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3127"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15429",
+    "name": "Medial inferior segmental branch of left portal vein",
+    "assetIds": [
+      "liver"
+    ],
+    "meshIds": [
+      "partof:FJ3128"
+    ]
+  },
+  {
+    "id": "bp3d:FMA78454",
+    "name": "Third ventricle",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1730"
+    ]
+  },
+  {
+    "id": "bp3d:FMA78469",
+    "name": "Fourth ventricle",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1731"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72670",
+    "name": "Left angular gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1732"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72669",
+    "name": "Right angular gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1733"
+    ]
+  },
+  {
+    "id": "bp3d:FMA78467",
+    "name": "Cerebral aqueduct",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1738"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72718",
+    "name": "Left cingulate gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1739"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72717",
+    "name": "Right cingulate gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1740"
+    ]
+  },
+  {
+    "id": "bp3d:FMA62032",
+    "name": "Habenula",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1743"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72658",
+    "name": "Left inferior frontal gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1744"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72657",
+    "name": "Right inferior frontal gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1745"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72688",
+    "name": "Left inferior temporal gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1746"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72687",
+    "name": "Right inferior temporal gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1747"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72978",
+    "name": "Left insula",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1748"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72977",
+    "name": "Right insula",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1749"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72907",
+    "name": "Left internal capsule",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1750"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72906",
+    "name": "Right internal capsule",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1751"
+    ]
+  },
+  {
+    "id": "bp3d:FMA260794",
+    "name": "White matter of left cerebral hemisphere",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1758"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72714",
+    "name": "Left hippocampus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1759"
+    ]
+  },
+  {
+    "id": "bp3d:FMA62008",
+    "name": "Hypothalamus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1760",
+      "partof:FJ1808"
+    ]
+  },
+  {
+    "id": "bp3d:FMA73435",
+    "name": "Left inferior colliculus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1762"
+    ]
+  },
+  {
+    "id": "bp3d:FMA78450",
+    "name": "Left lateral ventricle",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1767"
+    ]
+  },
+  {
+    "id": "bp3d:FMA62004",
+    "name": "Medulla oblongata",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1769",
+      "partof:FJ1831"
+    ]
+  },
+  {
+    "id": "bp3d:FMA61993",
+    "name": "Midbrain",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1770",
+      "partof:FJ1817"
+    ]
+  },
+  {
+    "id": "bp3d:FMA67943",
+    "name": "Pons",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1775",
+      "partof:FJ1822"
+    ]
+  },
+  {
+    "id": "bp3d:FMA73423",
+    "name": "Left superior colliculus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1779"
+    ]
+  },
+  {
+    "id": "bp3d:FMA62327",
+    "name": "Tuber cinereum",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1780",
+      "partof:FJ1828"
+    ]
+  },
+  {
+    "id": "bp3d:FMA67944",
+    "name": "Cerebellum",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1781",
+      "partof:FJ1830"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72690",
+    "name": "Left fusiform gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1783"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72689",
+    "name": "Right fusiform gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1784"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72706",
+    "name": "Left parahippocampal gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1785"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72705",
+    "name": "Right parahippocampal gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1786"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72656",
+    "name": "Left middle frontal gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1787"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72655",
+    "name": "Right middle frontal gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1788"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72686",
+    "name": "Left middle temporal gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1789"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72685",
+    "name": "Right middle temporal gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1790"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72976",
+    "name": "Left occipital lobe",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1791"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72975",
+    "name": "Right occipital lobe",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1792"
+    ]
+  },
+  {
+    "id": "bp3d:FMA62033",
+    "name": "Pineal body",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1795"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72666",
+    "name": "Left postcentral gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1797"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72665",
+    "name": "Right postcentral gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1798"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72662",
+    "name": "Left precentral gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1800"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72661",
+    "name": "Right precentral gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1801"
+    ]
+  },
+  {
+    "id": "bp3d:FMA260791",
+    "name": "White matter of right cerebral hemisphere",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1806"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72713",
+    "name": "Right hippocampus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1807"
+    ]
+  },
+  {
+    "id": "bp3d:FMA73434",
+    "name": "Right inferior colliculus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1810"
+    ]
+  },
+  {
+    "id": "bp3d:FMA78449",
+    "name": "Right lateral ventricle",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1814"
+    ]
+  },
+  {
+    "id": "bp3d:FMA73422",
+    "name": "Right superior colliculus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1826"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72654",
+    "name": "Left superior frontal gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1833"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72653",
+    "name": "Right superior frontal gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1834"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72672",
+    "name": "Left superior parietal lobule",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1835"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72671",
+    "name": "Right superior parietal lobule",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1836"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72668",
+    "name": "Left supramarginal gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1841"
+    ]
+  },
+  {
+    "id": "bp3d:FMA72667",
+    "name": "Right supramarginal gyrus",
+    "assetIds": [
+      "brain"
+    ],
+    "meshIds": [
+      "partof:FJ1842"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8620",
+    "name": "Right anterior segmental artery",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2041",
+      "partof:FJ2044"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68215",
+    "name": "Lateral segmental bronchial tree",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2449",
+      "partof:FJ2503",
+      "partof:FJ2504",
+      "partof:FJ2505"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68214",
+    "name": "Medial segmental bronchial tree",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2451",
+      "partof:FJ2506",
+      "partof:FJ2507",
+      "partof:FJ2508"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68321",
+    "name": "Right anterior basal segmental bronchial tree",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2452",
+      "partof:FJ2493",
+      "partof:FJ2494"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68212",
+    "name": "Right anterior segmental bronchial tree",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2453",
+      "partof:FJ2509",
+      "partof:FJ2510",
+      "partof:FJ2511",
+      "partof:FJ2512",
+      "partof:FJ2513",
+      "partof:FJ2514"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68211",
+    "name": "Right apical segmental bronchial tree",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2454",
+      "partof:FJ2520",
+      "partof:FJ2521",
+      "partof:FJ2522",
+      "partof:FJ2523",
+      "partof:FJ2524",
+      "partof:FJ2525",
+      "partof:FJ2526"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68220",
+    "name": "Right lateral basal segmental bronchial tree",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2455",
+      "partof:FJ2490",
+      "partof:FJ2491",
+      "partof:FJ2492"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68218",
+    "name": "Right medial basal segmental bronchial tree",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2456",
+      "partof:FJ2488"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68221",
+    "name": "Right posterior basal segmental bronchial tree",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2457",
+      "partof:FJ2470",
+      "partof:FJ2481",
+      "partof:FJ2486",
+      "partof:FJ2487",
+      "partof:FJ2489"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68213",
+    "name": "Right posterior segmental bronchial tree",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2458",
+      "partof:FJ2515",
+      "partof:FJ2516",
+      "partof:FJ2517",
+      "partof:FJ2518",
+      "partof:FJ2519"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68216",
+    "name": "Right superior segmental bronchial tree",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2459",
+      "partof:FJ2495",
+      "partof:FJ2496",
+      "partof:FJ2497",
+      "partof:FJ2498",
+      "partof:FJ2499",
+      "partof:FJ2500",
+      "partof:FJ2501",
+      "partof:FJ2502"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68662",
+    "name": "Apical part of right apical segmental artery",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2967",
+      "partof:FJ3015",
+      "partof:FJ3016",
+      "partof:FJ3017"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68670",
+    "name": "Apical part of right posterior segmental artery",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2968",
+      "partof:FJ2969",
+      "partof:FJ3018"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68673",
+    "name": "Posterior part of right posterior segmental artery",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2970",
+      "partof:FJ2971",
+      "partof:FJ2972"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68197",
+    "name": "Right upper lobar artery",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2973"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68677",
+    "name": "Posterior branch of right anterior segmental artery",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2974",
+      "partof:FJ2980",
+      "partof:FJ2981"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68683",
+    "name": "Anterior branch of right anterior segmental artery",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2975",
+      "partof:FJ2976",
+      "partof:FJ2977",
+      "partof:FJ2979"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68665",
+    "name": "Anterior part of right apical segmental artery",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2978",
+      "partof:FJ2989",
+      "partof:FJ3000",
+      "partof:FJ3011"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68691",
+    "name": "Anterior branch of lateral segmental artery",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2982",
+      "partof:FJ2985"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68690",
+    "name": "Posterior branch of lateral segmental artery",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2983",
+      "partof:FJ2984"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68693",
+    "name": "Superior branch of medial segmental artery",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2986",
+      "partof:FJ2990"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68694",
+    "name": "Inferior branch of medial segmental artery",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2987",
+      "partof:FJ2988"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68712",
+    "name": "Lateral branch of right superior segmental artery",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2991",
+      "partof:FJ2992",
+      "partof:FJ2993"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68706",
+    "name": "Medial branch of right superior segmental artery",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2994",
+      "partof:FJ2995",
+      "partof:FJ2996"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68709",
+    "name": "Superior branch of right superior segmental artery",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2997",
+      "partof:FJ2998",
+      "partof:FJ2999"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68725",
+    "name": "Lateral branch of right anterior basal segmental artery",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3001"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68723",
+    "name": "Basal branch of right anterior basal segmental artery",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3002",
+      "partof:FJ3003"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68728",
+    "name": "Lateral branch of right lateral basal segmental artery",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3004",
+      "partof:FJ3005",
+      "partof:FJ3006",
+      "partof:FJ3007"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68741",
+    "name": "Mediobasal branch of right posterior basal segmental artery",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3008",
+      "partof:FJ3012"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68735",
+    "name": "Accessory subsuperior branch of right posterior basal segmental artery",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3009",
+      "partof:FJ3010"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68738",
+    "name": "Laterobasal branch of right posterior basal segmental artery",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3013",
+      "partof:FJ3014"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68928",
+    "name": "Inferior part of right anterior segmental vein",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3021"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8663",
+    "name": "Right posterior segmental vein",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3022",
+      "partof:FJ3023",
+      "partof:FJ3024",
+      "partof:FJ3025",
+      "partof:FJ3026",
+      "partof:FJ3069",
+      "partof:FJ3070"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68926",
+    "name": "Superior part of right anterior segmental vein",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3027"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8662",
+    "name": "Right anterior segmental vein",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3028",
+      "partof:FJ3029"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68982",
+    "name": "Superior part of medial segmental vein",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3030"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68880",
+    "name": "Trunk of right apical segmental vein",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3031"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68983",
+    "name": "Inferior part of medial segmental vein",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3032",
+      "partof:FJ3033"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68945",
+    "name": "Anterior part of lateral segmental vein",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3034",
+      "partof:FJ3035",
+      "partof:FJ3036"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68944",
+    "name": "Posterior part of lateral segmental vein",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3037",
+      "partof:FJ3038",
+      "partof:FJ3039"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9428",
+    "name": "Right posterior basal segmental vein",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3041",
+      "partof:FJ3043",
+      "partof:FJ3044",
+      "partof:FJ3045",
+      "partof:FJ3046",
+      "partof:FJ3047",
+      "partof:FJ3048",
+      "partof:FJ3057",
+      "partof:FJ3058"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68921",
+    "name": "Anterior part of right apical segmental vein",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3042",
+      "partof:FJ3053"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8673",
+    "name": "Right anterior basal segmental vein",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3049",
+      "partof:FJ3056"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8670",
+    "name": "Right superior segmental vein",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3050",
+      "partof:FJ3051",
+      "partof:FJ3052",
+      "partof:FJ3063",
+      "partof:FJ3065",
+      "partof:FJ3066"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9422",
+    "name": "Right medial basal segmental vein",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3054",
+      "partof:FJ3055"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9425",
+    "name": "Right lateral basal segmental vein",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3059",
+      "partof:FJ3060",
+      "partof:FJ3061",
+      "partof:FJ3062"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8681",
+    "name": "Apical part of right apical segmental vein",
+    "assetIds": [
+      "right-lung"
+    ],
+    "meshIds": [
+      "partof:FJ3064",
+      "partof:FJ3067",
+      "partof:FJ3068"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68227",
+    "name": "Inferior lingular bronchial tree",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2441",
+      "partof:FJ2475"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68230",
+    "name": "Left medial basal segmental bronchial tree",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2442",
+      "partof:FJ2537"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68222",
+    "name": "Left anterior segmental bronchial tree",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2443",
+      "partof:FJ2467",
+      "partof:FJ2468",
+      "partof:FJ2469",
+      "partof:FJ2471",
+      "partof:FJ2472",
+      "partof:FJ2473",
+      "partof:FJ2474"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68223",
+    "name": "Left apical segmental bronchial tree",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2444",
+      "partof:FJ2460",
+      "partof:FJ2461",
+      "partof:FJ2462",
+      "partof:FJ2463",
+      "partof:FJ2464"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68232",
+    "name": "Left lateral basal segmental bronchial tree",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2445",
+      "partof:FJ2532",
+      "partof:FJ2533",
+      "partof:FJ2534"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68233",
+    "name": "Left posterior basal segmental bronchial tree",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2446",
+      "partof:FJ2527",
+      "partof:FJ2528",
+      "partof:FJ2529",
+      "partof:FJ2530",
+      "partof:FJ2531"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68225",
+    "name": "Left posterior segmental bronchial tree",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2447",
+      "partof:FJ2465",
+      "partof:FJ2466"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68228",
+    "name": "Left superior segmental bronchial tree",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2448",
+      "partof:FJ2479",
+      "partof:FJ2480",
+      "partof:FJ2482",
+      "partof:FJ2483",
+      "partof:FJ2484",
+      "partof:FJ2485"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68226",
+    "name": "Superior lingular bronchial tree",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2476",
+      "partof:FJ2477",
+      "partof:FJ2478",
+      "partof:FJ2540"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68231",
+    "name": "Left anterior basal segmental bronchial tree",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2535",
+      "partof:FJ2536",
+      "partof:FJ2538"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8647",
+    "name": "Left posterior basal segmental artery",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2881",
+      "partof:FJ2892",
+      "partof:FJ2903",
+      "partof:FJ2914",
+      "partof:FJ2919",
+      "partof:FJ2920"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8646",
+    "name": "Left lateral basal segmental artery",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2882",
+      "partof:FJ2921",
+      "partof:FJ2922",
+      "partof:FJ2923"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8645",
+    "name": "Left anterior basal segmental artery",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2883",
+      "partof:FJ2886",
+      "partof:FJ2887"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8644",
+    "name": "Left medial basal segmental artery",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2884",
+      "partof:FJ2885"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8642",
+    "name": "Left superior segmental artery",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2888",
+      "partof:FJ2889",
+      "partof:FJ2890",
+      "partof:FJ2891",
+      "partof:FJ2893",
+      "partof:FJ2894",
+      "partof:FJ2895"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8640",
+    "name": "Inferior lingular artery",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2896",
+      "partof:FJ2897"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8639",
+    "name": "Superior lingular artery",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2898",
+      "partof:FJ2899",
+      "partof:FJ2900",
+      "partof:FJ2901"
+    ]
+  },
+  {
+    "id": "bp3d:FMA13279",
+    "name": "Left anterior segmental artery",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2902",
+      "partof:FJ2904",
+      "partof:FJ2905",
+      "partof:FJ2906",
+      "partof:FJ2907",
+      "partof:FJ2908",
+      "partof:FJ2909",
+      "partof:FJ2910"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8635",
+    "name": "Left posterior segmental artery",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2911",
+      "partof:FJ2912",
+      "partof:FJ2913"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8634",
+    "name": "Left apical segmental artery",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2915",
+      "partof:FJ2916",
+      "partof:FJ2917",
+      "partof:FJ2918"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9438",
+    "name": "Left posterior segmental vein",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2926",
+      "partof:FJ2927",
+      "partof:FJ2928",
+      "partof:FJ2929",
+      "partof:FJ2939",
+      "partof:FJ2940",
+      "partof:FJ2941",
+      "partof:FJ2942",
+      "partof:FJ2943",
+      "partof:FJ2965"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8667",
+    "name": "Left anterior segmental vein",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2930",
+      "partof:FJ2931",
+      "partof:FJ2932"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8669",
+    "name": "Inferior lingular vein",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2934",
+      "partof:FJ2935"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9437",
+    "name": "Left apical segmental vein",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2936",
+      "partof:FJ2947",
+      "partof:FJ2958",
+      "partof:FJ2961",
+      "partof:FJ2962",
+      "partof:FJ2963",
+      "partof:FJ2964"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8668",
+    "name": "Superior lingular vein",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2937",
+      "partof:FJ2938"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9451",
+    "name": "Left posterior basal segmental vein",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2945",
+      "partof:FJ2946",
+      "partof:FJ2948",
+      "partof:FJ2949"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9450",
+    "name": "Left lateral basal segmental vein",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2951",
+      "partof:FJ2952",
+      "partof:FJ2953",
+      "partof:FJ2954"
+    ]
+  },
+  {
+    "id": "bp3d:FMA8678",
+    "name": "Left anterior basal segmental vein",
+    "assetIds": [
+      "left-lung"
+    ],
+    "meshIds": [
+      "partof:FJ2956",
+      "partof:FJ2957",
+      "partof:FJ2959",
+      "partof:FJ2960"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7148",
+    "name": "Stomach",
+    "assetIds": [
+      "stomach"
+    ],
+    "meshIds": [
+      "partof:FJ2564"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7204",
+    "name": "Right kidney",
+    "assetIds": [
+      "right-kidney"
+    ],
+    "meshIds": [
+      "partof:FJ3147"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7205",
+    "name": "Left kidney",
+    "assetIds": [
+      "left-kidney"
+    ],
+    "meshIds": [
+      "partof:FJ3145"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7196",
+    "name": "Spleen",
+    "assetIds": [
+      "spleen"
+    ],
+    "meshIds": [
+      "isa:FJ2561"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7198",
+    "name": "Pancreas",
+    "assetIds": [
+      "pancreas"
+    ],
+    "meshIds": [
+      "partof:FJ1895"
+    ]
+  },
+  {
+    "id": "bp3d:FMA10419",
+    "name": "Pancreatic duct",
+    "assetIds": [
+      "pancreas"
+    ],
+    "meshIds": [
+      "partof:FJ1896"
+    ]
+  },
+  {
+    "id": "bp3d:FMA63120",
+    "name": "Parenchyma of pancreas",
+    "assetIds": [
+      "pancreas"
+    ],
+    "meshIds": [
+      "partof:FJ2629"
+    ]
+  },
+  {
+    "id": "bp3d:FMA63103",
+    "name": "Pancreatic duct tree",
+    "assetIds": [
+      "pancreas"
+    ],
+    "meshIds": [
+      "partof:FJ2630"
+    ]
+  },
+  {
+    "id": "bp3d:FMA9600",
+    "name": "Prostate",
+    "assetIds": [
+      "prostate"
+    ],
+    "meshIds": [
+      "partof:FJ3139"
+    ]
+  }
+]

@@ -1,0 +1,1499 @@
+{
+  "environment": "Local Chromium headless, SwiftShader, 800x1000 DPR1, loopback HTTP, one pass per file; not target-device qualification",
+  "results": [
+    {
+      "file": "assembly-baseline.glb",
+      "bytes": 5521320,
+      "transferMs": 9.5,
+      "parseMs": 5.300000011920929,
+      "firstRenderMs": 26.5,
+      "frameIntervalMedianMs": 140.89999997615814,
+      "frameIntervalP95Ms": 166.0999999642372,
+      "drawCalls": 15,
+      "triangles": 234924,
+      "gpuGeometryObjects": 15,
+      "textures": 1,
+      "positionNormalIndexBytes": 5496324,
+      "objects": [
+        {
+          "name": "FJ3259__Left femur",
+          "layerId": "bone-samples",
+          "sourceMeshId": "FJ3259",
+          "anatomicalId": "bp3d:FMA24475",
+          "representationId": "BP9042",
+          "anatomicalName": "Left femur",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "103d637aa4c949b20dc9306b1cc0da64625cfddcf8df82719eda73d35ad00183",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA24475\", \"name\": \"left femur\"}]",
+          "triangles": 3204,
+          "bounds": [
+            [
+              0.0319661982357502,
+              0.3680559992790222,
+              0.04948220029473305
+            ],
+            [
+              0.15023699402809143,
+              0.8342390060424805,
+              0.11227600276470184
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ3365__Right femur",
+          "layerId": "bone-samples",
+          "sourceMeshId": "FJ3365",
+          "anatomicalId": "bp3d:FMA24474",
+          "representationId": "BP8920",
+          "anatomicalName": "Right femur",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "fdb4ca8433fbc2c528e2b5e6ed68d659f787febd46401a564920f947f9f76356",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA24474\", \"name\": \"right femur\"}]",
+          "triangles": 3102,
+          "bounds": [
+            [
+              -0.15013399720191956,
+              0.368149995803833,
+              0.04953020066022873
+            ],
+            [
+              -0.03189430013298988,
+              0.8342519998550415,
+              0.11219199746847153
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ1512__Short head of right biceps brachii",
+          "layerId": "muscle-samples",
+          "sourceMeshId": "FJ1512",
+          "anatomicalId": "bp3d:FMA37684",
+          "representationId": "BP5558",
+          "anatomicalName": "Short head of right biceps brachii",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "99d47f1c3dfbcdf1745144e403e2d5c9e9aeeb413abeed81945a4118e8d594fd",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA37684\", \"name\": \"short head of right biceps brachii\"}]",
+          "triangles": 1856,
+          "bounds": [
+            [
+              -0.2123900055885315,
+              1.0652199983596802,
+              0.07595810294151306
+            ],
+            [
+              -0.13523699343204498,
+              1.3277599811553955,
+              0.10910099744796753
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ1895__Pancreas",
+          "layerId": "organ-samples",
+          "sourceMeshId": "FJ1895",
+          "anatomicalId": "bp3d:FMA7198",
+          "representationId": "BP4631",
+          "anatomicalName": "Pancreas",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "93a04dfb2a67ad7b9ad6e069c236a3f90cd8caae6470184689465fb5b82c854c",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7198\", \"name\": \"pancreas\"}]",
+          "triangles": 4890,
+          "bounds": [
+            [
+              -0.04790480062365532,
+              1.0043599605560303,
+              0.0954120010137558
+            ],
+            [
+              0.07267440110445023,
+              1.0780999660491943,
+              0.1463789939880371
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ2561__Spleen",
+          "layerId": "organ-samples",
+          "sourceMeshId": "FJ2561",
+          "anatomicalId": "bp3d:FMA7196",
+          "representationId": "BP8804",
+          "anatomicalName": "Spleen",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "2ab0e4e28b69eac95dc371c899b27d6eacdddbd711331977d35b269699a092bd",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7196\", \"name\": \"spleen\"}]",
+          "triangles": 1330,
+          "bounds": [
+            [
+              0.05563409999012947,
+              1.051609992980957,
+              0.046196099370718
+            ],
+            [
+              0.11386799812316895,
+              1.121840000152588,
+              0.1412619948387146
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ2564__Stomach",
+          "layerId": "organ-samples",
+          "sourceMeshId": "FJ2564",
+          "anatomicalId": "bp3d:FMA7148",
+          "representationId": "BP7926",
+          "anatomicalName": "Stomach",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "f1641c4ede37006da5bb2adf93ced3e77f8a5b5ebf226c83dbeceae3bf38eef5",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7148\", \"name\": \"stomach\"}]",
+          "triangles": 1810,
+          "bounds": [
+            [
+              -0.028951600193977356,
+              1.0398800373077393,
+              0.08147989958524704
+            ],
+            [
+              0.10552400350570679,
+              1.1568900346755981,
+              0.19437000155448914
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ3145__Left kidney",
+          "layerId": "organ-samples",
+          "sourceMeshId": "FJ3145",
+          "anatomicalId": "bp3d:FMA7205",
+          "representationId": "BP9289",
+          "anatomicalName": "Left kidney",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "1aa99f44cfec9046ae3d111f982cd6ca0c37ff7f460df58f4067867eb3696fa9",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7205\", \"name\": \"left kidney\"}]",
+          "triangles": 2982,
+          "bounds": [
+            [
+              0.032839901745319366,
+              0.9844939708709717,
+              0.05959140136837959
+            ],
+            [
+              0.09038300067186356,
+              1.090440034866333,
+              0.10018499940633774
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ3147__Right kidney",
+          "layerId": "organ-samples",
+          "sourceMeshId": "FJ3147",
+          "anatomicalId": "bp3d:FMA7204",
+          "representationId": "BP8907",
+          "anatomicalName": "Right kidney",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "bb6cdab3da4f3d6aa246e70f122a8a5d8bfe1b4dfa586d48c3da50a39ae141b2",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7204\", \"name\": \"right kidney\"}]",
+          "triangles": 2310,
+          "bounds": [
+            [
+              -0.08757539838552475,
+              0.966812014579773,
+              0.06470009684562683
+            ],
+            [
+              -0.0304275993257761,
+              1.071239948272705,
+              0.11185500025749207
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ1282__Anterior chamber of left eyeball",
+          "layerId": "other-substructure-samples",
+          "sourceMeshId": "FJ1282",
+          "anatomicalId": "bp3d:FMA58082",
+          "representationId": "BP6493",
+          "anatomicalName": "Anterior chamber of left eyeball",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "0a22879a72f0b5929bcb901243891ecc55cbe2c101f70d66475a8ba7edbdd80e",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA23881\", \"name\": \"skeletal system\"}]",
+          "triangles": 3064,
+          "bounds": [
+            [
+              0.023408500477671623,
+              1.5114099979400635,
+              0.1614619940519333
+            ],
+            [
+              0.036158401519060135,
+              1.5241700410842896,
+              0.16520099341869354
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ1730__Third ventricle",
+          "layerId": "other-substructure-samples",
+          "sourceMeshId": "FJ1730",
+          "anatomicalId": "bp3d:FMA78454",
+          "representationId": "BP5515",
+          "anatomicalName": "Third ventricle",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "bd2fca5cafed36a43d336373ca1e040334410a2be8ff4515926f6a510590c787",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA50801\", \"name\": \"brain\"}]",
+          "triangles": 3870,
+          "bounds": [
+            [
+              -0.0045600999146699905,
+              1.5375800132751465,
+              0.0650499016046524
+            ],
+            [
+              0.003205189947038889,
+              1.5606900453567505,
+              0.10515499860048294
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ1883__Caudate lobe tributary of left hepatic biliary tree",
+          "layerId": "other-substructure-samples",
+          "sourceMeshId": "FJ1883",
+          "anatomicalId": "bp3d:FMA71889",
+          "representationId": "BP5653",
+          "anatomicalName": "Caudate lobe tributary of left hepatic biliary tree",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "8d87ad0122dbdf6d4a77efd44c2ccb5e4f185cdbc951a8c068a7c32080b92467",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7197\", \"name\": \"liver\"}]",
+          "triangles": 428,
+          "bounds": [
+            [
+              -0.017638899385929108,
+              1.1079800128936768,
+              0.11692100018262863
+            ],
+            [
+              0.0014361799694597721,
+              1.1333600282669067,
+              0.15481600165367126
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ2041__Right anterior segmental artery",
+          "layerId": "other-substructure-samples",
+          "sourceMeshId": "FJ2041",
+          "anatomicalId": "bp3d:FMA8620",
+          "representationId": "BP7661",
+          "anatomicalName": "Right anterior segmental artery",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "0accde8750c654b840f8021d891bc5bc6ae869a95027532e545172a090bc7c5e",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7309\", \"name\": \"right lung\"}]",
+          "triangles": 290,
+          "bounds": [
+            [
+              -0.08516989648342133,
+              1.0285899639129639,
+              0.07323949784040451
+            ],
+            [
+              -0.05766420066356659,
+              1.0503100156784058,
+              0.08588189631700516
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ2417__Left anterior cusp of pulmonary valve",
+          "layerId": "other-substructure-samples",
+          "sourceMeshId": "FJ2417",
+          "anatomicalId": "bp3d:FMA7247",
+          "representationId": "BP9071",
+          "anatomicalName": "Left anterior cusp of pulmonary valve",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "aa800a5383803ad81e10a8674de8c22d3d39ec4c9c8ace9c8fb72d4c065cbedb",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7088\", \"name\": \"heart\"}]",
+          "triangles": 1272,
+          "bounds": [
+            [
+              0.02314019948244095,
+              1.2448999881744385,
+              0.1395370066165924
+            ],
+            [
+              0.04092150181531906,
+              1.2614500522613525,
+              0.1595810055732727
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ2441__Inferior lingular bronchial tree",
+          "layerId": "other-substructure-samples",
+          "sourceMeshId": "FJ2441",
+          "anatomicalId": "bp3d:FMA68227",
+          "representationId": "BP9109",
+          "anatomicalName": "Inferior lingular bronchial tree",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "78f24a885a88a4383f9c378d7d583fb8f9026b206b87620006f6befaca859f99",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7310\", \"name\": \"left lung\"}]",
+          "triangles": 1134,
+          "bounds": [
+            [
+              0.05233730003237724,
+              1.1707299947738647,
+              0.07375729829072952
+            ],
+            [
+              0.0906222015619278,
+              1.2670400142669678,
+              0.1778710037469864
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ2810__Skin",
+          "layerId": "skin",
+          "sourceMeshId": "FJ2810",
+          "anatomicalId": "bp3d:FMA7163",
+          "representationId": "BP9115",
+          "anatomicalName": "Skin",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "21406d8210a3e1e6127f1bcfb97d6ebdfa16cb831c1e04de1b04e0aa7efa1148",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7163\", \"name\": \"skin\"}]",
+          "triangles": 203382,
+          "bounds": [
+            [
+              -0.3341189920902252,
+              -0.0781112015247345,
+              -0.045247599482536316
+            ],
+            [
+              0.3328250050544739,
+              1.6413600444793701,
+              0.24678300321102142
+            ]
+          ],
+          "material": "mtl1"
+        }
+      ],
+      "hideRestore": true,
+      "rayHitSourceIds": [
+        "FJ3365"
+      ],
+      "renderer": "WebKit WebGL",
+      "resourcesAfterDispose": {
+        "geometries": 0,
+        "textures": 1
+      }
+    },
+    {
+      "file": "assembly-compact.glb",
+      "bytes": 5521320,
+      "transferMs": 50.19999998807907,
+      "parseMs": 11,
+      "firstRenderMs": 54.80000001192093,
+      "frameIntervalMedianMs": 150.5,
+      "frameIntervalP95Ms": 197.9000000357628,
+      "drawCalls": 15,
+      "triangles": 234924,
+      "gpuGeometryObjects": 15,
+      "textures": 1,
+      "positionNormalIndexBytes": 5496324,
+      "objects": [
+        {
+          "name": "FJ3259__Left femur",
+          "layerId": "bone-samples",
+          "sourceMeshId": "FJ3259",
+          "anatomicalId": "bp3d:FMA24475",
+          "representationId": "BP9042",
+          "anatomicalName": "Left femur",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "103d637aa4c949b20dc9306b1cc0da64625cfddcf8df82719eda73d35ad00183",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA24475\", \"name\": \"left femur\"}]",
+          "triangles": 3204,
+          "bounds": [
+            [
+              0.0319661982357502,
+              0.3680559992790222,
+              0.04948220029473305
+            ],
+            [
+              0.15023699402809143,
+              0.8342390060424805,
+              0.11227600276470184
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ3365__Right femur",
+          "layerId": "bone-samples",
+          "sourceMeshId": "FJ3365",
+          "anatomicalId": "bp3d:FMA24474",
+          "representationId": "BP8920",
+          "anatomicalName": "Right femur",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "fdb4ca8433fbc2c528e2b5e6ed68d659f787febd46401a564920f947f9f76356",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA24474\", \"name\": \"right femur\"}]",
+          "triangles": 3102,
+          "bounds": [
+            [
+              -0.15013399720191956,
+              0.368149995803833,
+              0.04953020066022873
+            ],
+            [
+              -0.03189430013298988,
+              0.8342519998550415,
+              0.11219199746847153
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ1512__Short head of right biceps brachii",
+          "layerId": "muscle-samples",
+          "sourceMeshId": "FJ1512",
+          "anatomicalId": "bp3d:FMA37684",
+          "representationId": "BP5558",
+          "anatomicalName": "Short head of right biceps brachii",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "99d47f1c3dfbcdf1745144e403e2d5c9e9aeeb413abeed81945a4118e8d594fd",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA37684\", \"name\": \"short head of right biceps brachii\"}]",
+          "triangles": 1856,
+          "bounds": [
+            [
+              -0.2123900055885315,
+              1.0652199983596802,
+              0.07595810294151306
+            ],
+            [
+              -0.13523699343204498,
+              1.3277599811553955,
+              0.10910099744796753
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ1895__Pancreas",
+          "layerId": "organ-samples",
+          "sourceMeshId": "FJ1895",
+          "anatomicalId": "bp3d:FMA7198",
+          "representationId": "BP4631",
+          "anatomicalName": "Pancreas",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "93a04dfb2a67ad7b9ad6e069c236a3f90cd8caae6470184689465fb5b82c854c",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7198\", \"name\": \"pancreas\"}]",
+          "triangles": 4890,
+          "bounds": [
+            [
+              -0.04790480062365532,
+              1.0043599605560303,
+              0.0954120010137558
+            ],
+            [
+              0.07267440110445023,
+              1.0780999660491943,
+              0.1463789939880371
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ2561__Spleen",
+          "layerId": "organ-samples",
+          "sourceMeshId": "FJ2561",
+          "anatomicalId": "bp3d:FMA7196",
+          "representationId": "BP8804",
+          "anatomicalName": "Spleen",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "2ab0e4e28b69eac95dc371c899b27d6eacdddbd711331977d35b269699a092bd",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7196\", \"name\": \"spleen\"}]",
+          "triangles": 1330,
+          "bounds": [
+            [
+              0.05563409999012947,
+              1.051609992980957,
+              0.046196099370718
+            ],
+            [
+              0.11386799812316895,
+              1.121840000152588,
+              0.1412619948387146
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ2564__Stomach",
+          "layerId": "organ-samples",
+          "sourceMeshId": "FJ2564",
+          "anatomicalId": "bp3d:FMA7148",
+          "representationId": "BP7926",
+          "anatomicalName": "Stomach",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "f1641c4ede37006da5bb2adf93ced3e77f8a5b5ebf226c83dbeceae3bf38eef5",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7148\", \"name\": \"stomach\"}]",
+          "triangles": 1810,
+          "bounds": [
+            [
+              -0.028951600193977356,
+              1.0398800373077393,
+              0.08147989958524704
+            ],
+            [
+              0.10552400350570679,
+              1.1568900346755981,
+              0.19437000155448914
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ3145__Left kidney",
+          "layerId": "organ-samples",
+          "sourceMeshId": "FJ3145",
+          "anatomicalId": "bp3d:FMA7205",
+          "representationId": "BP9289",
+          "anatomicalName": "Left kidney",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "1aa99f44cfec9046ae3d111f982cd6ca0c37ff7f460df58f4067867eb3696fa9",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7205\", \"name\": \"left kidney\"}]",
+          "triangles": 2982,
+          "bounds": [
+            [
+              0.032839901745319366,
+              0.9844939708709717,
+              0.05959140136837959
+            ],
+            [
+              0.09038300067186356,
+              1.090440034866333,
+              0.10018499940633774
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ3147__Right kidney",
+          "layerId": "organ-samples",
+          "sourceMeshId": "FJ3147",
+          "anatomicalId": "bp3d:FMA7204",
+          "representationId": "BP8907",
+          "anatomicalName": "Right kidney",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "bb6cdab3da4f3d6aa246e70f122a8a5d8bfe1b4dfa586d48c3da50a39ae141b2",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7204\", \"name\": \"right kidney\"}]",
+          "triangles": 2310,
+          "bounds": [
+            [
+              -0.08757539838552475,
+              0.966812014579773,
+              0.06470009684562683
+            ],
+            [
+              -0.0304275993257761,
+              1.071239948272705,
+              0.11185500025749207
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ1282__Anterior chamber of left eyeball",
+          "layerId": "other-substructure-samples",
+          "sourceMeshId": "FJ1282",
+          "anatomicalId": "bp3d:FMA58082",
+          "representationId": "BP6493",
+          "anatomicalName": "Anterior chamber of left eyeball",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "0a22879a72f0b5929bcb901243891ecc55cbe2c101f70d66475a8ba7edbdd80e",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA23881\", \"name\": \"skeletal system\"}]",
+          "triangles": 3064,
+          "bounds": [
+            [
+              0.023408500477671623,
+              1.5114099979400635,
+              0.1614619940519333
+            ],
+            [
+              0.036158401519060135,
+              1.5241700410842896,
+              0.16520099341869354
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ1730__Third ventricle",
+          "layerId": "other-substructure-samples",
+          "sourceMeshId": "FJ1730",
+          "anatomicalId": "bp3d:FMA78454",
+          "representationId": "BP5515",
+          "anatomicalName": "Third ventricle",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "bd2fca5cafed36a43d336373ca1e040334410a2be8ff4515926f6a510590c787",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA50801\", \"name\": \"brain\"}]",
+          "triangles": 3870,
+          "bounds": [
+            [
+              -0.0045600999146699905,
+              1.5375800132751465,
+              0.0650499016046524
+            ],
+            [
+              0.003205189947038889,
+              1.5606900453567505,
+              0.10515499860048294
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ1883__Caudate lobe tributary of left hepatic biliary tree",
+          "layerId": "other-substructure-samples",
+          "sourceMeshId": "FJ1883",
+          "anatomicalId": "bp3d:FMA71889",
+          "representationId": "BP5653",
+          "anatomicalName": "Caudate lobe tributary of left hepatic biliary tree",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "8d87ad0122dbdf6d4a77efd44c2ccb5e4f185cdbc951a8c068a7c32080b92467",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7197\", \"name\": \"liver\"}]",
+          "triangles": 428,
+          "bounds": [
+            [
+              -0.017638899385929108,
+              1.1079800128936768,
+              0.11692100018262863
+            ],
+            [
+              0.0014361799694597721,
+              1.1333600282669067,
+              0.15481600165367126
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ2041__Right anterior segmental artery",
+          "layerId": "other-substructure-samples",
+          "sourceMeshId": "FJ2041",
+          "anatomicalId": "bp3d:FMA8620",
+          "representationId": "BP7661",
+          "anatomicalName": "Right anterior segmental artery",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "0accde8750c654b840f8021d891bc5bc6ae869a95027532e545172a090bc7c5e",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7309\", \"name\": \"right lung\"}]",
+          "triangles": 290,
+          "bounds": [
+            [
+              -0.08516989648342133,
+              1.0285899639129639,
+              0.07323949784040451
+            ],
+            [
+              -0.05766420066356659,
+              1.0503100156784058,
+              0.08588189631700516
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ2417__Left anterior cusp of pulmonary valve",
+          "layerId": "other-substructure-samples",
+          "sourceMeshId": "FJ2417",
+          "anatomicalId": "bp3d:FMA7247",
+          "representationId": "BP9071",
+          "anatomicalName": "Left anterior cusp of pulmonary valve",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "aa800a5383803ad81e10a8674de8c22d3d39ec4c9c8ace9c8fb72d4c065cbedb",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7088\", \"name\": \"heart\"}]",
+          "triangles": 1272,
+          "bounds": [
+            [
+              0.02314019948244095,
+              1.2448999881744385,
+              0.1395370066165924
+            ],
+            [
+              0.04092150181531906,
+              1.2614500522613525,
+              0.1595810055732727
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ2441__Inferior lingular bronchial tree",
+          "layerId": "other-substructure-samples",
+          "sourceMeshId": "FJ2441",
+          "anatomicalId": "bp3d:FMA68227",
+          "representationId": "BP9109",
+          "anatomicalName": "Inferior lingular bronchial tree",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "78f24a885a88a4383f9c378d7d583fb8f9026b206b87620006f6befaca859f99",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7310\", \"name\": \"left lung\"}]",
+          "triangles": 1134,
+          "bounds": [
+            [
+              0.05233730003237724,
+              1.1707299947738647,
+              0.07375729829072952
+            ],
+            [
+              0.0906222015619278,
+              1.2670400142669678,
+              0.1778710037469864
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ2810__Skin",
+          "layerId": "skin",
+          "sourceMeshId": "FJ2810",
+          "anatomicalId": "bp3d:FMA7163",
+          "representationId": "BP9115",
+          "anatomicalName": "Skin",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "21406d8210a3e1e6127f1bcfb97d6ebdfa16cb831c1e04de1b04e0aa7efa1148",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7163\", \"name\": \"skin\"}]",
+          "triangles": 203382,
+          "bounds": [
+            [
+              -0.3341189920902252,
+              -0.0781112015247345,
+              -0.045247599482536316
+            ],
+            [
+              0.3328250050544739,
+              1.6413600444793701,
+              0.24678300321102142
+            ]
+          ],
+          "material": "mtl1"
+        }
+      ],
+      "hideRestore": true,
+      "rayHitSourceIds": [
+        "FJ3365"
+      ],
+      "renderer": "WebKit WebGL",
+      "resourcesAfterDispose": {
+        "geometries": 0,
+        "textures": 1
+      }
+    },
+    {
+      "file": "skin.glb",
+      "bytes": 4902776,
+      "transferMs": 12.100000023841858,
+      "parseMs": 2.199999988079071,
+      "firstRenderMs": 26,
+      "frameIntervalMedianMs": 138.69999998807907,
+      "frameIntervalP95Ms": 213.10000002384186,
+      "drawCalls": 1,
+      "triangles": 203382,
+      "gpuGeometryObjects": 1,
+      "textures": 1,
+      "positionNormalIndexBytes": 4899792,
+      "objects": [
+        {
+          "name": "FJ2810__Skin",
+          "layerId": "skin",
+          "sourceMeshId": "FJ2810",
+          "anatomicalId": "bp3d:FMA7163",
+          "representationId": "BP9115",
+          "anatomicalName": "Skin",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "21406d8210a3e1e6127f1bcfb97d6ebdfa16cb831c1e04de1b04e0aa7efa1148",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7163\", \"name\": \"skin\"}]",
+          "triangles": 203382,
+          "bounds": [
+            [
+              -0.3341189920902252,
+              -0.0781112015247345,
+              -0.045247599482536316
+            ],
+            [
+              0.3328250050544739,
+              1.6413600444793701,
+              0.24678300321102142
+            ]
+          ],
+          "material": "mtl1"
+        }
+      ],
+      "hideRestore": true,
+      "rayHitSourceIds": [],
+      "renderer": "WebKit WebGL",
+      "resourcesAfterDispose": {
+        "geometries": 0,
+        "textures": 1
+      }
+    },
+    {
+      "file": "internal-samples.glb",
+      "bytes": 619980,
+      "transferMs": 49.69999998807907,
+      "parseMs": 1,
+      "firstRenderMs": 3.299999952316284,
+      "frameIntervalMedianMs": 26.80000001192093,
+      "frameIntervalP95Ms": 31.600000023841858,
+      "drawCalls": 14,
+      "triangles": 31542,
+      "gpuGeometryObjects": 14,
+      "textures": 1,
+      "positionNormalIndexBytes": 596532,
+      "objects": [
+        {
+          "name": "FJ3259__Left femur",
+          "layerId": "bone-samples",
+          "sourceMeshId": "FJ3259",
+          "anatomicalId": "bp3d:FMA24475",
+          "representationId": "BP9042",
+          "anatomicalName": "Left femur",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "103d637aa4c949b20dc9306b1cc0da64625cfddcf8df82719eda73d35ad00183",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA24475\", \"name\": \"left femur\"}]",
+          "triangles": 3204,
+          "bounds": [
+            [
+              0.0319661982357502,
+              0.3680559992790222,
+              0.04948220029473305
+            ],
+            [
+              0.15023699402809143,
+              0.8342390060424805,
+              0.11227600276470184
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ3365__Right femur",
+          "layerId": "bone-samples",
+          "sourceMeshId": "FJ3365",
+          "anatomicalId": "bp3d:FMA24474",
+          "representationId": "BP8920",
+          "anatomicalName": "Right femur",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "fdb4ca8433fbc2c528e2b5e6ed68d659f787febd46401a564920f947f9f76356",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA24474\", \"name\": \"right femur\"}]",
+          "triangles": 3102,
+          "bounds": [
+            [
+              -0.15013399720191956,
+              0.368149995803833,
+              0.04953020066022873
+            ],
+            [
+              -0.03189430013298988,
+              0.8342519998550415,
+              0.11219199746847153
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ1512__Short head of right biceps brachii",
+          "layerId": "muscle-samples",
+          "sourceMeshId": "FJ1512",
+          "anatomicalId": "bp3d:FMA37684",
+          "representationId": "BP5558",
+          "anatomicalName": "Short head of right biceps brachii",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "99d47f1c3dfbcdf1745144e403e2d5c9e9aeeb413abeed81945a4118e8d594fd",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA37684\", \"name\": \"short head of right biceps brachii\"}]",
+          "triangles": 1856,
+          "bounds": [
+            [
+              -0.2123900055885315,
+              1.0652199983596802,
+              0.07595810294151306
+            ],
+            [
+              -0.13523699343204498,
+              1.3277599811553955,
+              0.10910099744796753
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ1895__Pancreas",
+          "layerId": "organ-samples",
+          "sourceMeshId": "FJ1895",
+          "anatomicalId": "bp3d:FMA7198",
+          "representationId": "BP4631",
+          "anatomicalName": "Pancreas",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "93a04dfb2a67ad7b9ad6e069c236a3f90cd8caae6470184689465fb5b82c854c",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7198\", \"name\": \"pancreas\"}]",
+          "triangles": 4890,
+          "bounds": [
+            [
+              -0.04790480062365532,
+              1.0043599605560303,
+              0.0954120010137558
+            ],
+            [
+              0.07267440110445023,
+              1.0780999660491943,
+              0.1463789939880371
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ2561__Spleen",
+          "layerId": "organ-samples",
+          "sourceMeshId": "FJ2561",
+          "anatomicalId": "bp3d:FMA7196",
+          "representationId": "BP8804",
+          "anatomicalName": "Spleen",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "2ab0e4e28b69eac95dc371c899b27d6eacdddbd711331977d35b269699a092bd",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7196\", \"name\": \"spleen\"}]",
+          "triangles": 1330,
+          "bounds": [
+            [
+              0.05563409999012947,
+              1.051609992980957,
+              0.046196099370718
+            ],
+            [
+              0.11386799812316895,
+              1.121840000152588,
+              0.1412619948387146
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ2564__Stomach",
+          "layerId": "organ-samples",
+          "sourceMeshId": "FJ2564",
+          "anatomicalId": "bp3d:FMA7148",
+          "representationId": "BP7926",
+          "anatomicalName": "Stomach",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "f1641c4ede37006da5bb2adf93ced3e77f8a5b5ebf226c83dbeceae3bf38eef5",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7148\", \"name\": \"stomach\"}]",
+          "triangles": 1810,
+          "bounds": [
+            [
+              -0.028951600193977356,
+              1.0398800373077393,
+              0.08147989958524704
+            ],
+            [
+              0.10552400350570679,
+              1.1568900346755981,
+              0.19437000155448914
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ3145__Left kidney",
+          "layerId": "organ-samples",
+          "sourceMeshId": "FJ3145",
+          "anatomicalId": "bp3d:FMA7205",
+          "representationId": "BP9289",
+          "anatomicalName": "Left kidney",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "1aa99f44cfec9046ae3d111f982cd6ca0c37ff7f460df58f4067867eb3696fa9",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7205\", \"name\": \"left kidney\"}]",
+          "triangles": 2982,
+          "bounds": [
+            [
+              0.032839901745319366,
+              0.9844939708709717,
+              0.05959140136837959
+            ],
+            [
+              0.09038300067186356,
+              1.090440034866333,
+              0.10018499940633774
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ3147__Right kidney",
+          "layerId": "organ-samples",
+          "sourceMeshId": "FJ3147",
+          "anatomicalId": "bp3d:FMA7204",
+          "representationId": "BP8907",
+          "anatomicalName": "Right kidney",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "bb6cdab3da4f3d6aa246e70f122a8a5d8bfe1b4dfa586d48c3da50a39ae141b2",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7204\", \"name\": \"right kidney\"}]",
+          "triangles": 2310,
+          "bounds": [
+            [
+              -0.08757539838552475,
+              0.966812014579773,
+              0.06470009684562683
+            ],
+            [
+              -0.0304275993257761,
+              1.071239948272705,
+              0.11185500025749207
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ1282__Anterior chamber of left eyeball",
+          "layerId": "other-substructure-samples",
+          "sourceMeshId": "FJ1282",
+          "anatomicalId": "bp3d:FMA58082",
+          "representationId": "BP6493",
+          "anatomicalName": "Anterior chamber of left eyeball",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "0a22879a72f0b5929bcb901243891ecc55cbe2c101f70d66475a8ba7edbdd80e",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA23881\", \"name\": \"skeletal system\"}]",
+          "triangles": 3064,
+          "bounds": [
+            [
+              0.023408500477671623,
+              1.5114099979400635,
+              0.1614619940519333
+            ],
+            [
+              0.036158401519060135,
+              1.5241700410842896,
+              0.16520099341869354
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ1730__Third ventricle",
+          "layerId": "other-substructure-samples",
+          "sourceMeshId": "FJ1730",
+          "anatomicalId": "bp3d:FMA78454",
+          "representationId": "BP5515",
+          "anatomicalName": "Third ventricle",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "bd2fca5cafed36a43d336373ca1e040334410a2be8ff4515926f6a510590c787",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA50801\", \"name\": \"brain\"}]",
+          "triangles": 3870,
+          "bounds": [
+            [
+              -0.0045600999146699905,
+              1.5375800132751465,
+              0.0650499016046524
+            ],
+            [
+              0.003205189947038889,
+              1.5606900453567505,
+              0.10515499860048294
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ1883__Caudate lobe tributary of left hepatic biliary tree",
+          "layerId": "other-substructure-samples",
+          "sourceMeshId": "FJ1883",
+          "anatomicalId": "bp3d:FMA71889",
+          "representationId": "BP5653",
+          "anatomicalName": "Caudate lobe tributary of left hepatic biliary tree",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "8d87ad0122dbdf6d4a77efd44c2ccb5e4f185cdbc951a8c068a7c32080b92467",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7197\", \"name\": \"liver\"}]",
+          "triangles": 428,
+          "bounds": [
+            [
+              -0.017638899385929108,
+              1.1079800128936768,
+              0.11692100018262863
+            ],
+            [
+              0.0014361799694597721,
+              1.1333600282669067,
+              0.15481600165367126
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ2041__Right anterior segmental artery",
+          "layerId": "other-substructure-samples",
+          "sourceMeshId": "FJ2041",
+          "anatomicalId": "bp3d:FMA8620",
+          "representationId": "BP7661",
+          "anatomicalName": "Right anterior segmental artery",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "0accde8750c654b840f8021d891bc5bc6ae869a95027532e545172a090bc7c5e",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7309\", \"name\": \"right lung\"}]",
+          "triangles": 290,
+          "bounds": [
+            [
+              -0.08516989648342133,
+              1.0285899639129639,
+              0.07323949784040451
+            ],
+            [
+              -0.05766420066356659,
+              1.0503100156784058,
+              0.08588189631700516
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ2417__Left anterior cusp of pulmonary valve",
+          "layerId": "other-substructure-samples",
+          "sourceMeshId": "FJ2417",
+          "anatomicalId": "bp3d:FMA7247",
+          "representationId": "BP9071",
+          "anatomicalName": "Left anterior cusp of pulmonary valve",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "aa800a5383803ad81e10a8674de8c22d3d39ec4c9c8ace9c8fb72d4c065cbedb",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7088\", \"name\": \"heart\"}]",
+          "triangles": 1272,
+          "bounds": [
+            [
+              0.02314019948244095,
+              1.2448999881744385,
+              0.1395370066165924
+            ],
+            [
+              0.04092150181531906,
+              1.2614500522613525,
+              0.1595810055732727
+            ]
+          ],
+          "material": "mtl1"
+        },
+        {
+          "name": "FJ2441__Inferior lingular bronchial tree",
+          "layerId": "other-substructure-samples",
+          "sourceMeshId": "FJ2441",
+          "anatomicalId": "bp3d:FMA68227",
+          "representationId": "BP9109",
+          "anatomicalName": "Inferior lingular bronchial tree",
+          "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+          "sourceSha256": "78f24a885a88a4383f9c378d7d583fb8f9026b206b87620006f6befaca859f99",
+          "sourceUnits": "mm",
+          "processing": "Coordinates multiplied by 0.001 mm→m; no recentering, decimation or invented anatomy; custom normals retained; neutral fallback for unresolved source material",
+          "validationStatus": "evaluation-only; anatomical review pending",
+          "sourceMaterialNames": "[\"mtl1\"]",
+          "publisherMemberships": "[{\"conceptId\": \"FMA7310\", \"name\": \"left lung\"}]",
+          "triangles": 1134,
+          "bounds": [
+            [
+              0.05233730003237724,
+              1.1707299947738647,
+              0.07375729829072952
+            ],
+            [
+              0.0906222015619278,
+              1.2670400142669678,
+              0.1778710037469864
+            ]
+          ],
+          "material": "mtl1"
+        }
+      ],
+      "hideRestore": true,
+      "rayHitSourceIds": [
+        "FJ3365"
+      ],
+      "renderer": "WebKit WebGL",
+      "resourcesAfterDispose": {
+        "geometries": 0,
+        "textures": 1
+      }
+    }
+  ],
+  "errors": []
+}

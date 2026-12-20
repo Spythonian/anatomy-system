@@ -1,0 +1,136 @@
+[
+  {
+    "id": "system:skeletal",
+    "name": "Skeletal system",
+    "description": "Supports the body and contributes to movement.",
+    "coverage": "Bone-organ preview. Cartilage, joints and complete skeletal coverage are not certified.",
+    "groups": [
+      {
+        "tree": "isa",
+        "conceptId": "FMA5018",
+        "name": "bone organ"
+      }
+    ]
+  },
+  {
+    "id": "system:muscular",
+    "name": "Muscular system",
+    "description": "Produces movement and contributes to body temperature.",
+    "coverage": "Source muscle-organ set, including eight unidentified components. Detailed identity review is pending.",
+    "groups": [
+      {
+        "tree": "isa",
+        "conceptId": "FMA5022",
+        "name": "muscle organ"
+      }
+    ]
+  },
+  {
+    "id": "system:nervous",
+    "name": "Nervous system",
+    "description": "Processes sensory information and coordinates responses.",
+    "coverage": "Brain subset only; spinal cord and peripheral nerves are not integrated.",
+    "groups": [
+      {
+        "tree": "partof",
+        "conceptId": "FMA7157",
+        "name": "nervous system"
+      }
+    ]
+  },
+  {
+    "id": "system:cardiovascular",
+    "name": "Cardiovascular system",
+    "description": "Circulates blood through the heart and vessels.",
+    "coverage": "Heart and available vessel components in organ bundles. This is not the complete vascular tree.",
+    "groups": [
+      {
+        "tree": "partof",
+        "conceptId": "FMA7161",
+        "name": "cardiovascular system"
+      }
+    ]
+  },
+  {
+    "id": "system:respiratory",
+    "name": "Respiratory system",
+    "description": "Exchanges oxygen and carbon dioxide.",
+    "coverage": "Available lung components only. Lung surface coverage remains unresolved; upper airways are not integrated.",
+    "groups": [
+      {
+        "tree": "partof",
+        "conceptId": "FMA7158",
+        "name": "respiratory system"
+      }
+    ]
+  },
+  {
+    "id": "system:digestive",
+    "name": "Digestive system",
+    "description": "Processes food and absorbs nutrients.",
+    "coverage": "Available stomach, liver and pancreas components. The complete digestive tract is not integrated.",
+    "groups": [
+      {
+        "tree": "partof",
+        "conceptId": "FMA7152",
+        "name": "alimentary system"
+      }
+    ]
+  },
+  {
+    "id": "system:urinary",
+    "name": "Urinary system",
+    "description": "Excretes wastes and regulates water balance.",
+    "coverage": "Two kidney meshes only. Ureters, bladder and urethra are not integrated.",
+    "groups": [
+      {
+        "tree": "partof",
+        "conceptId": "FMA7159",
+        "name": "urinary system"
+      }
+    ]
+  },
+  {
+    "id": "system:reproductive",
+    "name": "Reproductive system",
+    "description": "Produces gametes and supports reproduction.",
+    "coverage": "Prostate component only. The remaining male anatomy and female reproductive anatomy are not integrated.",
+    "groups": [
+      {
+        "tree": "partof",
+        "conceptId": "FMA7160",
+        "name": "genital system"
+      }
+    ]
+  },
+  {
+    "id": "system:endocrine",
+    "name": "Endocrine system",
+    "description": "Uses hormones to regulate body processes.",
+    "coverage": "Pancreas organ mesh only; endocrine islets and other glands are not modeled here.",
+    "groups": [],
+    "conceptIds": [
+      "bp3d:FMA7198"
+    ]
+  },
+  {
+    "id": "system:lymphatic",
+    "name": "Lymphatic and immune system",
+    "description": "Returns tissue fluid and supports immune defense.",
+    "coverage": "Spleen mesh only. Lymphatic vessels, nodes and other immune organs are not integrated.",
+    "groups": [],
+    "conceptIds": [
+      "bp3d:FMA7196"
+    ]
+  },
+  {
+    "id": "system:integumentary",
+    "name": "Integumentary system",
+    "description": "Protects the body through its outer covering.",
+    "coverage": "Skin surface only; hair, nails and skin microstructure are not integrated.",
+    "groups": [],
+    "conceptIds": [
+      "bp3d:FMA7163"
+    ]
+  }
+]

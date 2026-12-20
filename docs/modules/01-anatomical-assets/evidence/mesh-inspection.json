@@ -1,0 +1,317 @@
+[
+  {
+    "file": "third-party/bodyparts3d/source/FJ2564.obj",
+    "sourceEntry": "isa_BP3D_4.0_obj_99/FJ2564.obj",
+    "sha256": "f1641c4ede37006da5bb2adf93ced3e77f8a5b5ebf226c83dbeceae3bf38eef5",
+    "bytes": 106736,
+    "vertices": 914,
+    "faces": 1810,
+    "triangles": 1810,
+    "finiteCoordinates": true,
+    "validPositiveIndices": true,
+    "boundsMin": [
+      -28.9516,
+      -194.37,
+      1039.88
+    ],
+    "boundsMax": [
+      105.524,
+      -81.4799,
+      1156.89
+    ]
+  },
+  {
+    "file": "third-party/bodyparts3d/source/FJ2810.obj",
+    "sourceEntry": "isa_BP3D_4.0_obj_99/FJ2810.obj",
+    "sha256": "21406d8210a3e1e6127f1bcfb97d6ebdfa16cb831c1e04de1b04e0aa7efa1148",
+    "bytes": 14465264,
+    "vertices": 102467,
+    "faces": 203382,
+    "triangles": 203382,
+    "finiteCoordinates": true,
+    "validPositiveIndices": true,
+    "boundsMin": [
+      -334.119,
+      -246.783,
+      -78.1112
+    ],
+    "boundsMax": [
+      332.825,
+      45.2476,
+      1641.36
+    ]
+  },
+  {
+    "file": "third-party/bodyparts3d/source/FJ2561.obj",
+    "sourceEntry": "isa_BP3D_4.0_obj_99/FJ2561.obj",
+    "sha256": "2ab0e4e28b69eac95dc371c899b27d6eacdddbd711331977d35b269699a092bd",
+    "bytes": 79192,
+    "vertices": 689,
+    "faces": 1330,
+    "triangles": 1330,
+    "finiteCoordinates": true,
+    "validPositiveIndices": true,
+    "boundsMin": [
+      55.6341,
+      -141.262,
+      1051.61
+    ],
+    "boundsMax": [
+      113.868,
+      -46.1961,
+      1121.84
+    ]
+  },
+  {
+    "file": "third-party/bodyparts3d/source/FJ1895.obj",
+    "sourceEntry": "isa_BP3D_4.0_obj_99/FJ1895.obj",
+    "sha256": "93a04dfb2a67ad7b9ad6e069c236a3f90cd8caae6470184689465fb5b82c854c",
+    "bytes": 307657,
+    "vertices": 2462,
+    "faces": 4890,
+    "triangles": 4890,
+    "finiteCoordinates": true,
+    "validPositiveIndices": true,
+    "boundsMin": [
+      -47.9048,
+      -146.379,
+      1004.36
+    ],
+    "boundsMax": [
+      72.6744,
+      -95.412,
+      1078.1
+    ]
+  },
+  {
+    "file": "third-party/bodyparts3d/source/FJ3147.obj",
+    "sourceEntry": "isa_BP3D_4.0_obj_99/FJ3147.obj",
+    "sha256": "bb6cdab3da4f3d6aa246e70f122a8a5d8bfe1b4dfa586d48c3da50a39ae141b2",
+    "bytes": 139157,
+    "vertices": 1163,
+    "faces": 2310,
+    "triangles": 2310,
+    "finiteCoordinates": true,
+    "validPositiveIndices": true,
+    "boundsMin": [
+      -87.5754,
+      -111.855,
+      966.812
+    ],
+    "boundsMax": [
+      -30.4276,
+      -64.7001,
+      1071.24
+    ]
+  },
+  {
+    "file": "third-party/bodyparts3d/source/FJ3145.obj",
+    "sourceEntry": "isa_BP3D_4.0_obj_99/FJ3145.obj",
+    "sha256": "1aa99f44cfec9046ae3d111f982cd6ca0c37ff7f460df58f4067867eb3696fa9",
+    "bytes": 182037,
+    "vertices": 1497,
+    "faces": 2982,
+    "triangles": 2982,
+    "finiteCoordinates": true,
+    "validPositiveIndices": true,
+    "boundsMin": [
+      32.8399,
+      -100.185,
+      984.494
+    ],
+    "boundsMax": [
+      90.383,
+      -59.5914,
+      1090.44
+    ]
+  },
+  {
+    "file": "third-party/bodyparts3d/source/FJ3365.obj",
+    "sourceEntry": "isa_BP3D_4.0_obj_99/FJ3365.obj",
+    "sha256": "fdb4ca8433fbc2c528e2b5e6ed68d659f787febd46401a564920f947f9f76356",
+    "bytes": 191876,
+    "vertices": 1574,
+    "faces": 3102,
+    "triangles": 3102,
+    "finiteCoordinates": true,
+    "validPositiveIndices": true,
+    "boundsMin": [
+      -150.134,
+      -112.192,
+      368.15
+    ],
+    "boundsMax": [
+      -31.8943,
+      -49.5302,
+      834.252
+    ]
+  },
+  {
+    "file": "third-party/bodyparts3d/source/FJ3259.obj",
+    "sourceEntry": "isa_BP3D_4.0_obj_99/FJ3259.obj",
+    "sha256": "103d637aa4c949b20dc9306b1cc0da64625cfddcf8df82719eda73d35ad00183",
+    "bytes": 196937,
+    "vertices": 1623,
+    "faces": 3204,
+    "triangles": 3204,
+    "finiteCoordinates": true,
+    "validPositiveIndices": true,
+    "boundsMin": [
+      31.9662,
+      -112.276,
+      368.056
+    ],
+    "boundsMax": [
+      150.237,
+      -49.4822,
+      834.239
+    ]
+  },
+  {
+    "file": "third-party/bodyparts3d/source/FJ1512.obj",
+    "sourceEntry": "isa_BP3D_4.0_obj_99/FJ1512.obj",
+    "sha256": "99d47f1c3dfbcdf1745144e403e2d5c9e9aeeb413abeed81945a4118e8d594fd",
+    "bytes": 161269,
+    "vertices": 1739,
+    "faces": 1856,
+    "triangles": 1856,
+    "finiteCoordinates": true,
+    "validPositiveIndices": true,
+    "boundsMin": [
+      -212.39,
+      -109.101,
+      1065.22
+    ],
+    "boundsMax": [
+      -135.237,
+      -75.9581,
+      1327.76
+    ]
+  },
+  {
+    "file": "third-party/bodyparts3d/source/FJ2417.obj",
+    "sourceEntry": "isa_BP3D_4.0_obj_99/FJ2417.obj",
+    "sha256": "aa800a5383803ad81e10a8674de8c22d3d39ec4c9c8ace9c8fb72d4c065cbedb",
+    "bytes": 78426,
+    "vertices": 708,
+    "faces": 1272,
+    "triangles": 1272,
+    "finiteCoordinates": true,
+    "validPositiveIndices": true,
+    "boundsMin": [
+      23.1402,
+      -159.581,
+      1244.9
+    ],
+    "boundsMax": [
+      40.9215,
+      -139.537,
+      1261.45
+    ]
+  },
+  {
+    "file": "third-party/bodyparts3d/source/FJ1883.obj",
+    "sourceEntry": "isa_BP3D_4.0_obj_99/FJ1883.obj",
+    "sha256": "8d87ad0122dbdf6d4a77efd44c2ccb5e4f185cdbc951a8c068a7c32080b92467",
+    "bytes": 29132,
+    "vertices": 283,
+    "faces": 428,
+    "triangles": 428,
+    "finiteCoordinates": true,
+    "validPositiveIndices": true,
+    "boundsMin": [
+      -17.6389,
+      -154.816,
+      1107.98
+    ],
+    "boundsMax": [
+      1.43618,
+      -116.921,
+      1133.36
+    ]
+  },
+  {
+    "file": "third-party/bodyparts3d/source/FJ2041.obj",
+    "sourceEntry": "isa_BP3D_4.0_obj_99/FJ2041.obj",
+    "sha256": "0accde8750c654b840f8021d891bc5bc6ae869a95027532e545172a090bc7c5e",
+    "bytes": 17262,
+    "vertices": 158,
+    "faces": 290,
+    "triangles": 290,
+    "finiteCoordinates": true,
+    "validPositiveIndices": true,
+    "boundsMin": [
+      -85.1699,
+      -85.8819,
+      1028.59
+    ],
+    "boundsMax": [
+      -57.6642,
+      -73.2395,
+      1050.31
+    ]
+  },
+  {
+    "file": "third-party/bodyparts3d/source/FJ2441.obj",
+    "sourceEntry": "isa_BP3D_4.0_obj_99/FJ2441.obj",
+    "sha256": "78f24a885a88a4383f9c378d7d583fb8f9026b206b87620006f6befaca859f99",
+    "bytes": 69975,
+    "vertices": 631,
+    "faces": 1134,
+    "triangles": 1134,
+    "finiteCoordinates": true,
+    "validPositiveIndices": true,
+    "boundsMin": [
+      52.3373,
+      -177.871,
+      1170.73
+    ],
+    "boundsMax": [
+      90.6222,
+      -73.7573,
+      1267.04
+    ]
+  },
+  {
+    "file": "third-party/bodyparts3d/source/FJ1282.obj",
+    "sourceEntry": "isa_BP3D_4.0_obj_99/FJ1282.obj",
+    "sha256": "0a22879a72f0b5929bcb901243891ecc55cbe2c101f70d66475a8ba7edbdd80e",
+    "bytes": 187268,
+    "vertices": 1535,
+    "faces": 3064,
+    "triangles": 3064,
+    "finiteCoordinates": true,
+    "validPositiveIndices": true,
+    "boundsMin": [
+      23.4085,
+      -165.201,
+      1511.41
+    ],
+    "boundsMax": [
+      36.1584,
+      -161.462,
+      1524.17
+    ]
+  },
+  {
+    "file": "third-party/bodyparts3d/source/FJ1730.obj",
+    "sourceEntry": "isa_BP3D_4.0_obj_99/FJ1730.obj",
+    "sha256": "bd2fca5cafed36a43d336373ca1e040334410a2be8ff4515926f6a510590c787",
+    "bytes": 244861,
+    "vertices": 1994,
+    "faces": 3870,
+    "triangles": 3870,
+    "finiteCoordinates": true,
+    "validPositiveIndices": true,
+    "boundsMin": [
+      -4.5601,
+      -105.155,
+      1537.58
+    ],
+    "boundsMax": [
+      3.20519,
+      -65.0499,
+      1560.69
+    ]
+  }
+]

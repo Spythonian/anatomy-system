@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-20",
+  "scope": "assembly-v1 technical evaluation",
+  "files": [
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/assembly-v1/side-internal.png",
+      "bytes": 639206,
+      "sha256": "986c722af53da9db419a2709e5eaf2c451467b0b60f09f19f278b546c495d941"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/assembly-v1/surface-intersections.json",
+      "bytes": 1220,
+      "sha256": "7dcc2cbe3e5f17355ac7b5d1e4c4ab453c82f5096b4e3cfe99825ea44388c1d8"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/assembly-v1/browser-assembly.png",
+      "bytes": 130055,
+      "sha256": "7169259d295959818d8154c2c01e8a71d079f398c2037ed409b145b23b8e435f"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/assembly-v1/blender-inspection.json",
+      "bytes": 34484,
+      "sha256": "a30e44e2285b04152806f2a8d9ebd79672f09eeb07f5aa7383f4ff273ae0ad1e"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/assembly-v1/roundtrip-validation.json",
+      "bytes": 5742,
+      "sha256": "50cb4eda94f89888dd0395db2967b42d7f290eca8db0edee4b60f4e7613ff3ea"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/assembly-v1/front-skin.png",
+      "bytes": 701414,
+      "sha256": "1caa61dd28acb79a4d6665beca4b98a1f7df5974200d736fec793b666a298663"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/assembly-v1/browser-internal.png",
+      "bytes": 33803,
+      "sha256": "264420a26244815fe25268a495bfa2e22be80ff2e4af6c46fbf7aa286a05bd42"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/assembly-v1/layer-restoration.json",
+      "bytes": 566,
+      "sha256": "e4442d8f2a9a1f85c479b78f663e929ad18721f483fefabd0aeb4417c9dd575b"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/assembly-v1/browser-benchmark.json",
+      "bytes": 68226,
+      "sha256": "da8789acb602ee1b441f795fa1c956dac735e40c577dcfcaf0315019bdfa126a"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/assembly-v1/front-internal.png",
+      "bytes": 643288,
+      "sha256": "4b94cf524b8976273630896fac742bdade0c3af09b3369389b959b43e54b351b"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/assembly-v1/assembly.blend",
+      "bytes": 16481580,
+      "sha256": "9e9dceccca9c4313fa61d804a7e2e8b195fb7f13369d22f5cd71973ff3aba8a2"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/assembly-v1/PROVENANCE.json",
+      "bytes": 39588,
+      "sha256": "abb47048ae20bf45d7faff5922bdc01806e5cbb0ef0e25c525dbc008a6b84491"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/assembly-v1/skin.glb",
+      "bytes": 4902776,
+      "sha256": "32a25cf82ef64ea5e92e215278a2ba32f8b1ef9aa053e6cd1c2a4f17181f4b02"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/assembly-v1/assembly-baseline.glb",
+      "bytes": 5521320,
+      "sha256": "399c2a8762b48ec63e6790442383398f919c60125e8d52b84f3a1ccf8a661406"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/assembly-v1/README.md",
+      "bytes": 3168,
+      "sha256": "006ef2b411481e1c5a8979d67766c3ffaf2c0471ad2bf2dc3f06460b5b93add4"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/assembly-v1/internal-samples.glb",
+      "bytes": 619980,
+      "sha256": "5ba76d884c179b93f854af8693b1ffd678c63ddff00445384bb2d8622c6ea467"
+    },
+    {
+      "file": "third-party/bodyparts3d/prepared/assembly-v1/assembly-compact.glb",
+      "bytes": 5521320,
+      "sha256": "399c2a8762b48ec63e6790442383398f919c60125e8d52b84f3a1ccf8a661406"
+    },
+    {
+      "file": "scripts/assemble-bodyparts3d.py",
+      "bytes": 8873,
+      "sha256": "9dfc13cb912007c7254d5bcb9c365733fe1d40b04ae0f5b3202fa889b478b4f2"
+    },
+    {
+      "file": "scripts/check-assembly-intersections.py",
+      "bytes": 1775,
+      "sha256": "4fc9ec799b4a6211bf6552424bb71a4382c83be05cd790daca08c747d9966e40"
+    },
+    {
+      "file": "scripts/benchmark-asset-assembly.cjs",
+      "bytes": 5954,
+      "sha256": "f4ed848ac3df6a7f2b41e235c395de9e699751baf853e6471f4feb78ed4c3ebe"
+    },
+    {
+      "file": "scripts/verify-asset-layers.mjs",
+      "bytes": 1165,
+      "sha256": "f08d1f17e8503c49b9972faf317b40b50c3d3c313639cc433a33167d6ab8b5ce"
+    },
+    {
+      "file": "scripts/verify-prepared-assets.py",
+      "bytes": 2365,
+      "sha256": "bf6ea29f311097e6cae0b827fe0ef89930ea3d998df7f9bf908b487786af3bd8"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/assembly-v1/blender-run.log",
+      "bytes": 23235,
+      "sha256": "5dbee764ce7b756914381e9ba611dbf45a0c401b16d3688a285aa2b2b82a8161"
+    },
+    {
+      "file": "docs/modules/01-anatomical-assets/evidence/assembly-v1/intersections-run.log",
+      "bytes": 940,
+      "sha256": "9dff94c2bd67d4e9fc9cab4b804c7129e20272453a15e140ee56c5856a11b7a9"
+    }
+  ]
+}

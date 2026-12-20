@@ -1,0 +1,227 @@
+[
+  {
+    "bundle": "assembly-baseline.glb",
+    "sourceMeshId": "FJ3259",
+    "maxBoundsErrorMeters": 6.042480404921946e-09
+  },
+  {
+    "bundle": "assembly-baseline.glb",
+    "sourceMeshId": "FJ3365",
+    "maxBoundsErrorMeters": 4.1961669694501325e-09
+  },
+  {
+    "bundle": "assembly-baseline.glb",
+    "sourceMeshId": "FJ1512",
+    "maxBoundsErrorMeters": 1.8844604543488686e-08
+  },
+  {
+    "bundle": "assembly-baseline.glb",
+    "sourceMeshId": "FJ1895",
+    "maxBoundsErrorMeters": 3.944396986810261e-08
+  },
+  {
+    "bundle": "assembly-baseline.glb",
+    "sourceMeshId": "FJ2561",
+    "maxBoundsErrorMeters": 7.019042902456363e-09
+  },
+  {
+    "bundle": "assembly-baseline.glb",
+    "sourceMeshId": "FJ2564",
+    "maxBoundsErrorMeters": 3.7307739120251426e-08
+  },
+  {
+    "bundle": "assembly-baseline.glb",
+    "sourceMeshId": "FJ3145",
+    "maxBoundsErrorMeters": 3.4866332931926536e-08
+  },
+  {
+    "bundle": "assembly-baseline.glb",
+    "sourceMeshId": "FJ3147",
+    "maxBoundsErrorMeters": 5.1727294891890097e-08
+  },
+  {
+    "bundle": "assembly-baseline.glb",
+    "sourceMeshId": "FJ1282",
+    "maxBoundsErrorMeters": 4.108428952598331e-08
+  },
+  {
+    "bundle": "assembly-baseline.glb",
+    "sourceMeshId": "FJ1730",
+    "maxBoundsErrorMeters": 4.535675035555187e-08
+  },
+  {
+    "bundle": "assembly-baseline.glb",
+    "sourceMeshId": "FJ1883",
+    "maxBoundsErrorMeters": 2.8266906815233028e-08
+  },
+  {
+    "bundle": "assembly-baseline.glb",
+    "sourceMeshId": "FJ2041",
+    "maxBoundsErrorMeters": 3.608703602608898e-08
+  },
+  {
+    "bundle": "assembly-baseline.glb",
+    "sourceMeshId": "FJ2417",
+    "maxBoundsErrorMeters": 5.226135235680829e-08
+  },
+  {
+    "bundle": "assembly-baseline.glb",
+    "sourceMeshId": "FJ2441",
+    "maxBoundsErrorMeters": 1.4266967829357213e-08
+  },
+  {
+    "bundle": "assembly-baseline.glb",
+    "sourceMeshId": "FJ2810",
+    "maxBoundsErrorMeters": 4.447937018703385e-08
+  },
+  {
+    "bundle": "assembly-compact.glb",
+    "sourceMeshId": "FJ3259",
+    "maxBoundsErrorMeters": 6.042480404921946e-09
+  },
+  {
+    "bundle": "assembly-compact.glb",
+    "sourceMeshId": "FJ3365",
+    "maxBoundsErrorMeters": 4.1961669694501325e-09
+  },
+  {
+    "bundle": "assembly-compact.glb",
+    "sourceMeshId": "FJ1512",
+    "maxBoundsErrorMeters": 1.8844604543488686e-08
+  },
+  {
+    "bundle": "assembly-compact.glb",
+    "sourceMeshId": "FJ1895",
+    "maxBoundsErrorMeters": 3.944396986810261e-08
+  },
+  {
+    "bundle": "assembly-compact.glb",
+    "sourceMeshId": "FJ2561",
+    "maxBoundsErrorMeters": 7.019042902456363e-09
+  },
+  {
+    "bundle": "assembly-compact.glb",
+    "sourceMeshId": "FJ2564",
+    "maxBoundsErrorMeters": 3.7307739120251426e-08
+  },
+  {
+    "bundle": "assembly-compact.glb",
+    "sourceMeshId": "FJ3145",
+    "maxBoundsErrorMeters": 3.4866332931926536e-08
+  },
+  {
+    "bundle": "assembly-compact.glb",
+    "sourceMeshId": "FJ3147",
+    "maxBoundsErrorMeters": 5.1727294891890097e-08
+  },
+  {
+    "bundle": "assembly-compact.glb",
+    "sourceMeshId": "FJ1282",
+    "maxBoundsErrorMeters": 4.108428952598331e-08
+  },
+  {
+    "bundle": "assembly-compact.glb",
+    "sourceMeshId": "FJ1730",
+    "maxBoundsErrorMeters": 4.535675035555187e-08
+  },
+  {
+    "bundle": "assembly-compact.glb",
+    "sourceMeshId": "FJ1883",
+    "maxBoundsErrorMeters": 2.8266906815233028e-08
+  },
+  {
+    "bundle": "assembly-compact.glb",
+    "sourceMeshId": "FJ2041",
+    "maxBoundsErrorMeters": 3.608703602608898e-08
+  },
+  {
+    "bundle": "assembly-compact.glb",
+    "sourceMeshId": "FJ2417",
+    "maxBoundsErrorMeters": 5.226135235680829e-08
+  },
+  {
+    "bundle": "assembly-compact.glb",
+    "sourceMeshId": "FJ2441",
+    "maxBoundsErrorMeters": 1.4266967829357213e-08
+  },
+  {
+    "bundle": "assembly-compact.glb",
+    "sourceMeshId": "FJ2810",
+    "maxBoundsErrorMeters": 4.447937018703385e-08
+  },
+  {
+    "bundle": "skin.glb",
+    "sourceMeshId": "FJ2810",
+    "maxBoundsErrorMeters": 4.447937018703385e-08
+  },
+  {
+    "bundle": "internal-samples.glb",
+    "sourceMeshId": "FJ3259",
+    "maxBoundsErrorMeters": 6.042480404921946e-09
+  },
+  {
+    "bundle": "internal-samples.glb",
+    "sourceMeshId": "FJ3365",
+    "maxBoundsErrorMeters": 4.1961669694501325e-09
+  },
+  {
+    "bundle": "internal-samples.glb",
+    "sourceMeshId": "FJ1512",
+    "maxBoundsErrorMeters": 1.8844604543488686e-08
+  },
+  {
+    "bundle": "internal-samples.glb",
+    "sourceMeshId": "FJ1895",
+    "maxBoundsErrorMeters": 3.944396986810261e-08
+  },
+  {
+    "bundle": "internal-samples.glb",
+    "sourceMeshId": "FJ2561",
+    "maxBoundsErrorMeters": 7.019042902456363e-09
+  },
+  {
+    "bundle": "internal-samples.glb",
+    "sourceMeshId": "FJ2564",
+    "maxBoundsErrorMeters": 3.7307739120251426e-08
+  },
+  {
+    "bundle": "internal-samples.glb",
+    "sourceMeshId": "FJ3145",
+    "maxBoundsErrorMeters": 3.4866332931926536e-08
+  },
+  {
+    "bundle": "internal-samples.glb",
+    "sourceMeshId": "FJ3147",
+    "maxBoundsErrorMeters": 5.1727294891890097e-08
+  },
+  {
+    "bundle": "internal-samples.glb",
+    "sourceMeshId": "FJ1282",
+    "maxBoundsErrorMeters": 4.108428952598331e-08
+  },
+  {
+    "bundle": "internal-samples.glb",
+    "sourceMeshId": "FJ1730",
+    "maxBoundsErrorMeters": 4.535675035555187e-08
+  },
+  {
+    "bundle": "internal-samples.glb",
+    "sourceMeshId": "FJ1883",
+    "maxBoundsErrorMeters": 2.8266906815233028e-08
+  },
+  {
+    "bundle": "internal-samples.glb",
+    "sourceMeshId": "FJ2041",
+    "maxBoundsErrorMeters": 3.608703602608898e-08
+  },
+  {
+    "bundle": "internal-samples.glb",
+    "sourceMeshId": "FJ2417",
+    "maxBoundsErrorMeters": 5.226135235680829e-08
+  },
+  {
+    "bundle": "internal-samples.glb",
+    "sourceMeshId": "FJ2441",
+    "maxBoundsErrorMeters": 1.4266967829357213e-08
+  }
+]

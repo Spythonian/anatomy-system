@@ -1,0 +1,9 @@
+{
+  "sourcePoints": 223,
+  "exportedVertices": 223,
+  "triangles": 442,
+  "maxPointErrorMeters": 2.986055925084023e-8,
+  "toleranceMeters": 0.000001,
+  "sourceIdentityVerified": true,
+  "anatomicalAcceptance": "pending"
+}

@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Next.js and TypeScript generated files
+.next/
+/out/
+/build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local environment and deployment settings
+.env*
+!.env.example
+!.env.*.example
+.vercel/
+
+# Test output, browser sessions, and reports
+/output/
+/coverage/
+/playwright-report/
+/test-results/
+/.playwright-cli/
+
+# Local design scratch files
+/.taste-skill/
+
+# Logs and caches
+*.log
+.cache/
+__pycache__/
+*.py[cod]
+
+# Operating system, editor, and Blender backup files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+*.blend1
+*.blend2

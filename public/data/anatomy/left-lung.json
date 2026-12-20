@@ -1,0 +1,2050 @@
+{
+  "version": 1,
+  "assetId": "left-lung",
+  "modelUrl": "/models/bodyparts3d/left-lung.glb",
+  "records": [
+    {
+      "id": "bp3d:FMA68227",
+      "name": "Inferior lingular bronchial tree",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA68230",
+      "name": "Left medial basal segmental bronchial tree",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA68222",
+      "name": "Left anterior segmental bronchial tree",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA68223",
+      "name": "Left apical segmental bronchial tree",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA68232",
+      "name": "Left lateral basal segmental bronchial tree",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA68233",
+      "name": "Left posterior basal segmental bronchial tree",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA68225",
+      "name": "Left posterior segmental bronchial tree",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA68228",
+      "name": "Left superior segmental bronchial tree",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA68226",
+      "name": "Superior lingular bronchial tree",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA68231",
+      "name": "Left anterior basal segmental bronchial tree",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8647",
+      "name": "Left posterior basal segmental artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8646",
+      "name": "Left lateral basal segmental artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8645",
+      "name": "Left anterior basal segmental artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8644",
+      "name": "Left medial basal segmental artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8642",
+      "name": "Left superior segmental artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8640",
+      "name": "Inferior lingular artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8639",
+      "name": "Superior lingular artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA13279",
+      "name": "Left anterior segmental artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8635",
+      "name": "Left posterior segmental artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8634",
+      "name": "Left apical segmental artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA9438",
+      "name": "Left posterior segmental vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8667",
+      "name": "Left anterior segmental vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8669",
+      "name": "Inferior lingular vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA9437",
+      "name": "Left apical segmental vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8668",
+      "name": "Superior lingular vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA9451",
+      "name": "Left posterior basal segmental vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA9450",
+      "name": "Left lateral basal segmental vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA8678",
+      "name": "Left anterior basal segmental vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    }
+  ],
+  "bindings": [
+    {
+      "meshId": "partof:FJ2441",
+      "nodeName": "partof:FJ2441__Inferior lingular bronchial tree",
+      "recordId": "bp3d:FMA68227",
+      "sourceMeshId": "FJ2441",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68227",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2442",
+      "nodeName": "partof:FJ2442__Left medial basal segmental bronchial tree",
+      "recordId": "bp3d:FMA68230",
+      "sourceMeshId": "FJ2442",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68230",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2443",
+      "nodeName": "partof:FJ2443__Left anterior segmental bronchial tree",
+      "recordId": "bp3d:FMA68222",
+      "sourceMeshId": "FJ2443",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68222",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2444",
+      "nodeName": "partof:FJ2444__Left apical segmental bronchial tree",
+      "recordId": "bp3d:FMA68223",
+      "sourceMeshId": "FJ2444",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68223",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2445",
+      "nodeName": "partof:FJ2445__Left lateral basal segmental bronchial tree",
+      "recordId": "bp3d:FMA68232",
+      "sourceMeshId": "FJ2445",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68232",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2446",
+      "nodeName": "partof:FJ2446__Left posterior basal segmental bronchial tree",
+      "recordId": "bp3d:FMA68233",
+      "sourceMeshId": "FJ2446",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68233",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2447",
+      "nodeName": "partof:FJ2447__Left posterior segmental bronchial tree",
+      "recordId": "bp3d:FMA68225",
+      "sourceMeshId": "FJ2447",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68225",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2448",
+      "nodeName": "partof:FJ2448__Left superior segmental bronchial tree",
+      "recordId": "bp3d:FMA68228",
+      "sourceMeshId": "FJ2448",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68228",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2460",
+      "nodeName": "partof:FJ2460__Left apical segmental bronchial tree",
+      "recordId": "bp3d:FMA68223",
+      "sourceMeshId": "FJ2460",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68223",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2461",
+      "nodeName": "partof:FJ2461__Left apical segmental bronchial tree",
+      "recordId": "bp3d:FMA68223",
+      "sourceMeshId": "FJ2461",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68223",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2462",
+      "nodeName": "partof:FJ2462__Left apical segmental bronchial tree",
+      "recordId": "bp3d:FMA68223",
+      "sourceMeshId": "FJ2462",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68223",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2463",
+      "nodeName": "partof:FJ2463__Left apical segmental bronchial tree",
+      "recordId": "bp3d:FMA68223",
+      "sourceMeshId": "FJ2463",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68223",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2464",
+      "nodeName": "partof:FJ2464__Left apical segmental bronchial tree",
+      "recordId": "bp3d:FMA68223",
+      "sourceMeshId": "FJ2464",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68223",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2465",
+      "nodeName": "partof:FJ2465__Left posterior segmental bronchial tree",
+      "recordId": "bp3d:FMA68225",
+      "sourceMeshId": "FJ2465",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68225",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2466",
+      "nodeName": "partof:FJ2466__Left posterior segmental bronchial tree",
+      "recordId": "bp3d:FMA68225",
+      "sourceMeshId": "FJ2466",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68225",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2467",
+      "nodeName": "partof:FJ2467__Left anterior segmental bronchial tree",
+      "recordId": "bp3d:FMA68222",
+      "sourceMeshId": "FJ2467",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68222",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2468",
+      "nodeName": "partof:FJ2468__Left anterior segmental bronchial tree",
+      "recordId": "bp3d:FMA68222",
+      "sourceMeshId": "FJ2468",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68222",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2469",
+      "nodeName": "partof:FJ2469__Left anterior segmental bronchial tree",
+      "recordId": "bp3d:FMA68222",
+      "sourceMeshId": "FJ2469",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68222",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2471",
+      "nodeName": "partof:FJ2471__Left anterior segmental bronchial tree",
+      "recordId": "bp3d:FMA68222",
+      "sourceMeshId": "FJ2471",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68222",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2472",
+      "nodeName": "partof:FJ2472__Left anterior segmental bronchial tree",
+      "recordId": "bp3d:FMA68222",
+      "sourceMeshId": "FJ2472",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68222",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2473",
+      "nodeName": "partof:FJ2473__Left anterior segmental bronchial tree",
+      "recordId": "bp3d:FMA68222",
+      "sourceMeshId": "FJ2473",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68222",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2474",
+      "nodeName": "partof:FJ2474__Left anterior segmental bronchial tree",
+      "recordId": "bp3d:FMA68222",
+      "sourceMeshId": "FJ2474",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68222",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2475",
+      "nodeName": "partof:FJ2475__Inferior lingular bronchial tree",
+      "recordId": "bp3d:FMA68227",
+      "sourceMeshId": "FJ2475",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68227",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2476",
+      "nodeName": "partof:FJ2476__Superior lingular bronchial tree",
+      "recordId": "bp3d:FMA68226",
+      "sourceMeshId": "FJ2476",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68226",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2477",
+      "nodeName": "partof:FJ2477__Superior lingular bronchial tree",
+      "recordId": "bp3d:FMA68226",
+      "sourceMeshId": "FJ2477",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68226",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2478",
+      "nodeName": "partof:FJ2478__Superior lingular bronchial tree",
+      "recordId": "bp3d:FMA68226",
+      "sourceMeshId": "FJ2478",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68226",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2479",
+      "nodeName": "partof:FJ2479__Left superior segmental bronchial tree",
+      "recordId": "bp3d:FMA68228",
+      "sourceMeshId": "FJ2479",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68228",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2480",
+      "nodeName": "partof:FJ2480__Left superior segmental bronchial tree",
+      "recordId": "bp3d:FMA68228",
+      "sourceMeshId": "FJ2480",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68228",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2482",
+      "nodeName": "partof:FJ2482__Left superior segmental bronchial tree",
+      "recordId": "bp3d:FMA68228",
+      "sourceMeshId": "FJ2482",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68228",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2483",
+      "nodeName": "partof:FJ2483__Left superior segmental bronchial tree",
+      "recordId": "bp3d:FMA68228",
+      "sourceMeshId": "FJ2483",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68228",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2484",
+      "nodeName": "partof:FJ2484__Left superior segmental bronchial tree",
+      "recordId": "bp3d:FMA68228",
+      "sourceMeshId": "FJ2484",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68228",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2485",
+      "nodeName": "partof:FJ2485__Left superior segmental bronchial tree",
+      "recordId": "bp3d:FMA68228",
+      "sourceMeshId": "FJ2485",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68228",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2527",
+      "nodeName": "partof:FJ2527__Left posterior basal segmental bronchial tree",
+      "recordId": "bp3d:FMA68233",
+      "sourceMeshId": "FJ2527",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68233",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2528",
+      "nodeName": "partof:FJ2528__Left posterior basal segmental bronchial tree",
+      "recordId": "bp3d:FMA68233",
+      "sourceMeshId": "FJ2528",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68233",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2529",
+      "nodeName": "partof:FJ2529__Left posterior basal segmental bronchial tree",
+      "recordId": "bp3d:FMA68233",
+      "sourceMeshId": "FJ2529",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68233",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2530",
+      "nodeName": "partof:FJ2530__Left posterior basal segmental bronchial tree",
+      "recordId": "bp3d:FMA68233",
+      "sourceMeshId": "FJ2530",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68233",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2531",
+      "nodeName": "partof:FJ2531__Left posterior basal segmental bronchial tree",
+      "recordId": "bp3d:FMA68233",
+      "sourceMeshId": "FJ2531",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68233",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2532",
+      "nodeName": "partof:FJ2532__Left lateral basal segmental bronchial tree",
+      "recordId": "bp3d:FMA68232",
+      "sourceMeshId": "FJ2532",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68232",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2533",
+      "nodeName": "partof:FJ2533__Left lateral basal segmental bronchial tree",
+      "recordId": "bp3d:FMA68232",
+      "sourceMeshId": "FJ2533",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68232",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2534",
+      "nodeName": "partof:FJ2534__Left lateral basal segmental bronchial tree",
+      "recordId": "bp3d:FMA68232",
+      "sourceMeshId": "FJ2534",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68232",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2535",
+      "nodeName": "partof:FJ2535__Left anterior basal segmental bronchial tree",
+      "recordId": "bp3d:FMA68231",
+      "sourceMeshId": "FJ2535",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68231",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2536",
+      "nodeName": "partof:FJ2536__Left anterior basal segmental bronchial tree",
+      "recordId": "bp3d:FMA68231",
+      "sourceMeshId": "FJ2536",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68231",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2537",
+      "nodeName": "partof:FJ2537__Left medial basal segmental bronchial tree",
+      "recordId": "bp3d:FMA68230",
+      "sourceMeshId": "FJ2537",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68230",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2538",
+      "nodeName": "partof:FJ2538__Left anterior basal segmental bronchial tree",
+      "recordId": "bp3d:FMA68231",
+      "sourceMeshId": "FJ2538",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68231",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2540",
+      "nodeName": "partof:FJ2540__Superior lingular bronchial tree",
+      "recordId": "bp3d:FMA68226",
+      "sourceMeshId": "FJ2540",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68226",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2881",
+      "nodeName": "partof:FJ2881__Left posterior basal segmental artery",
+      "recordId": "bp3d:FMA8647",
+      "sourceMeshId": "FJ2881",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8647",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2882",
+      "nodeName": "partof:FJ2882__Left lateral basal segmental artery",
+      "recordId": "bp3d:FMA8646",
+      "sourceMeshId": "FJ2882",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8646",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2883",
+      "nodeName": "partof:FJ2883__Left anterior basal segmental artery",
+      "recordId": "bp3d:FMA8645",
+      "sourceMeshId": "FJ2883",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8645",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2884",
+      "nodeName": "partof:FJ2884__Left medial basal segmental artery",
+      "recordId": "bp3d:FMA8644",
+      "sourceMeshId": "FJ2884",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8644",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2885",
+      "nodeName": "partof:FJ2885__Left medial basal segmental artery",
+      "recordId": "bp3d:FMA8644",
+      "sourceMeshId": "FJ2885",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8644",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2886",
+      "nodeName": "partof:FJ2886__Left anterior basal segmental artery",
+      "recordId": "bp3d:FMA8645",
+      "sourceMeshId": "FJ2886",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8645",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2887",
+      "nodeName": "partof:FJ2887__Left anterior basal segmental artery",
+      "recordId": "bp3d:FMA8645",
+      "sourceMeshId": "FJ2887",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8645",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2888",
+      "nodeName": "partof:FJ2888__Left superior segmental artery",
+      "recordId": "bp3d:FMA8642",
+      "sourceMeshId": "FJ2888",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8642",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2889",
+      "nodeName": "partof:FJ2889__Left superior segmental artery",
+      "recordId": "bp3d:FMA8642",
+      "sourceMeshId": "FJ2889",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8642",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2890",
+      "nodeName": "partof:FJ2890__Left superior segmental artery",
+      "recordId": "bp3d:FMA8642",
+      "sourceMeshId": "FJ2890",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8642",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2891",
+      "nodeName": "partof:FJ2891__Left superior segmental artery",
+      "recordId": "bp3d:FMA8642",
+      "sourceMeshId": "FJ2891",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8642",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2892",
+      "nodeName": "partof:FJ2892__Left posterior basal segmental artery",
+      "recordId": "bp3d:FMA8647",
+      "sourceMeshId": "FJ2892",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8647",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2893",
+      "nodeName": "partof:FJ2893__Left superior segmental artery",
+      "recordId": "bp3d:FMA8642",
+      "sourceMeshId": "FJ2893",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8642",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2894",
+      "nodeName": "partof:FJ2894__Left superior segmental artery",
+      "recordId": "bp3d:FMA8642",
+      "sourceMeshId": "FJ2894",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8642",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2895",
+      "nodeName": "partof:FJ2895__Left superior segmental artery",
+      "recordId": "bp3d:FMA8642",
+      "sourceMeshId": "FJ2895",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8642",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2896",
+      "nodeName": "partof:FJ2896__Inferior lingular artery",
+      "recordId": "bp3d:FMA8640",
+      "sourceMeshId": "FJ2896",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8640",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2897",
+      "nodeName": "partof:FJ2897__Inferior lingular artery",
+      "recordId": "bp3d:FMA8640",
+      "sourceMeshId": "FJ2897",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8640",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2898",
+      "nodeName": "partof:FJ2898__Superior lingular artery",
+      "recordId": "bp3d:FMA8639",
+      "sourceMeshId": "FJ2898",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8639",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2899",
+      "nodeName": "partof:FJ2899__Superior lingular artery",
+      "recordId": "bp3d:FMA8639",
+      "sourceMeshId": "FJ2899",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8639",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2900",
+      "nodeName": "partof:FJ2900__Superior lingular artery",
+      "recordId": "bp3d:FMA8639",
+      "sourceMeshId": "FJ2900",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8639",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2901",
+      "nodeName": "partof:FJ2901__Superior lingular artery",
+      "recordId": "bp3d:FMA8639",
+      "sourceMeshId": "FJ2901",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8639",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2902",
+      "nodeName": "partof:FJ2902__Left anterior segmental artery",
+      "recordId": "bp3d:FMA13279",
+      "sourceMeshId": "FJ2902",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA13279",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2903",
+      "nodeName": "partof:FJ2903__Left posterior basal segmental artery",
+      "recordId": "bp3d:FMA8647",
+      "sourceMeshId": "FJ2903",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8647",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2904",
+      "nodeName": "partof:FJ2904__Left anterior segmental artery",
+      "recordId": "bp3d:FMA13279",
+      "sourceMeshId": "FJ2904",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA13279",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2905",
+      "nodeName": "partof:FJ2905__Left anterior segmental artery",
+      "recordId": "bp3d:FMA13279",
+      "sourceMeshId": "FJ2905",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA13279",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2906",
+      "nodeName": "partof:FJ2906__Left anterior segmental artery",
+      "recordId": "bp3d:FMA13279",
+      "sourceMeshId": "FJ2906",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA13279",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2907",
+      "nodeName": "partof:FJ2907__Left anterior segmental artery",
+      "recordId": "bp3d:FMA13279",
+      "sourceMeshId": "FJ2907",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA13279",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2908",
+      "nodeName": "partof:FJ2908__Left anterior segmental artery",
+      "recordId": "bp3d:FMA13279",
+      "sourceMeshId": "FJ2908",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA13279",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2909",
+      "nodeName": "partof:FJ2909__Left anterior segmental artery",
+      "recordId": "bp3d:FMA13279",
+      "sourceMeshId": "FJ2909",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA13279",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2910",
+      "nodeName": "partof:FJ2910__Left anterior segmental artery",
+      "recordId": "bp3d:FMA13279",
+      "sourceMeshId": "FJ2910",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA13279",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2911",
+      "nodeName": "partof:FJ2911__Left posterior segmental artery",
+      "recordId": "bp3d:FMA8635",
+      "sourceMeshId": "FJ2911",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8635",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2912",
+      "nodeName": "partof:FJ2912__Left posterior segmental artery",
+      "recordId": "bp3d:FMA8635",
+      "sourceMeshId": "FJ2912",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8635",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2913",
+      "nodeName": "partof:FJ2913__Left posterior segmental artery",
+      "recordId": "bp3d:FMA8635",
+      "sourceMeshId": "FJ2913",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8635",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2914",
+      "nodeName": "partof:FJ2914__Left posterior basal segmental artery",
+      "recordId": "bp3d:FMA8647",
+      "sourceMeshId": "FJ2914",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8647",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2915",
+      "nodeName": "partof:FJ2915__Left apical segmental artery",
+      "recordId": "bp3d:FMA8634",
+      "sourceMeshId": "FJ2915",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8634",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2916",
+      "nodeName": "partof:FJ2916__Left apical segmental artery",
+      "recordId": "bp3d:FMA8634",
+      "sourceMeshId": "FJ2916",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8634",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2917",
+      "nodeName": "partof:FJ2917__Left apical segmental artery",
+      "recordId": "bp3d:FMA8634",
+      "sourceMeshId": "FJ2917",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8634",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2918",
+      "nodeName": "partof:FJ2918__Left apical segmental artery",
+      "recordId": "bp3d:FMA8634",
+      "sourceMeshId": "FJ2918",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8634",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2919",
+      "nodeName": "partof:FJ2919__Left posterior basal segmental artery",
+      "recordId": "bp3d:FMA8647",
+      "sourceMeshId": "FJ2919",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8647",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2920",
+      "nodeName": "partof:FJ2920__Left posterior basal segmental artery",
+      "recordId": "bp3d:FMA8647",
+      "sourceMeshId": "FJ2920",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8647",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2921",
+      "nodeName": "partof:FJ2921__Left lateral basal segmental artery",
+      "recordId": "bp3d:FMA8646",
+      "sourceMeshId": "FJ2921",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8646",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2922",
+      "nodeName": "partof:FJ2922__Left lateral basal segmental artery",
+      "recordId": "bp3d:FMA8646",
+      "sourceMeshId": "FJ2922",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8646",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2923",
+      "nodeName": "partof:FJ2923__Left lateral basal segmental artery",
+      "recordId": "bp3d:FMA8646",
+      "sourceMeshId": "FJ2923",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8646",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2926",
+      "nodeName": "partof:FJ2926__Left posterior segmental vein",
+      "recordId": "bp3d:FMA9438",
+      "sourceMeshId": "FJ2926",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9438",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2927",
+      "nodeName": "partof:FJ2927__Left posterior segmental vein",
+      "recordId": "bp3d:FMA9438",
+      "sourceMeshId": "FJ2927",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9438",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2928",
+      "nodeName": "partof:FJ2928__Left posterior segmental vein",
+      "recordId": "bp3d:FMA9438",
+      "sourceMeshId": "FJ2928",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9438",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2929",
+      "nodeName": "partof:FJ2929__Left posterior segmental vein",
+      "recordId": "bp3d:FMA9438",
+      "sourceMeshId": "FJ2929",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9438",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2930",
+      "nodeName": "partof:FJ2930__Left anterior segmental vein",
+      "recordId": "bp3d:FMA8667",
+      "sourceMeshId": "FJ2930",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8667",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2931",
+      "nodeName": "partof:FJ2931__Left anterior segmental vein",
+      "recordId": "bp3d:FMA8667",
+      "sourceMeshId": "FJ2931",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8667",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2932",
+      "nodeName": "partof:FJ2932__Left anterior segmental vein",
+      "recordId": "bp3d:FMA8667",
+      "sourceMeshId": "FJ2932",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8667",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2934",
+      "nodeName": "partof:FJ2934__Inferior lingular vein",
+      "recordId": "bp3d:FMA8669",
+      "sourceMeshId": "FJ2934",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8669",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2935",
+      "nodeName": "partof:FJ2935__Inferior lingular vein",
+      "recordId": "bp3d:FMA8669",
+      "sourceMeshId": "FJ2935",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8669",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2936",
+      "nodeName": "partof:FJ2936__Left apical segmental vein",
+      "recordId": "bp3d:FMA9437",
+      "sourceMeshId": "FJ2936",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9437",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2937",
+      "nodeName": "partof:FJ2937__Superior lingular vein",
+      "recordId": "bp3d:FMA8668",
+      "sourceMeshId": "FJ2937",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8668",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2938",
+      "nodeName": "partof:FJ2938__Superior lingular vein",
+      "recordId": "bp3d:FMA8668",
+      "sourceMeshId": "FJ2938",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8668",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2939",
+      "nodeName": "partof:FJ2939__Left posterior segmental vein",
+      "recordId": "bp3d:FMA9438",
+      "sourceMeshId": "FJ2939",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9438",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2940",
+      "nodeName": "partof:FJ2940__Left posterior segmental vein",
+      "recordId": "bp3d:FMA9438",
+      "sourceMeshId": "FJ2940",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9438",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2941",
+      "nodeName": "partof:FJ2941__Left posterior segmental vein",
+      "recordId": "bp3d:FMA9438",
+      "sourceMeshId": "FJ2941",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9438",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2942",
+      "nodeName": "partof:FJ2942__Left posterior segmental vein",
+      "recordId": "bp3d:FMA9438",
+      "sourceMeshId": "FJ2942",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9438",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2943",
+      "nodeName": "partof:FJ2943__Left posterior segmental vein",
+      "recordId": "bp3d:FMA9438",
+      "sourceMeshId": "FJ2943",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9438",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2945",
+      "nodeName": "partof:FJ2945__Left posterior basal segmental vein",
+      "recordId": "bp3d:FMA9451",
+      "sourceMeshId": "FJ2945",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9451",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2946",
+      "nodeName": "partof:FJ2946__Left posterior basal segmental vein",
+      "recordId": "bp3d:FMA9451",
+      "sourceMeshId": "FJ2946",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9451",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2947",
+      "nodeName": "partof:FJ2947__Left apical segmental vein",
+      "recordId": "bp3d:FMA9437",
+      "sourceMeshId": "FJ2947",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9437",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2948",
+      "nodeName": "partof:FJ2948__Left posterior basal segmental vein",
+      "recordId": "bp3d:FMA9451",
+      "sourceMeshId": "FJ2948",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9451",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2949",
+      "nodeName": "partof:FJ2949__Left posterior basal segmental vein",
+      "recordId": "bp3d:FMA9451",
+      "sourceMeshId": "FJ2949",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9451",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2951",
+      "nodeName": "partof:FJ2951__Left lateral basal segmental vein",
+      "recordId": "bp3d:FMA9450",
+      "sourceMeshId": "FJ2951",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9450",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2952",
+      "nodeName": "partof:FJ2952__Left lateral basal segmental vein",
+      "recordId": "bp3d:FMA9450",
+      "sourceMeshId": "FJ2952",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9450",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2953",
+      "nodeName": "partof:FJ2953__Left lateral basal segmental vein",
+      "recordId": "bp3d:FMA9450",
+      "sourceMeshId": "FJ2953",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9450",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2954",
+      "nodeName": "partof:FJ2954__Left lateral basal segmental vein",
+      "recordId": "bp3d:FMA9450",
+      "sourceMeshId": "FJ2954",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9450",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2956",
+      "nodeName": "partof:FJ2956__Left anterior basal segmental vein",
+      "recordId": "bp3d:FMA8678",
+      "sourceMeshId": "FJ2956",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8678",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2957",
+      "nodeName": "partof:FJ2957__Left anterior basal segmental vein",
+      "recordId": "bp3d:FMA8678",
+      "sourceMeshId": "FJ2957",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8678",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2958",
+      "nodeName": "partof:FJ2958__Left apical segmental vein",
+      "recordId": "bp3d:FMA9437",
+      "sourceMeshId": "FJ2958",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9437",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2959",
+      "nodeName": "partof:FJ2959__Left anterior basal segmental vein",
+      "recordId": "bp3d:FMA8678",
+      "sourceMeshId": "FJ2959",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8678",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2960",
+      "nodeName": "partof:FJ2960__Left anterior basal segmental vein",
+      "recordId": "bp3d:FMA8678",
+      "sourceMeshId": "FJ2960",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA8678",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2961",
+      "nodeName": "partof:FJ2961__Left apical segmental vein",
+      "recordId": "bp3d:FMA9437",
+      "sourceMeshId": "FJ2961",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9437",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2962",
+      "nodeName": "partof:FJ2962__Left apical segmental vein",
+      "recordId": "bp3d:FMA9437",
+      "sourceMeshId": "FJ2962",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9437",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2963",
+      "nodeName": "partof:FJ2963__Left apical segmental vein",
+      "recordId": "bp3d:FMA9437",
+      "sourceMeshId": "FJ2963",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9437",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2964",
+      "nodeName": "partof:FJ2964__Left apical segmental vein",
+      "recordId": "bp3d:FMA9437",
+      "sourceMeshId": "FJ2964",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9437",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2965",
+      "nodeName": "partof:FJ2965__Left posterior segmental vein",
+      "recordId": "bp3d:FMA9438",
+      "sourceMeshId": "FJ2965",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9438",
+      "systemIds": [
+        "system:cardiovascular",
+        "system:respiratory"
+      ]
+    }
+  ]
+}

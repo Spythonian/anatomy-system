@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-20",
+  "blenderVersion": "4.5.9 LTS",
+  "source": {
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ3139.obj",
+    "sourceEntry": "partof_BP3D_4.0_obj_99/FJ3139.obj",
+    "sourceMeshId": "FJ3139",
+    "tree": "partof",
+    "sourceSha256": "3d20bab5978f73d2a4b56088bf3681cca101b4e77980c56046f91e1b29eae684",
+    "bytes": 25527,
+    "header": {
+      "Please refer to the following page for license information": "",
+      "https": "//dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+      "Compatibility version": "4.0",
+      "File ID": "FJ3139",
+      "Representation ID": "BP9784",
+      "Build-up logic": "FMA 3.0 part_of",
+      "Concept ID": "FMA9600",
+      "English name": "Prostate",
+      "Bounds(mm)": "(-17.826200,-96.460800,772.083000)-(16.457800,-64.504900,792.439000)",
+      "Volume(cm3)": "11.332900"
+    }
+  },
+  "archiveUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+  "archiveSha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+  "properties": {
+    "layerId": "prostate",
+    "sourceMeshId": "FJ3139",
+    "sourceTree": "partof",
+    "sourceArchiveSha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+    "sourceArchiveUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+    "meshIdentity": "partof:FJ3139",
+    "groupIds": "[\"prostate\"]",
+    "anatomicalId": "bp3d:FMA9600",
+    "representationId": "BP9784",
+    "anatomicalName": "Prostate",
+    "source": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+    "sourceSha256": "3d20bab5978f73d2a4b56088bf3681cca101b4e77980c56046f91e1b29eae684",
+    "sourceUnits": "mm",
+    "processing": "Coordinates multiplied by 0.001 mm to m; glTF Y-up axis conversion; no recentering, decimation or anatomical repair; original normals retained; neutral material for unavailable source appearance",
+    "validationStatus": "Engineering preview; qualified anatomical and combined-placement acceptance pending"
+  },
+  "vertices": 223,
+  "triangles": 442,
+  "sourceBoundsMeters": [
+    [
+      -0.0178262,
+      -0.09646080000000001,
+      0.772083
+    ],
+    [
+      0.016457799999999998,
+      -0.0645049,
+      0.792439
+    ]
+  ],
+  "boundaryEdges": 0,
+  "nonManifoldEdges": 0,
+  "zeroAreaFaces": 0,
+  "anatomicalAcceptance": "pending",
+  "coverage": "One prostate component only; neither a complete reproductive system nor representative coverage of sex/anatomical variation"
+}

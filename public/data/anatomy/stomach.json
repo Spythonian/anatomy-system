@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "assetId": "stomach",
+  "modelUrl": "/models/bodyparts3d/stomach.glb",
+  "records": [
+    {
+      "id": "bp3d:FMA7148",
+      "name": "Stomach",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    }
+  ],
+  "bindings": [
+    {
+      "meshId": "partof:FJ2564",
+      "nodeName": "partof:FJ2564__Stomach",
+      "recordId": "bp3d:FMA7148",
+      "sourceMeshId": "FJ2564",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7148",
+      "systemIds": [
+        "system:digestive"
+      ]
+    }
+  ]
+}

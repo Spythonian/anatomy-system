@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "assetId": "right-kidney",
+  "modelUrl": "/models/bodyparts3d/right-kidney.glb",
+  "records": [
+    {
+      "id": "bp3d:FMA7204",
+      "name": "Right kidney",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:urinary"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    }
+  ],
+  "bindings": [
+    {
+      "meshId": "partof:FJ3147",
+      "nodeName": "partof:FJ3147__Right kidney",
+      "recordId": "bp3d:FMA7204",
+      "sourceMeshId": "FJ3147",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7204",
+      "systemIds": [
+        "system:urinary"
+      ]
+    }
+  ]
+}

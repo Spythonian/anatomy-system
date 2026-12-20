@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "assetId": "pancreas",
+  "modelUrl": "/models/bodyparts3d/pancreas.glb",
+  "records": [
+    {
+      "id": "bp3d:FMA7198",
+      "name": "Pancreas",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:digestive",
+        "system:endocrine"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA10419",
+      "name": "Pancreatic duct",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA63120",
+      "name": "Parenchyma of pancreas",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA63103",
+      "name": "Pancreatic duct tree",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:digestive"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    }
+  ],
+  "bindings": [
+    {
+      "meshId": "partof:FJ1895",
+      "nodeName": "partof:FJ1895__Pancreas",
+      "recordId": "bp3d:FMA7198",
+      "sourceMeshId": "FJ1895",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7198",
+      "systemIds": [
+        "system:digestive",
+        "system:endocrine"
+      ]
+    },
+    {
+      "meshId": "partof:FJ1896",
+      "nodeName": "partof:FJ1896__Pancreatic duct",
+      "recordId": "bp3d:FMA10419",
+      "sourceMeshId": "FJ1896",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA10419",
+      "systemIds": [
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2629",
+      "nodeName": "partof:FJ2629__Parenchyma of pancreas",
+      "recordId": "bp3d:FMA63120",
+      "sourceMeshId": "FJ2629",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA63120",
+      "systemIds": [
+        "system:digestive"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2630",
+      "nodeName": "partof:FJ2630__Pancreatic duct tree",
+      "recordId": "bp3d:FMA63103",
+      "sourceMeshId": "FJ2630",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA63103",
+      "systemIds": [
+        "system:digestive"
+      ]
+    }
+  ]
+}

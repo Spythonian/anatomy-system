@@ -1,0 +1,1762 @@
+{
+  "version": 1,
+  "assetId": "heart",
+  "modelUrl": "/models/bodyparts3d/heart.glb",
+  "records": [
+    {
+      "id": "bp3d:FMA7247",
+      "name": "Left anterior cusp of pulmonary valve",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA7265",
+      "name": "Anterolateral head of lateral papillary muscle of left ventricle",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA7260",
+      "name": "Anterior papillary muscle of right ventricle",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA7242",
+      "name": "Anterior leaflet of mitral valve",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA7238",
+      "name": "Anterior leaflet of tricuspid valve",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA9466",
+      "name": "Cavity of left ventricle",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA9291",
+      "name": "Cavity of right ventricle",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA11359",
+      "name": "Cavity of right atrium",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA9465",
+      "name": "Cavity of left atrium",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA7254",
+      "name": "Left posterior cusp of aortic valve",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA7250",
+      "name": "Posterior cusp of pulmonary valve",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA7264",
+      "name": "Lateral papillary muscle of left ventricle",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA7261",
+      "name": "Posterior papillary muscle of right ventricle",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA7252",
+      "name": "Right posterior cusp of aortic valve",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA7243",
+      "name": "Posterior leaflet of mitral valve",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA7239",
+      "name": "Posterior leaflet of tricuspid valve",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA7249",
+      "name": "Right anterior cusp of pulmonary valve",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA7253",
+      "name": "Anterior cusp of aortic valve",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA7240",
+      "name": "Septal leaflet of tricuspid valve",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA7262",
+      "name": "Septal papillary muscle of right ventricle",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA9531",
+      "name": "Wall of left atrium",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA9457",
+      "name": "Wall of right atrium",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA74912",
+      "name": "Trunk of anterior interventricular branch of left coronary artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA3872",
+      "name": "First right anterior branch of anterior interventricular branch of left coronary artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA3860",
+      "name": "Diagonal branch of anterior descending branch of left coronary artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA3876",
+      "name": "Third right anterior branch of anterior interventricular branch of left coronary artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA3868",
+      "name": "Conus branch of anterior interventricular branch of left coronary artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA3874",
+      "name": "Second right anterior branch of anterior interventricular branch of left coronary artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA3895",
+      "name": "Circumflex branch of left coronary artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA4706",
+      "name": "Coronary sinus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA4707",
+      "name": "Great cardiac vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA3818",
+      "name": "Marginal branch of right coronary artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA3807",
+      "name": "Right conus artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA3815",
+      "name": "First anterior ventricular branch of right coronary artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA3840",
+      "name": "Posterior interventricular branch of right coronary artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA3837",
+      "name": "First posterior ventricular branch of right coronary artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA3802",
+      "name": "Trunk of right coronary artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA4714",
+      "name": "Small cardiac vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA4716",
+      "name": "Right marginal vein",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA3855",
+      "name": "Trunk of left coronary artery",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:cardiovascular"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    }
+  ],
+  "bindings": [
+    {
+      "meshId": "partof:FJ2417",
+      "nodeName": "partof:FJ2417__Left anterior cusp of pulmonary valve",
+      "recordId": "bp3d:FMA7247",
+      "sourceMeshId": "FJ2417",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7247",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2418",
+      "nodeName": "partof:FJ2418__Anterolateral head of lateral papillary muscle o",
+      "recordId": "bp3d:FMA7265",
+      "sourceMeshId": "FJ2418",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7265",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2419",
+      "nodeName": "partof:FJ2419__Anterior papillary muscle of right ventricle",
+      "recordId": "bp3d:FMA7260",
+      "sourceMeshId": "FJ2419",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7260",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2420",
+      "nodeName": "partof:FJ2420__Anterior leaflet of mitral valve",
+      "recordId": "bp3d:FMA7242",
+      "sourceMeshId": "FJ2420",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7242",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2421",
+      "nodeName": "partof:FJ2421__Anterior leaflet of tricuspid valve",
+      "recordId": "bp3d:FMA7238",
+      "sourceMeshId": "FJ2421",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7238",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2422",
+      "nodeName": "partof:FJ2422__Cavity of left ventricle",
+      "recordId": "bp3d:FMA9466",
+      "sourceMeshId": "FJ2422",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9466",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2423",
+      "nodeName": "partof:FJ2423__Cavity of right ventricle",
+      "recordId": "bp3d:FMA9291",
+      "sourceMeshId": "FJ2423",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9291",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2424",
+      "nodeName": "partof:FJ2424__Cavity of right atrium",
+      "recordId": "bp3d:FMA11359",
+      "sourceMeshId": "FJ2424",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA11359",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2425",
+      "nodeName": "partof:FJ2425__Cavity of left atrium",
+      "recordId": "bp3d:FMA9465",
+      "sourceMeshId": "FJ2425",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9465",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2426",
+      "nodeName": "partof:FJ2426__Left posterior cusp of aortic valve",
+      "recordId": "bp3d:FMA7254",
+      "sourceMeshId": "FJ2426",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7254",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2427",
+      "nodeName": "partof:FJ2427__Posterior cusp of pulmonary valve",
+      "recordId": "bp3d:FMA7250",
+      "sourceMeshId": "FJ2427",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7250",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2429",
+      "nodeName": "partof:FJ2429__Lateral papillary muscle of left ventricle",
+      "recordId": "bp3d:FMA7264",
+      "sourceMeshId": "FJ2429",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7264",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2430",
+      "nodeName": "partof:FJ2430__Posterior papillary muscle of right ventricle",
+      "recordId": "bp3d:FMA7261",
+      "sourceMeshId": "FJ2430",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7261",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2431",
+      "nodeName": "partof:FJ2431__Right posterior cusp of aortic valve",
+      "recordId": "bp3d:FMA7252",
+      "sourceMeshId": "FJ2431",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7252",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2432",
+      "nodeName": "partof:FJ2432__Posterior leaflet of mitral valve",
+      "recordId": "bp3d:FMA7243",
+      "sourceMeshId": "FJ2432",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7243",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2433",
+      "nodeName": "partof:FJ2433__Posterior leaflet of tricuspid valve",
+      "recordId": "bp3d:FMA7239",
+      "sourceMeshId": "FJ2433",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7239",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2434",
+      "nodeName": "partof:FJ2434__Right anterior cusp of pulmonary valve",
+      "recordId": "bp3d:FMA7249",
+      "sourceMeshId": "FJ2434",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7249",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2435",
+      "nodeName": "partof:FJ2435__Anterior cusp of aortic valve",
+      "recordId": "bp3d:FMA7253",
+      "sourceMeshId": "FJ2435",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7253",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2436",
+      "nodeName": "partof:FJ2436__Septal leaflet of tricuspid valve",
+      "recordId": "bp3d:FMA7240",
+      "sourceMeshId": "FJ2436",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7240",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2437",
+      "nodeName": "partof:FJ2437__Septal papillary muscle of right ventricle",
+      "recordId": "bp3d:FMA7262",
+      "sourceMeshId": "FJ2437",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7262",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2438",
+      "nodeName": "partof:FJ2438__Wall of left atrium",
+      "recordId": "bp3d:FMA9531",
+      "sourceMeshId": "FJ2438",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9531",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2439",
+      "nodeName": "partof:FJ2439__Wall of right atrium",
+      "recordId": "bp3d:FMA9457",
+      "sourceMeshId": "FJ2439",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA9457",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2631",
+      "nodeName": "partof:FJ2631__Trunk of anterior interventricular branch of lef",
+      "recordId": "bp3d:FMA74912",
+      "sourceMeshId": "FJ2631",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA74912",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2632",
+      "nodeName": "partof:FJ2632__First right anterior branch of anterior interven",
+      "recordId": "bp3d:FMA3872",
+      "sourceMeshId": "FJ2632",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3872",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2633",
+      "nodeName": "partof:FJ2633__Diagonal branch of anterior descending branch of",
+      "recordId": "bp3d:FMA3860",
+      "sourceMeshId": "FJ2633",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3860",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2634",
+      "nodeName": "partof:FJ2634__Diagonal branch of anterior descending branch of",
+      "recordId": "bp3d:FMA3860",
+      "sourceMeshId": "FJ2634",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3860",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2635",
+      "nodeName": "partof:FJ2635__Diagonal branch of anterior descending branch of",
+      "recordId": "bp3d:FMA3860",
+      "sourceMeshId": "FJ2635",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3860",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2636",
+      "nodeName": "partof:FJ2636__Diagonal branch of anterior descending branch of",
+      "recordId": "bp3d:FMA3860",
+      "sourceMeshId": "FJ2636",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3860",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2637",
+      "nodeName": "partof:FJ2637__Diagonal branch of anterior descending branch of",
+      "recordId": "bp3d:FMA3860",
+      "sourceMeshId": "FJ2637",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3860",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2638",
+      "nodeName": "partof:FJ2638__Diagonal branch of anterior descending branch of",
+      "recordId": "bp3d:FMA3860",
+      "sourceMeshId": "FJ2638",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3860",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2639",
+      "nodeName": "partof:FJ2639__Diagonal branch of anterior descending branch of",
+      "recordId": "bp3d:FMA3860",
+      "sourceMeshId": "FJ2639",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3860",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2640",
+      "nodeName": "partof:FJ2640__Diagonal branch of anterior descending branch of",
+      "recordId": "bp3d:FMA3860",
+      "sourceMeshId": "FJ2640",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3860",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2641",
+      "nodeName": "partof:FJ2641__Third right anterior branch of anterior interven",
+      "recordId": "bp3d:FMA3876",
+      "sourceMeshId": "FJ2641",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3876",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2642",
+      "nodeName": "partof:FJ2642__Diagonal branch of anterior descending branch of",
+      "recordId": "bp3d:FMA3860",
+      "sourceMeshId": "FJ2642",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3860",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2643",
+      "nodeName": "partof:FJ2643__Conus branch of anterior interventricular branch",
+      "recordId": "bp3d:FMA3868",
+      "sourceMeshId": "FJ2643",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3868",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2644",
+      "nodeName": "partof:FJ2644__Conus branch of anterior interventricular branch",
+      "recordId": "bp3d:FMA3868",
+      "sourceMeshId": "FJ2644",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3868",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2645",
+      "nodeName": "partof:FJ2645__First right anterior branch of anterior interven",
+      "recordId": "bp3d:FMA3872",
+      "sourceMeshId": "FJ2645",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3872",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2646",
+      "nodeName": "partof:FJ2646__Second right anterior branch of anterior interve",
+      "recordId": "bp3d:FMA3874",
+      "sourceMeshId": "FJ2646",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3874",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2647",
+      "nodeName": "partof:FJ2647__Third right anterior branch of anterior interven",
+      "recordId": "bp3d:FMA3876",
+      "sourceMeshId": "FJ2647",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3876",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2648",
+      "nodeName": "partof:FJ2648__Diagonal branch of anterior descending branch of",
+      "recordId": "bp3d:FMA3860",
+      "sourceMeshId": "FJ2648",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3860",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2649",
+      "nodeName": "partof:FJ2649__Circumflex branch of left coronary artery",
+      "recordId": "bp3d:FMA3895",
+      "sourceMeshId": "FJ2649",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3895",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2650",
+      "nodeName": "partof:FJ2650__Circumflex branch of left coronary artery",
+      "recordId": "bp3d:FMA3895",
+      "sourceMeshId": "FJ2650",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3895",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2651",
+      "nodeName": "partof:FJ2651__Circumflex branch of left coronary artery",
+      "recordId": "bp3d:FMA3895",
+      "sourceMeshId": "FJ2651",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3895",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2652",
+      "nodeName": "partof:FJ2652__Circumflex branch of left coronary artery",
+      "recordId": "bp3d:FMA3895",
+      "sourceMeshId": "FJ2652",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3895",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2653",
+      "nodeName": "partof:FJ2653__Circumflex branch of left coronary artery",
+      "recordId": "bp3d:FMA3895",
+      "sourceMeshId": "FJ2653",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3895",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2654",
+      "nodeName": "partof:FJ2654__Circumflex branch of left coronary artery",
+      "recordId": "bp3d:FMA3895",
+      "sourceMeshId": "FJ2654",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3895",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2655",
+      "nodeName": "partof:FJ2655__Coronary sinus",
+      "recordId": "bp3d:FMA4706",
+      "sourceMeshId": "FJ2655",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA4706",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2656",
+      "nodeName": "partof:FJ2656__Great cardiac vein",
+      "recordId": "bp3d:FMA4707",
+      "sourceMeshId": "FJ2656",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA4707",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2667",
+      "nodeName": "partof:FJ2667__Marginal branch of right coronary artery",
+      "recordId": "bp3d:FMA3818",
+      "sourceMeshId": "FJ2667",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3818",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2668",
+      "nodeName": "partof:FJ2668__Marginal branch of right coronary artery",
+      "recordId": "bp3d:FMA3818",
+      "sourceMeshId": "FJ2668",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3818",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2670",
+      "nodeName": "partof:FJ2670__Right conus artery",
+      "recordId": "bp3d:FMA3807",
+      "sourceMeshId": "FJ2670",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3807",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2671",
+      "nodeName": "partof:FJ2671__First anterior ventricular branch of right coron",
+      "recordId": "bp3d:FMA3815",
+      "sourceMeshId": "FJ2671",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3815",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2672",
+      "nodeName": "partof:FJ2672__Marginal branch of right coronary artery",
+      "recordId": "bp3d:FMA3818",
+      "sourceMeshId": "FJ2672",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3818",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2673",
+      "nodeName": "partof:FJ2673__First anterior ventricular branch of right coron",
+      "recordId": "bp3d:FMA3815",
+      "sourceMeshId": "FJ2673",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3815",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2674",
+      "nodeName": "partof:FJ2674__Marginal branch of right coronary artery",
+      "recordId": "bp3d:FMA3818",
+      "sourceMeshId": "FJ2674",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3818",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2675",
+      "nodeName": "partof:FJ2675__Marginal branch of right coronary artery",
+      "recordId": "bp3d:FMA3818",
+      "sourceMeshId": "FJ2675",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3818",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2676",
+      "nodeName": "partof:FJ2676__Right conus artery",
+      "recordId": "bp3d:FMA3807",
+      "sourceMeshId": "FJ2676",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3807",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2677",
+      "nodeName": "partof:FJ2677__First anterior ventricular branch of right coron",
+      "recordId": "bp3d:FMA3815",
+      "sourceMeshId": "FJ2677",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3815",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2692",
+      "nodeName": "partof:FJ2692__Posterior interventricular branch of right coron",
+      "recordId": "bp3d:FMA3840",
+      "sourceMeshId": "FJ2692",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3840",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2693",
+      "nodeName": "partof:FJ2693__Posterior interventricular branch of right coron",
+      "recordId": "bp3d:FMA3840",
+      "sourceMeshId": "FJ2693",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3840",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2694",
+      "nodeName": "partof:FJ2694__Posterior interventricular branch of right coron",
+      "recordId": "bp3d:FMA3840",
+      "sourceMeshId": "FJ2694",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3840",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2695",
+      "nodeName": "partof:FJ2695__Posterior interventricular branch of right coron",
+      "recordId": "bp3d:FMA3840",
+      "sourceMeshId": "FJ2695",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3840",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2696",
+      "nodeName": "partof:FJ2696__Posterior interventricular branch of right coron",
+      "recordId": "bp3d:FMA3840",
+      "sourceMeshId": "FJ2696",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3840",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2697",
+      "nodeName": "partof:FJ2697__Posterior interventricular branch of right coron",
+      "recordId": "bp3d:FMA3840",
+      "sourceMeshId": "FJ2697",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3840",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2698",
+      "nodeName": "partof:FJ2698__Posterior interventricular branch of right coron",
+      "recordId": "bp3d:FMA3840",
+      "sourceMeshId": "FJ2698",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3840",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2699",
+      "nodeName": "partof:FJ2699__Posterior interventricular branch of right coron",
+      "recordId": "bp3d:FMA3840",
+      "sourceMeshId": "FJ2699",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3840",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2700",
+      "nodeName": "partof:FJ2700__Posterior interventricular branch of right coron",
+      "recordId": "bp3d:FMA3840",
+      "sourceMeshId": "FJ2700",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3840",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2714",
+      "nodeName": "partof:FJ2714__First posterior ventricular branch of right coro",
+      "recordId": "bp3d:FMA3837",
+      "sourceMeshId": "FJ2714",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3837",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2715",
+      "nodeName": "partof:FJ2715__First posterior ventricular branch of right coro",
+      "recordId": "bp3d:FMA3837",
+      "sourceMeshId": "FJ2715",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3837",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2716",
+      "nodeName": "partof:FJ2716__First posterior ventricular branch of right coro",
+      "recordId": "bp3d:FMA3837",
+      "sourceMeshId": "FJ2716",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3837",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2717",
+      "nodeName": "partof:FJ2717__First posterior ventricular branch of right coro",
+      "recordId": "bp3d:FMA3837",
+      "sourceMeshId": "FJ2717",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3837",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2718",
+      "nodeName": "partof:FJ2718__First posterior ventricular branch of right coro",
+      "recordId": "bp3d:FMA3837",
+      "sourceMeshId": "FJ2718",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3837",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2719",
+      "nodeName": "partof:FJ2719__First posterior ventricular branch of right coro",
+      "recordId": "bp3d:FMA3837",
+      "sourceMeshId": "FJ2719",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3837",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2720",
+      "nodeName": "partof:FJ2720__First posterior ventricular branch of right coro",
+      "recordId": "bp3d:FMA3837",
+      "sourceMeshId": "FJ2720",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3837",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2721",
+      "nodeName": "partof:FJ2721__First posterior ventricular branch of right coro",
+      "recordId": "bp3d:FMA3837",
+      "sourceMeshId": "FJ2721",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3837",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2722",
+      "nodeName": "partof:FJ2722__First posterior ventricular branch of right coro",
+      "recordId": "bp3d:FMA3837",
+      "sourceMeshId": "FJ2722",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3837",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2723",
+      "nodeName": "partof:FJ2723__Trunk of right coronary artery",
+      "recordId": "bp3d:FMA3802",
+      "sourceMeshId": "FJ2723",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3802",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2724",
+      "nodeName": "partof:FJ2724__Small cardiac vein",
+      "recordId": "bp3d:FMA4714",
+      "sourceMeshId": "FJ2724",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA4714",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2727",
+      "nodeName": "partof:FJ2727__Right marginal vein",
+      "recordId": "bp3d:FMA4716",
+      "sourceMeshId": "FJ2727",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA4716",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2728",
+      "nodeName": "partof:FJ2728__Right marginal vein",
+      "recordId": "bp3d:FMA4716",
+      "sourceMeshId": "FJ2728",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA4716",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2729",
+      "nodeName": "partof:FJ2729__Right marginal vein",
+      "recordId": "bp3d:FMA4716",
+      "sourceMeshId": "FJ2729",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA4716",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2731",
+      "nodeName": "partof:FJ2731__Small cardiac vein",
+      "recordId": "bp3d:FMA4714",
+      "sourceMeshId": "FJ2731",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA4714",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2737",
+      "nodeName": "partof:FJ2737__Trunk of left coronary artery",
+      "recordId": "bp3d:FMA3855",
+      "sourceMeshId": "FJ2737",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA3855",
+      "systemIds": [
+        "system:cardiovascular"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "assetId": "left-kidney",
+  "modelUrl": "/models/bodyparts3d/left-kidney.glb",
+  "records": [
+    {
+      "id": "bp3d:FMA7205",
+      "name": "Left kidney",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:urinary"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    }
+  ],
+  "bindings": [
+    {
+      "meshId": "partof:FJ3145",
+      "nodeName": "partof:FJ3145__Left kidney",
+      "recordId": "bp3d:FMA7205",
+      "sourceMeshId": "FJ3145",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7205",
+      "systemIds": [
+        "system:urinary"
+      ]
+    }
+  ]
+}

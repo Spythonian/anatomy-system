@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import {Box3} from 'three';
+import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';
+import {createHash} from 'node:crypto';
+const acquisition=JSON.parse(fs.readFileSync('third-party/hra/lung-candidate/ACQUISITION.json'));
+const asset=acquisition.records.find(r=>r.file.endsWith('.glb'));
+const bytes=fs.readFileSync(asset.file);if(createHash('sha256').update(bytes).digest('hex')!==asset.sha256)throw Error('Candidate bytes changed');
+const document=JSON.parse(bytes.subarray(20,20+bytes.readUInt32LE(12)));
+if(document.images?.length)throw Error('Image inspection requires a browser; do not silently omit textures');
+const {scene}=await new GLTFLoader().parseAsync(bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength),'');scene.updateWorldMatrix(true,true);
+const meshes=[];scene.traverse(mesh=>{if(mesh.isMesh){const bounds=new Box3().setFromObject(mesh);meshes.push({name:mesh.name,metadata:mesh.userData,vertices:mesh.geometry.attributes.position.count,triangles:(mesh.geometry.index?.count??mesh.geometry.attributes.position.count)/3,bounds:{min:bounds.min.toArray(),max:bounds.max.toArray()}});mesh.geometry.dispose();for(const material of[mesh.material].flat())material.dispose();}});
+const bounds=new Box3().setFromObject(scene);
+const report={inspectedOn:new Date().toISOString(),source:asset,sourceTree:acquisition.sourceTree,generator:document.asset,bounds:{min:bounds.min.toArray(),max:bounds.max.toArray()},dimensions:new Box3().setFromObject(scene).getSize(new (await import('three')).Vector3()).toArray(),meshCount:meshes.length,triangles:meshes.reduce((n,m)=>n+m.triangles,0),meshes,status:'Candidate retained outside public/; not integrated.',blockers:['Different source subject and coordinate frame from BodyParts3D. No anatomical registration or landmark approval exists.','Source labels/ontology annotations are retained; creator-specific attribution and educational suitability require confirmation.','No lung surface-completeness, anatomical accuracy or cross-source compatibility is certified.']};
+fs.writeFileSync('docs/core-body/evidence/lung-candidate-inspection.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({meshes:report.meshCount,triangles:report.triangles,bounds:report.bounds,dimensions:report.dimensions,status:report.status}));

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "skin",
+    "meshes": 1,
+    "triangles": 203382,
+    "identitiesAndAttributesBitExact": true,
+    "bytes": 2733904,
+    "sha256": "4fa13f925a69d664d4bb738ca75ec914ab4a9ade593c6590f239fefb36419f1f"
+  },
+  {
+    "id": "skeleton-bones",
+    "meshes": 203,
+    "triangles": 505532,
+    "identitiesAndAttributesBitExact": true,
+    "bytes": 7458020,
+    "sha256": "cb2fae9b35d1424afa395abbdd58a31bf7b1967dfc166f0f20cd25ae057cf773"
+  },
+  {
+    "id": "muscles",
+    "meshes": 323,
+    "triangles": 2086974,
+    "identitiesAndAttributesBitExact": true,
+    "bytes": 35967864,
+    "sha256": "a91987c97620a268ffbcc11c9270db7d0d6319b7d01c816fae908171e61533f1"
+  },
+  {
+    "id": "heart",
+    "meshes": 83,
+    "triangles": 102802,
+    "identitiesAndAttributesBitExact": true,
+    "bytes": 1677244,
+    "sha256": "7200cc3c9b35641a6d09b54418d4e4b81c0ea702d917ff6731989c89621fe330"
+  },
+  {
+    "id": "liver",
+    "meshes": 60,
+    "triangles": 191622,
+    "identitiesAndAttributesBitExact": true,
+    "bytes": 2773188,
+    "sha256": "7248da93b550c1b4c81bd95d2f9829ff7701a8be12bc012bb9c2bcacadddd1ac"
+  },
+  {
+    "id": "brain",
+    "meshes": 59,
+    "triangles": 322262,
+    "identitiesAndAttributesBitExact": true,
+    "bytes": 4620932,
+    "sha256": "693425f52fe0c56d2f0599155111f681d54ac15a54e3fd718ac7f2ba9c30bcf6"
+  },
+  {
+    "id": "right-lung",
+    "meshes": 156,
+    "triangles": 73312,
+    "identitiesAndAttributesBitExact": true,
+    "bytes": 1429176,
+    "sha256": "38625c7516ef548ac4403ef03e8ffabd96f1de267f149e2877761a71a8c38025"
+  },
+  {
+    "id": "left-lung",
+    "meshes": 124,
+    "triangles": 41438,
+    "identitiesAndAttributesBitExact": true,
+    "bytes": 900200,
+    "sha256": "bf89e52843ddb720f04766c0abf76762c204c19dee995a061965e1e92235aa40"
+  },
+  {
+    "id": "stomach",
+    "meshes": 1,
+    "triangles": 1810,
+    "identitiesAndAttributesBitExact": true,
+    "bytes": 29104,
+    "sha256": "ad25e22c35f6f3ce9da0191820cedfc15746296a1539508569ae0f2bd30bdeef"
+  },
+  {
+    "id": "right-kidney",
+    "meshes": 1,
+    "triangles": 2310,
+    "identitiesAndAttributesBitExact": true,
+    "bytes": 34904,
+    "sha256": "cd8775579764ccfc74c475609433e62f31cadcf9239b77ab9900ec34267628de"
+  },
+  {
+    "id": "left-kidney",
+    "meshes": 1,
+    "triangles": 2982,
+    "identitiesAndAttributesBitExact": true,
+    "bytes": 43660,
+    "sha256": "cf72151dbfbbada103d2d7d9e9d44e4145afc6dcb64bc484237c584c66e72059"
+  },
+  {
+    "id": "spleen",
+    "meshes": 1,
+    "triangles": 1330,
+    "identitiesAndAttributesBitExact": true,
+    "bytes": 22604,
+    "sha256": "2cfa4575440063ecfc6f90268f6793ce1447bd646866941f53c932c213175c22"
+  },
+  {
+    "id": "pancreas",
+    "meshes": 4,
+    "triangles": 16962,
+    "identitiesAndAttributesBitExact": true,
+    "bytes": 306424,
+    "sha256": "0bd8fd3ea9d791cf73739e962710e9588529e5eb5ce414f87837aab0ad2f212e"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "layerId": "bone-samples",
+    "descendants": 2,
+    "visibleAfterHide": 13,
+    "restored": true
+  },
+  {
+    "layerId": "muscle-samples",
+    "descendants": 1,
+    "visibleAfterHide": 14,
+    "restored": true
+  },
+  {
+    "layerId": "organ-samples",
+    "descendants": 5,
+    "visibleAfterHide": 10,
+    "restored": true
+  },
+  {
+    "layerId": "other-substructure-samples",
+    "descendants": 6,
+    "visibleAfterHide": 9,
+    "restored": true
+  },
+  {
+    "layerId": "skin",
+    "descendants": 1,
+    "visibleAfterHide": 14,
+    "restored": true
+  }
+]

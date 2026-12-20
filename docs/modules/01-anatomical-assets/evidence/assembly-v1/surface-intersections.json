@@ -1,0 +1,47 @@
+{
+  "method": "BVH candidate pairs followed by edge/triangle segment tests; coplanar overlap, tangency, containment and self-intersection not classified. A crossing is not automatically an anatomical error. No repair applied.",
+  "pairs": [
+    {
+      "a": "FJ1282",
+      "b": "FJ2810",
+      "bvhCandidateTrianglePairs": 213,
+      "nonCoplanarCrossingTrianglePairs": 174
+    },
+    {
+      "a": "FJ1512",
+      "b": "FJ2810",
+      "bvhCandidateTrianglePairs": 73,
+      "nonCoplanarCrossingTrianglePairs": 70
+    },
+    {
+      "a": "FJ1895",
+      "b": "FJ2561",
+      "bvhCandidateTrianglePairs": 38,
+      "nonCoplanarCrossingTrianglePairs": 38
+    },
+    {
+      "a": "FJ1895",
+      "b": "FJ2564",
+      "bvhCandidateTrianglePairs": 39,
+      "nonCoplanarCrossingTrianglePairs": 39
+    },
+    {
+      "a": "FJ2041",
+      "b": "FJ3147",
+      "bvhCandidateTrianglePairs": 32,
+      "nonCoplanarCrossingTrianglePairs": 32
+    },
+    {
+      "a": "FJ2561",
+      "b": "FJ2564",
+      "bvhCandidateTrianglePairs": 39,
+      "nonCoplanarCrossingTrianglePairs": 39
+    },
+    {
+      "a": "FJ2561",
+      "b": "FJ3145",
+      "bvhCandidateTrianglePairs": 66,
+      "nonCoplanarCrossingTrianglePairs": 66
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "assetId": "skin",
+  "modelUrl": "/models/bodyparts3d/skin.glb",
+  "records": [
+    {
+      "id": "bp3d:FMA7163",
+      "name": "Skin",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:integumentary"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    }
+  ],
+  "bindings": [
+    {
+      "meshId": "FJ2810",
+      "nodeName": "FJ2810__Skin",
+      "recordId": "bp3d:FMA7163",
+      "sourceMeshId": "FJ2810",
+      "sourceTree": "BodyParts3D",
+      "sourceAnatomicalId": "bp3d:FMA7163",
+      "systemIds": [
+        "system:integumentary"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+# Module 04 validation — 2026-12-20
+
+Latest continuation: [Modules 01–04 delivery and observed results](../../core-body/STATUS.md). The full core-body and isolated-model suites now pass in both Chromium and WebKit, including unloaded discovery, related navigation, retry and text-only fallback. Firefox remains unverified because its process cannot open the test profile. Physical-device and qualified anatomical acceptance remain open. The milestone details below retain their original scope.
+
+## Passing local checks
+
+| Check | Result |
+| --- | --- |
+| `npm run typecheck` | Strict TypeScript passed. |
+| `npm run build` | Final production build passed, including the anatomy-data and system prebuild gates. |
+| `npm run verify:anatomy-data` | Fourteen reproducible manifests, 738 source records, 1,018 raw bindings, 1,016 selectable canonical components, two aliases and eight unresolved identities; actual GLTFLoader mappings and invalid-data rejection passed. |
+| `npm run verify:systems` | Eleven source-backed partial previews, existing assets, coverage index, OR visibility, aliases, original thirteen asset fingerprints and supplementary prostate identity/registration passed. |
+| `npm run verify:compressed-assets` | All fourteen browser GLBs preserve prepared source node identities, attributes, indices, transforms and material colors through Meshopt decoding and Three.js loading. |
+| `npm run verify:browser` | Every one of the eleven system previews was explored independently. Initial skin-only transfer, one fetch per asset per session, shared-system visibility/selection, per-mesh hiding/focus, show-all/reset, keyboard selection, partial kidney failure/scoped retry and tablet/mobile overflow checks passed. The existing combined-body regression also passed with fourteen registered subsets and 1,016 canonical selectable components. No unhandled page errors. |
+| `npm run verify:asset-review` | Single-model selection/camera/visibility, source-name search, educational references, shared memberships, HTTP/GLB/manifest failure recovery and mobile layout passed after the session-loader refactor. |
+
+The full browser suite exercises real source meshes and compares actual canvas screenshots for the legacy layer reveal operations. Existing combined-body and individual views were preserved. The final system/combined run includes the new prostate derivative. The isolated-model regression passed before this additive source was introduced; its established selection/recovery paths are unchanged.
+
+## Supplementary asset evidence
+
+- [Prostate preparation](evidence/prostate-preparation.json): retained source/header/archive identity, Blender 4.5.9 preparation, 223 vertices, 442 triangles, no measured boundary/non-manifold edges or zero-area faces. These topology measurements do not certify anatomy.
+- [World-coordinate validation](evidence/prostate-coordinate-validation.json): all exported source points match registered source coordinates to within 2.9861e-8 m, below the 1e-6 m tolerance; source/archive fingerprints and triangle count match.
+- [Compression records](evidence/compression.json) and [loader comparisons](evidence/compressed-validation.json): fourteen compressed derivatives. The prostate derivative is 8,652 bytes; the prior thirteen compressed outputs retain their earlier fingerprints.
+- Editable preparation inputs and report remain under `third-party/bodyparts3d/prepared/systems-v4/`; original OBJ/archive bytes are preserved. No external anatomical asset was downloaded for this module.
+
+The local Blender disk image was mounted read-only for preparation and unmounted afterwards. Blender initially crashed inside the sandbox; the approved local run completed successfully. No specialist review was simulated or recorded as approved.
+
+## Layout and rendering observations
+
+Desktop skeletal and 390px mobile screenshots were visually inspected. Main browser checks also use an 820px tablet viewport. Desktop navigation/information scroll independently, retaining the central viewer and camera toolbar. Screenshot artifacts are in `output/playwright/module-04-skeletal.png`, `module-04-mobile.png` and the existing `combined-*.png` series.
+
+A manual draw-call probe on the idle skin preview observed **0 WebGL draw calls in 500 ms**, followed by **1 draw call after Rotate left**. The original WebGL methods were restored immediately after measurement. This supports on-demand rendering for that local view; it does not establish frame rate or memory budgets for complex muscle/combined scenes. The initial-model request assertion confirms one skin GLB rather than the full fourteen-model library. Hidden assets are retained for the systems session and disposed when that scene session exits; GPU memory/lifecycle instrumentation on actual devices is still needed.
+
+The development-browser session retains the existing favicon 404 and Three.js Clock deprecation warning. Injected HTTP failures are expected recovery cases. No new unhandled page errors were observed in the passing suites.
+
+## Remaining acceptance
+
+Qualified scientific/content/rights review, full anatomical coverage and variation, unresolved muscle identities/lung surfaces, expert combined-placement/intersection review, actual screen readers, physical touch gestures/devices, cross-browser qualification, sustained load/frame-time/GPU-memory budgets and production deployment remain open. The system UI and provenance identify the previews as partial and unreviewed. No dissection planes, organ interiors, microscopic assets or clinical guidance were added.
+
+## Colouration and lighting verification — 2026-12-20
+
+The updated production build was served separately at `http://127.0.0.1:3211` for these checks. The appearance continuation passed:
+
+- `npm run typecheck` and `npm run build`, including anatomy-data, systems and the new `verify:appearance` prebuild gates.
+- Reproducible generation of 94 arterial/venous concept overrides from retained ISA groups. A separate actual-manifest resolution probe covered all 1,018 raw bindings, including 162 arterial and 109 venous bindings, eight unresolved components retaining neutral grey, a nonvascular liver retaining its organ colour, and a selection colour distinct from every base swatch. Counts include suppressed aliases; no new anatomical membership was introduced.
+- `EXPLORER_URL=http://127.0.0.1:3211/ npm run verify:browser`: eleven system previews, source-backed shared visibility, one fetch per asset/session, partial recovery, keyboard/tablet/mobile layout, combined layer canvas changes, selection/focus/hide/restore, discovery, and subset switching passed with no unhandled page errors.
+- `EXPLORER_URL=http://127.0.0.1:3211/asset-review npm run verify:asset-review`: individual model selection/camera/visibility, shared membership, referenced information, search, mobile overflow, and HTTP/corrupt-GLB/malformed-manifest recovery passed.
+- Visually inspected `output/playwright/colour-muscles-front.png`, `colour-internals-front.png` and `colour-internals-back.png`. Bones, muscles and available organs are differentiated; the rear view remains illuminated. The source geometry's existing coverage/intersection limitations remain visible and unchanged. Opened the colour key and confirmed explanatory text and labelled swatches. Production browser console reported zero errors and the existing Three.js Clock deprecation warning.
+
+These local Chromium checks do not establish anatomical acceptance, colour-vision accessibility, physical-device performance or production deployment. No third-party reference-repository code, model, texture or illustration was imported.
+
+An idle combined-internals rear-view WebGL probe observed **0 draw calls over 500 ms** after the appearance change. The original `drawElements`/`drawArrays` methods were restored in `finally`. This supports retained demand rendering in that local view; it is not a frame-rate, memory or physical-device benchmark.
+
+## Progressive batching verification — 2026-12-20
+
+**This section supersedes earlier browser results for the new batching renderer.** Earlier production-browser passes above apply to the previous per-mesh renderer.
+
+`npm run verify:batching` passes against all fourteen actual compressed GLBs. Evidence is emitted to `output/playwright/batching-geometry.json`. It verifies 1,016 canonical selectable components after alias suppression; all 3,551,602 canonical triangles/indices; world-space positions (maximum error 0 m); transformed normals (maximum error about 2.98e-8); actual-source nearest ray-hit identity from three directions per asset; synthetic transformed bounds; visible component selection slots; hidden-component rejection; no geometry/index rebuilding on visibility changes; shared picker buffers; unsupported material rejection; and exactly-once geometry/material/texture/picker disposal.
+
+The geometry report records 81,023,052 bytes of input geometry attributes/indices and 100,113,048 bytes of merged geometry/state arrays, about 19.1 MB / 23.6% more. It excludes JS wrappers, GLTF parse intermediates, process memory and GPU allocations. Individual batch preparation timings in the report are Node measurements from one run, not browser frame/preparation budgets. The count of 14 render batches versus 1,016 canonical source components is structural evidence, not a measured GPU benchmark. Hidden components in a partly visible batch still consume vertex work; only fully hidden batches skip the draw.
+
+`npm run typecheck` and the production build with existing anatomy/system/appearance prebuild gates passed during implementation. Final-source results are recorded below when completed.
+
+**Browser validation blocked:** an elevated baseline browser command was not executed because automatic approval review failed with: “Your workspace is out of credits. Ask your workspace owner to refill in order to continue.” This was a review failure, not a determination that the command was unsafe. A subsequent ordinary sandboxed `npm run verify:browser` could not launch Chromium: macOS MachPortRendezvousServer bootstrap permission denied. It exited before navigating. No browser pass, WebGL shader compilation result, measured submission reduction, idle draw count or FPS improvement is claimed for the batched renderer.
+
+Prepared follow-up: serve a fresh production build, then run `verify:browser`, `verify:asset-review` and `verify:batching-browser` with `EXPLORER_URL` pointing to that server (append `/asset-review` for the isolated suite). The targeted batching script checks initial skin-only loading, all 14 transfers, expected per-frame draw submissions (1/14/13/12 for skin/all/no-skin/bones+organs), actual canvas selection of a femur within the skeletal batch, hide/show, no selection refetches, idle rendering and GPU shader console errors. This script is prepared but unexecuted; its expected values are assertions, not reported observations.
+
+Final-source completion: `npm run build` passed after the compact attribute/index allocation and material guards were finalized, including strict TypeScript and anatomy/system/appearance gates. The final `npm run verify:batching` rerun passed with the byte counts above, reflected-transform winding, hidden/deselected base-colour state, source-ray comparisons and disposal assertions. `node --check scripts/verify-batching-browser.cjs` passed syntax validation. Browser launch and performance acceptance remain blocked as described; a fresh server restart and browser rerun are required before preview or release acceptance.
