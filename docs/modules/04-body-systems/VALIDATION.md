@@ -61,11 +61,60 @@ The geometry report records 81,023,052 bytes of input geometry attributes/indice
 
 `npm run typecheck` and the production build with existing anatomy/system/appearance prebuild gates passed during implementation. Final-source results are recorded below when completed.
 
-**Browser validation blocked:** an elevated baseline browser command was not executed because automatic approval review failed with: “Your workspace is out of credits. Ask your workspace owner to refill in order to continue.” This was a review failure, not a determination that the command was unsafe. A subsequent ordinary sandboxed `npm run verify:browser` could not launch Chromium: macOS MachPortRendezvousServer bootstrap permission denied. It exited before navigating. No browser pass, WebGL shader compilation result, measured submission reduction, idle draw count or FPS improvement is claimed for the batched renderer.
+**Historical browser blocker (resolved by the acceptance continuation below):** an elevated baseline browser command was not executed because automatic approval review failed with: “Your workspace is out of credits. Ask your workspace owner to refill in order to continue.” This was a review failure, not a determination that the command was unsafe. A subsequent ordinary sandboxed `npm run verify:browser` could not launch Chromium: macOS MachPortRendezvousServer bootstrap permission denied. It exited before navigating. No browser pass, WebGL shader compilation result, measured submission reduction, idle draw count or FPS improvement is claimed for the batched renderer.
 
 Prepared follow-up: serve a fresh production build, then run `verify:browser`, `verify:asset-review` and `verify:batching-browser` with `EXPLORER_URL` pointing to that server (append `/asset-review` for the isolated suite). The targeted batching script checks initial skin-only loading, all 14 transfers, expected per-frame draw submissions (1/14/13/12 for skin/all/no-skin/bones+organs), actual canvas selection of a femur within the skeletal batch, hide/show, no selection refetches, idle rendering and GPU shader console errors. This script is prepared but unexecuted; its expected values are assertions, not reported observations.
 
 Final-source completion: `npm run build` passed after the compact attribute/index allocation and material guards were finalized, including strict TypeScript and anatomy/system/appearance gates. The final `npm run verify:batching` rerun passed with the byte counts above, reflected-transform winding, hidden/deselected base-colour state, source-ray comparisons and disposal assertions. `node --check scripts/verify-batching-browser.cjs` passed syntax validation. Browser launch and performance acceptance remain blocked as described; a fresh server restart and browser rerun are required before preview or release acceptance.
+
+## Browser and GPU acceptance continuation — 2026-12-20
+
+**The earlier approval-credit/sandbox blocker is resolved. The batched renderer now passes local browser and GPU checks.** Tests used an isolated, fresh production build at `http://127.0.0.1:3213`, build ID `n8Ecwu566z5_k694tr16H`. This avoided concurrent workspace builds replacing `.next` assets during a browser run. The final source tree matched this tested snapshot at completion. [Build identity, source/test hashes and suite summary](evidence/batching-build.json) are retained.
+
+### Passing checks
+
+| Check | Result |
+| --- | --- |
+| Production build | Passed compilation, strict TypeScript, anatomy-data/system/appearance prebuild gates and static generation. |
+| Full body/system regression, Chromium 161 + SwiftShader | All eleven systems, initial skin-only transfer, one fetch per asset, cached visibility, shared memberships, partial failure/scoped retry, keyboard/tablet/mobile layout, combined layer canvas changes, selection/focus/hide/restore, discovery/relationships/pending navigation and referenced no-WebGL fallback passed. No unhandled page errors. |
+| Full body/system regression, native Chrome 159 + Apple M1/Metal | The same full suite passed using `ANATOMY_GPU=hardware`. No unhandled page errors. |
+| Isolated-model regression, Chromium + SwiftShader | Selection, camera, visibility, search, shared memberships, references, mobile layout and HTTP/corrupt-GLB/malformed-manifest recovery passed. |
+| Targeted GPU/browser suite, native Chrome 159.0.8154.108 | Passed with `ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)`, WebGL 2 and max texture size 16,384. [Native GPU evidence](evidence/batching-hardware-browser.json). |
+| Targeted GPU/browser suite, Chromium 161.0.8219.4 | Passed using Vulkan SwiftShader, WebGL 2 and max texture size 8,192. [Software WebGL evidence](evidence/batching-browser.json). |
+
+Both targeted suites measured these actual WebGL submissions per rendered frame:
+
+| Scene/state | Native Apple GPU | SwiftShader |
+| --- | ---: | ---: |
+| Initial skin only | 1 | 1 |
+| Earlier batches while final asset request is held | 13 | 13 |
+| All available systems | 14 | 14 |
+| Without skin | 13 | 13 |
+| Without skin and muscles | 12 | 12 |
+| Idle over 500 ms | 0 | 0 |
+| Active skin after forced context loss and retry | 1 | 1 |
+
+### Selection, appearance, progressive loading and recovery
+
+Actual canvas picking selected **Left femur** within the 202-component skeletal batch. The selected canvas visibly differed from its unselected state. Hiding the femur changed the canvas and prevented it from intercepting another click at the same location. Showing it and clearing selection restored the exact original canvas PNG, verifying palette restoration through real GPU state changes. Selection and visibility did not refetch assets.
+
+The targeted loading test held back the **actual final system-driven asset request** (spleen), rather than assuming catalog order. While that request remained pending, 1,015 canonical components were available and the existing 13 batches rendered. Releasing it completed the 14-asset/1,016-component view. The full regression separately verified layer toggles made during loading, partial-source failure/scoped retry and cached toggles.
+
+On both renderers, forced `WEBGL_lose_context` loss showed the graphics-loss message. **Retry viewer** rebuilt the active skin asset, its buffers and state texture, rendered one draw/frame, and reloaded only that active model. Every sampled stage returned `NO_ERROR` from WebGL; captured shader/browser console errors and unhandled page errors were empty.
+
+Live WebGL buffer/texture handles were **4 / 6** with skin alone, **56 / 19** with all fourteen assets loaded, and **4 / 6** again after skin → heart → skin switches. Counts came from instrumented create/delete calls and support resource-handle cleanup. They do not measure driver-resident bytes, process RSS or prove leak-free indefinite use. The existing ~19.1 MB CPU geometry/state-array overhead remains unchanged.
+
+### Validation fixes and visual evidence
+
+The renderer required no code changes during this continuation. The verification harness was corrected to wait for completed animation frames instead of a fixed 300 ms sampling delay, wait for the committed structure list, and derive the delayed request from the real system loading queue. It now records actual renderer/version/limits, checks WebGL error state and GPU resource-handle cleanup, tests hidden picking and exact palette restoration, saves failure diagnostics, and exercises context loss/retry. The full and isolated browser scripts accept `ANATOMY_GPU=hardware` to use installed Chrome; Chromium/SwiftShader remains the default. This prevents treating software-emulator load as native-device performance evidence.
+
+Native-GPU muscle, front-internal and rear-internal screenshots were visually inspected: `output/playwright/batching-native-muscles.png`, `batching-native-internals-front.png` and `batching-native-internals-back.png`. The visual-inspection browser reported zero console errors and the existing Three.js Clock deprecation warning. Source anatomy coverage and intersections remain unchanged.
+
+### Reproduction and remaining limits
+
+Build first and keep its output stable while the preview is running. Point `EXPLORER_URL` to that preview and run `verify:browser`, `verify:asset-review` (URL ending `/asset-review`) and `verify:batching-browser`. Set `ANATOMY_GPU=hardware` for installed Chrome/native GPU checks; omit it for Chromium/SwiftShader. `BATCHING_BROWSER_OUTPUT` can select a separate targeted result JSON for each renderer. Avoid simultaneous rebuilds of the served `.next` directory. No application dependency or anatomical asset changed in this validation continuation.
+
+These are passing local desktop browser/GPU correctness, submission-count and resource-handle checks. There is no measured pre-batching browser baseline and no sustained FPS/latency claim. Preparation responsiveness, peak CPU/GPU/driver memory, long-duration repeated use, lower-powered tablets/phones, Firefox/Safari qualification for this batching continuation, accessibility perception, specialist anatomical/content/rights acceptance and production deployment remain open.
 
 ## Richer appearance validation — 2026-12-20
 

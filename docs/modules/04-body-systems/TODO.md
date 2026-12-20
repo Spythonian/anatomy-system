@@ -50,8 +50,11 @@ A checked engineering preview is not an accepted complete anatomical system. See
 - [x] Retain canonical source records, suppress aliases, preserve registered geometry and use shared-buffer CPU picking with per-component bounds.
 - [x] Keep the existing on-demand queue and retry/cache/abort behavior in the shared scene; dispose decoded originals and batch-owned resources.
 - [x] Validate actual source geometry/ray identity, hidden picking, selection state and idempotent disposal across 14 assets / 1,016 canonical components.
-- [ ] Run the final-source browser suites and `verify:batching-browser`: actual canvas selection, highlight restoration, visibility, progressive transfers/retry, shader errors and measured WebGL draw counts.
+- [x] Run the final-source browser suites and `verify:batching-browser`: actual canvas selection, highlight restoration, visibility, progressive transfers/retry, shader errors and measured WebGL draw counts.
 - [ ] Measure real-device frame times, preparation responsiveness, peak CPU/GPU memory and repeated-session resource lifecycle before performance acceptance.
 
-Browser qualification for this continuation is blocked by Chromium's sandbox launch failure and unavailable elevated approval review credits. Earlier colouration/browser passes do not validate the new batching shader or event integration.
-- [x] Final-source production build (including strict TypeScript/data/system/appearance gates) and final `verify:batching` rerun passed. Browser performance acceptance remains open above.
+The prior sandbox/approval-credit blocker is resolved. Native Apple M1 GPU and SwiftShader draw counts, clean shader/WebGL diagnostics, actual canvas picking, palette restoration, partial loading and live resource-handle cleanup now pass. See the acceptance continuation in VALIDATION.md for exact coverage and remaining sustained/device limits.
+- [x] Final-source production build (including strict TypeScript/data/system/appearance gates) and final `verify:batching` rerun passed. Sustained frame-time/peak-memory and wider device acceptance remain open above.
+- [x] Native Apple M1/Metal and SwiftShader targeted suites passed, including `NO_ERROR`, exact palette restoration and forced context-loss/retry recovery.
+- [x] Live WebGL buffer/texture handles returned from the full-body allocation to the initial skin baseline after mode switches; retain measured evidence with build identity.
+- [x] Full body/system regression passed in both native Chrome and Chromium/SwiftShader; isolated-model Chromium regression passed against the same stable production build.

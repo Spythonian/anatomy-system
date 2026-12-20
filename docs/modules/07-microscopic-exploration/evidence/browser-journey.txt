@@ -1,0 +1,58 @@
+async (page) => {
+ const errors=[]; page.on('pageerror',e=>errors.push(e.message));
+ await page.setViewportSize({width:1280,height:900});
+ await page.goto(new URL(page.url()).origin);
+ await page.getByRole('button',{name:'Explore heart',exact:true}).click();
+ await page.getByRole('button',{name:'Microscopic view',exact:true}).click();
+ const nav=page.getByRole('complementary',{name:'Microscopic navigation',exact:true});
+ const info=page.getByRole('complementary',{name:'Microscopic information',exact:true});
+ const stage=page.getByRole('region',{name:'3D microscopic exploration',exact:true});
+ const check=async name=>{await info.getByRole('heading',{name,exact:true}).waitFor();};
+ await check('Cardiac muscle tissue');
+ await page.locator('canvas').waitFor(); await page.waitForTimeout(300);
+ const box=await page.locator('canvas').boundingBox();
+ await page.mouse.click(box.x+box.width/2,box.y+box.height/2); await check('Cardiomyocyte');
+ await page.screenshot({path:'output/playwright/m07-cell.png'});
+ const labelled=await page.locator('canvas').screenshot();
+ await nav.getByRole('checkbox',{name:'Show labels'}).uncheck();
+ if(labelled.equals(await page.locator('canvas').screenshot()))throw Error('Labels were not hidden');
+ await nav.getByRole('checkbox',{name:'Show labels'}).check();
+ await nav.getByRole('button',{name:'Mitochondrion',exact:true}).click(); await check('Mitochondrion');
+ await page.screenshot({path:'output/playwright/m07-mitochondrion.png'});
+ const before=await page.locator('canvas').screenshot();
+ await stage.getByRole('button',{name:'Zoom in',exact:true}).click();
+ const zoomed=await page.locator('canvas').screenshot();
+ if(before.equals(zoomed))throw Error('Zoom did not change canvas');
+ await stage.getByRole('button',{name:'Rotate left',exact:true}).click();
+ if(zoomed.equals(await page.locator('canvas').screenshot()))throw Error('Rotation did not change canvas');
+ await nav.getByRole('button',{name:'Back to cell',exact:true}).click(); await check('Cardiomyocyte');
+ await nav.getByRole('button',{name:'Nucleus',exact:true}).click(); await check('Nucleus');
+ await nav.getByRole('button',{name:'Sarcolemma',exact:true}).click(); await check('Sarcolemma');
+ await page.getByRole('button',{name:'Reset microscopic view',exact:true}).click(); await check('Cardiac muscle tissue');
+ for(let i=0;i<3;i++){
+  await nav.getByRole('button',{name:'Return to heart',exact:true}).click();
+  await page.getByRole('heading',{name:'Heart exploration',exact:true}).waitFor();
+  await page.getByRole('button',{name:'Microscopic view',exact:true}).click();await check('Cardiac muscle tissue');
+ }
+ await page.setViewportSize({width:390,height:844});
+ if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth))throw Error('Mobile overflow');
+ await page.waitForTimeout(300);
+ const mobileBefore=await page.locator('canvas').screenshot();
+ await stage.getByRole('button',{name:'Zoom in',exact:true}).click();
+ if(mobileBefore.equals(await page.locator('canvas').screenshot()))throw Error('Mobile canvas did not render zoom');
+ await page.screenshot({path:'output/playwright/m07-mobile.png',fullPage:true});
+ await nav.getByRole('button',{name:'Mitochondrion',exact:true}).focus(); await page.keyboard.press('Enter'); await check('Mitochondrion');
+ const lost=await page.locator('canvas').evaluate(canvas=>{const ext=canvas.getContext('webgl2')?.getExtension('WEBGL_lose_context');ext?.loseContext();return Boolean(ext)});
+ if(!lost)throw Error('Context-loss check unavailable');
+ await page.getByRole('button',{name:'Retry viewer',exact:true}).waitFor();
+ await check('Mitochondrion');
+ await page.getByRole('button',{name:'Retry viewer',exact:true}).click();
+ await page.locator('canvas').waitFor();
+ await nav.getByRole('button',{name:'Back to cell',exact:true}).click();await check('Cardiomyocyte');
+ await page.setViewportSize({width:1280,height:900});
+ await nav.getByRole('button',{name:'Return to heart',exact:true}).click();
+ await page.getByRole('button',{name:'Return to body',exact:true}).click();
+ await page.getByRole('heading',{name:'The human body',exact:true}).waitFor();
+ if(errors.length)throw Error(errors.join('\n'));
+ await page.evaluate(result=>{window.__m07Result=result},{result:'PASS',checks:['five views','actual 3D object picking','label toggle','actual canvas zoom/rotation','back/reset','three heart return/re-entry cycles','390px mobile overflow','keyboard selection','WebGL loss/retry','nested body return'],pageErrors:errors});
+}

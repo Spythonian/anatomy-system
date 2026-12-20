@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "asset": {
+    "id": "heart-dissection",
+    "name": "Prepared atrial windows",
+    "url": "/models/bodyparts3d/heart-dissection.glb",
+    "bytes": 1700812
+  },
+  "source": {
+    "url": "/models/bodyparts3d/heart.glb",
+    "sha256": "7200cc3c9b35641a6d09b54418d4e4b81c0ea702d917ff6731989c89621fe330"
+  },
+  "sha256": "187c788326bee66a8bee724c19d87cb1ffbc5d6ce70f7eb53c755915d18dd8cc",
+  "license": "CC BY 4.0",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "licenseUrl": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "changes": "World transforms baked. Two atrial wall surfaces partitioned by their own mid-Z viewer planes into complementary windows and remainders. Other source surfaces retained. Bit-identical vertex deduplication and lossless Meshopt compression. No caps, wall thickness, repair or new anatomy fabricated.",
+  "reviewStatus": "pending",
+  "cuts": [
+    {
+      "sourceMeshId": "partof:FJ2438",
+      "anatomicalId": "bp3d:FMA9531",
+      "plane": {
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "constant": -0.11066070199012756
+      },
+      "windowSide": "positive Z in registered viewer coordinates; anatomical anterior is not certified",
+      "originalTriangles": 7544,
+      "windowTriangles": 1845,
+      "remainderTriangles": 6005,
+      "sourceArea": 0.02289760698561516,
+      "splitArea": 0.022897606985615184
+    },
+    {
+      "sourceMeshId": "partof:FJ2439",
+      "anatomicalId": "bp3d:FMA9457",
+      "plane": {
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "constant": -0.12949499860405922
+      },
+      "windowSide": "positive Z in registered viewer coordinates; anatomical anterior is not certified",
+      "originalTriangles": 17784,
+      "windowTriangles": 7250,
+      "remainderTriangles": 11254,
+      "sourceArea": 0.024477425216619865,
+      "splitArea": 0.024477425216619966
+    }
+  ],
+  "groups": [
+    {
+      "id": "left-window",
+      "name": "Left atrial window",
+      "meshIds": [
+        "partof:FJ2438:window"
+      ]
+    },
+    {
+      "id": "right-window",
+      "name": "Right atrial window",
+      "meshIds": [
+        "partof:FJ2439:window"
+      ]
+    },
+    {
+      "id": "remaining-walls",
+      "name": "Remaining atrial walls",
+      "meshIds": [
+        "partof:FJ2438:remainder",
+        "partof:FJ2439:remainder"
+      ]
+    },
+    {
+      "id": "internal-parts",
+      "name": "Valve and papillary components",
+      "meshIds": [
+        "partof:FJ2417",
+        "partof:FJ2418",
+        "partof:FJ2419",
+        "partof:FJ2420",
+        "partof:FJ2421",
+        "partof:FJ2426",
+        "partof:FJ2427",
+        "partof:FJ2429",
+        "partof:FJ2430",
+        "partof:FJ2431",
+        "partof:FJ2432",
+        "partof:FJ2433",
+        "partof:FJ2434",
+        "partof:FJ2435",
+        "partof:FJ2436",
+        "partof:FJ2437"
+      ]
+    },
+    {
+      "id": "vessels",
+      "name": "Coronary vessels",
+      "meshIds": [
+        "partof:FJ2631",
+        "partof:FJ2632",
+        "partof:FJ2633",
+        "partof:FJ2634",
+        "partof:FJ2635",
+        "partof:FJ2636",
+        "partof:FJ2637",
+        "partof:FJ2638",
+        "partof:FJ2639",
+        "partof:FJ2640",
+        "partof:FJ2641",
+        "partof:FJ2642",
+        "partof:FJ2643",
+        "partof:FJ2644",
+        "partof:FJ2645",
+        "partof:FJ2646",
+        "partof:FJ2647",
+        "partof:FJ2648",
+        "partof:FJ2649",
+        "partof:FJ2650",
+        "partof:FJ2651",
+        "partof:FJ2652",
+        "partof:FJ2653",
+        "partof:FJ2654",
+        "partof:FJ2655",
+        "partof:FJ2656",
+        "partof:FJ2667",
+        "partof:FJ2668",
+        "partof:FJ2670",
+        "partof:FJ2671",
+        "partof:FJ2672",
+        "partof:FJ2673",
+        "partof:FJ2674",
+        "partof:FJ2675",
+        "partof:FJ2676",
+        "partof:FJ2677",
+        "partof:FJ2692",
+        "partof:FJ2693",
+        "partof:FJ2694",
+        "partof:FJ2695",
+        "partof:FJ2696",
+        "partof:FJ2697",
+        "partof:FJ2698",
+        "partof:FJ2699",
+        "partof:FJ2700",
+        "partof:FJ2714",
+        "partof:FJ2715",
+        "partof:FJ2716",
+        "partof:FJ2717",
+        "partof:FJ2718",
+        "partof:FJ2719",
+        "partof:FJ2720",
+        "partof:FJ2721",
+        "partof:FJ2722",
+        "partof:FJ2723",
+        "partof:FJ2724",
+        "partof:FJ2727",
+        "partof:FJ2728",
+        "partof:FJ2729",
+        "partof:FJ2731",
+        "partof:FJ2737"
+      ]
+    },
+    {
+      "id": "spaces",
+      "name": "Chamber space overlays",
+      "meshIds": [
+        "partof:FJ2422",
+        "partof:FJ2423",
+        "partof:FJ2424",
+        "partof:FJ2425"
+      ]
+    }
+  ],
+  "defaultHidden": [
+    "partof:FJ2422",
+    "partof:FJ2423",
+    "partof:FJ2424",
+    "partof:FJ2425"
+  ],
+  "hotspotIds": [
+    "bp3d:FMA7242",
+    "bp3d:FMA7243",
+    "bp3d:FMA7238",
+    "bp3d:FMA7240"
+  ]
+}

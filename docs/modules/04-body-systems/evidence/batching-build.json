@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-20",
+  "buildId": "n8Ecwu566z5_k694tr16H",
+  "validationOrigin": "http://127.0.0.1:3213",
+  "snapshot": "/private/tmp/anatomy-gpu-final-u4tae1u7",
+  "productionBuild": "passed",
+  "files": {
+    "src/anatomy-engine/asset-scene.tsx": "50ce4ec2d7422901feeefe422c2de994f18847b7e62807cd15028339754bf324",
+    "src/anatomy-engine/batching/anatomy-batch.ts": "a7e3ff428d3768ae7549b458af076cc1cf0374adfa7972afe5b73b00fef66edd",
+    "src/anatomy-engine/viewer.tsx": "b6e866c46cd5617d545bd955b6366dda82125ccd7b35923300bb6a085005439c",
+    "src/stores/asset-review.ts": "c08005e25c43b0375a8d6a0ef29e054a3fe3389680514bbd7efc865d342a45e2",
+    "scripts/verify-batching-browser.cjs": "b62d0409d9422cb09391becbbb23d3faf92abebb561eb14e9e61155dc8d04014",
+    "scripts/verify-combined-body.cjs": "b0effd9f22a84f960f149dda768f0ee7e060b49e77f336bae3b58598b2e79ed6",
+    "scripts/verify-asset-review.cjs": "95b6d48ab7553fb1e93dbdf096d74f31e00be4f1b4052f1ae071b265535f0a4a"
+  },
+  "notes": [
+    "Isolated production output avoids concurrent workspace builds replacing .next files.",
+    "Public GLBs and retained publisher evidence are read through symlinks; source geometry was not modified.",
+    "Final production build, full body/system suites on both renderers, isolated Chromium suite and both targeted GPU suites passed. Source files matched the tested snapshot at completion."
+  ],
+  "suites": {
+    "productionBuild": "passed",
+    "systemCombinedChromiumSwiftShader": "passed",
+    "systemCombinedNativeChromeMetal": "passed",
+    "isolatedModelChromiumSwiftShader": "passed",
+    "targetedNativeChromeMetal": "passed",
+    "targetedChromiumSwiftShader": "passed including forced context recovery"
+  }
+}

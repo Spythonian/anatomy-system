@@ -10,11 +10,11 @@ Status reflects the current source-based explorer on 2026-12-20. Modules 01–04
 | --- | --- | --- |
 | [Anatomical assets](01-anatomical-assets/README.md) | Phase 1 onward | Fourteen source subsets integrated and technically audited; lung candidate acquired. Identity, coverage, anatomy and target-device gates remain open. |
 | [Explorer foundation](02-explorer-foundation/README.md) | Phase 1 | Shared viewer, camera, selection, loading/recovery and discovery implemented; target-device/accessibility acceptance remains open. |
-| [Anatomical data and references](03-anatomical-data/README.md) | Phase 1 onward | 738-concept registry/discovery, validation, eight mesh-backed drafts and five model overviews implemented; content expansion and specialist review remain open. |
-| [Whole-body systems](04-body-systems/README.md) | Phase 2 | Eleven partial system previews and illustrative colouration; progressive batching implemented with source/CPU validation. New batching shader/browser/performance acceptance and qualified anatomy/coverage/device review pending. |
-| [Organ exploration](05-organ-exploration/README.md) | Phase 3 | Not started: no detailed organ assets or hotspots are integrated. |
-| [Virtual dissection](06-virtual-dissection/README.md) | Phase 3 | Prepared dissection not implemented; source layer/mesh visibility exists. |
-| [Tissues, cells and organelles](07-microscopic-exploration/README.md) | Phase 4 | Deferred until whole-body and organ exploration work. |
+| [Anatomical data and references](03-anatomical-data/README.md) | Phase 1 onward | 738-concept registry/discovery, validation, sixteen mesh-backed drafts and five model overviews implemented; content expansion and specialist review remain open. |
+| [Whole-body systems](04-body-systems/README.md) | Phase 2 | Eleven partial system previews and illustrative colouration; progressive batching implemented with source/CPU validation. Local native Apple M1/Metal and SwiftShader shader/browser/submission checks passed; sustained-performance and qualified anatomy/coverage/device review remain pending. |
+| [Organ exploration](05-organ-exploration/README.md) | Phase 3 | Heart preview implemented using the existing source bundle: lazy inspection, four draft locators, referenced parts and body/camera return. Specialist and device acceptance pending. |
+| [Virtual dissection](06-virtual-dissection/README.md) | Phase 3 | Prepared atrial-window derivative with independent components, internal locators, undo/reset and nested return implemented as an unreviewed engineering preview. Anatomical/device acceptance pending. |
+| [Tissues, cells and organelles](07-microscopic-exploration/README.md) | Phase 4 | Referenced heart → cardiac tissue → cardiomyocyte → selected components preview implemented with original schematic diagrams, scale notices and heart/body return. Scientific and device acceptance pending. |
 | [Learning resources and discovery](08-learning-resources/README.md) | Phase 5; accurate basic information accompanies earlier assets | Basic source discovery, references and draft explanations exist; quizzes and advanced learning resources remain unimplemented. |
 
 ## Five-phase delivery plan

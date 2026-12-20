@@ -43,3 +43,14 @@ Module 04 owns `src/data/anatomy/appearance.ts`, generated source-backed artery/
 ## Progressive batch renderer (Module 04)
 
 `asset-scene.tsx` converts each validated arriving asset into one `AnatomyBatch`. This supersedes per-source-mesh rendering described earlier. A compact component-index attribute and per-asset floating-point state texture retain palette, individual visibility and mint selection without geometry rebuilding. The first texture row holds linear RGB and hidden/visible/selected state; a second row holds roughness. Both are sampled in the vertex shader and passed to the standard material, retaining one draw per arriving asset and the existing vertex buffers. Selection leaves roughness intact. Off-scene CPU pickers share the merged attributes/indices and restrict ray tests by source component bounds/ranges. R3F intersections return the batch and component slot, resolving the original selection record. Camera focus uses component bounds. Source geometry/materials are disposed after conversion and batch-owned resources on scene-session exit. The loading queue, stores, source GLBs and manifests remain unchanged. See Module 04 validation for measured counts, memory cost and the remaining sustained-performance/device limits.
+
+
+## Module 06 — Prepared derivatives
+
+A dedicated dissection asset registry stays separate from the fourteen body-system assets, preserving system coverage and combined-body loading. The shared loader validates its own manifest, builds the same selection/visibility batch, and disposes it on exit. `prepare-heart-dissection.mjs` reproducibly partitions source triangles, retains their source concept IDs and emits a derivative GLB plus provenance. Its gate runs before builds.
+
+The Zustand dissection checkpoint retains the parent organ/body context and camera. Layer changes use mesh identities, while information/related navigation uses existing anatomical IDs; split wall pieces share their source concept. Undo stores prior visibility, and reset restores the prepared defaults without leaving the session. Source cavity volumes remain optional overlays. See [Module 06](modules/06-virtual-dissection/README.md) for actual coverage and unaccepted anatomical boundaries.
+
+## Module 07 microscopic preview
+
+The heart navigation lazily opens the microscopic workspace. Referenced data and explicit relationships live in `src/data/anatomy/microscopic.ts`; `src/stores/microscopic.ts` holds only the active level, labels, camera command and originating camera pose. It leaves the heart/body store checkpoint intact. The existing viewer boundary and camera toolbar host a small on-demand procedural scene. Geometry is original schematic teaching material, visibly unreviewed and not to scale; no external microscopic assets are requested. Label textures are explicitly disposed. Further tissues and organelles require their own referenced, reviewed increments.

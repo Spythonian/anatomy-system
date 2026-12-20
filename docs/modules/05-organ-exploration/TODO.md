@@ -1,18 +1,21 @@
 # Organ exploration — todo
 
-[Plan](PLAN.md) · [Todo](TODO.md) · [Module index](../README.md)
+[Plan](PLAN.md) · [Module index](../README.md)
 
-## Existing work
+## Implemented engineering scope
 
-No completed items yet.
+- [x] Choose an available licensed first organ: existing BodyParts3D heart bundle; retain provenance and attribution.
+- [x] Add reusable registration, lazy organ entry, shared camera/selection controls and return with body visibility/selection/camera context.
+- [x] Map four draft part locators and named controls to existing stable source IDs.
+- [x] Add optional labels and keyboard-operable part selection.
+- [x] Add four referenced draft explanations and reuse the heart overview/shared related-structure navigation.
+- [x] Add repeatable state/data verification with `npm run verify:organs`.
 
-## Remaining work
+## Acceptance still required
 
-- [ ] Select and review the first detailed organ asset.
-- [ ] Implement reusable organ focus, detail loading and return-to-body behavior.
-- [ ] Map organ parts and accessible hotspots to stable IDs.
-- [ ] Add label visibility controls and readable keyboard-accessible hotspot selection.
-- [ ] Populate referenced organ information and related-structure navigation.
-- [ ] Verify loading, failures, resource disposal and context restoration.
+- [ ] Specialist review of heart asset suitability, geometry, internal representations and locator positions.
+- [ ] Specialist review and publication acceptance of the educational drafts.
+- [ ] Additional detailed organ assets and richer referenced lessons where useful; no added resolution is claimed for the current heart view.
+- [ ] Physical desktop/tablet/touch, assistive-technology and learner walkthrough acceptance.
 
-Completion requires the criteria in [README](README.md), including any asset rights and scientific review requirements.
+Browser and resource-lifecycle evidence is recorded in [validation](VALIDATION.md). Technical checks do not complete the specialist review gates.

@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-20",
+  "preview": "http://127.0.0.1:3211",
+  "typecheck": "PASS",
+  "productionBuildAndPrebuildChecks": "PASS",
+  "microscopicStateAndReferences": "PASS",
+  "organRegression": "PASS",
+  "cameraRegression": "PASS",
+  "browser": {
+    "engine": "Chromium / installed Chrome",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)",
+    "result": "PASS",
+    "pageErrors": [],
+    "checks": ["five views", "actual 3D object picking", "visible label toggle", "actual canvas zoom and rotation", "back and reset", "three heart return and re-entry cycles", "390px mobile overflow and visible canvas zoom", "keyboard component selection", "WebGL context loss and retry", "nested return to body"],
+    "withoutWebGL": {"result": "PASS", "referencedTextNavigation": true, "nestedReturn": true, "pageErrors": []},
+    "renderSample": {"level": "cardiac muscle tissue", "drawCallsForRequestedRender": 52, "triangles": 6902, "idleCounterUnchangedOnLaterRead": true, "scope": "local submission sample, not sustained frame-time or memory qualification"}
+  },
+  "acceptance": {"specialistScience": "pending", "learnerAndAssistiveTechnology": "pending", "sustainedAndWiderDevicePerformance": "pending"}
+}

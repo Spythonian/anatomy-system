@@ -6,7 +6,8 @@ export const bodyLayers = [
  {id:'organs',name:'Internal organs'},
 ] as const;
 export type BodyLayerId = typeof bodyLayers[number]['id'];
-export type ModelId = AssetId|'combined'|'systems';
-export function layerForAsset(id:AssetId):BodyLayerId {
+export type RenderAssetId = AssetId|'heart-dissection';
+export type ModelId = RenderAssetId|'combined'|'systems';
+export function layerForAsset(id:RenderAssetId):BodyLayerId {
  return id==='skin'?'skin':id==='muscles'?'muscles':id==='skeleton-bones'?'skeleton':'organs';
 }

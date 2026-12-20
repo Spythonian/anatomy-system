@@ -13,12 +13,16 @@
     "verify:camera": "node --experimental-strip-types scripts/verify-camera.mjs",
     "generate:anatomy-data": "node scripts/generate-anatomy-data.mjs",
     "verify:anatomy-data": "node scripts/generate-anatomy-data.mjs --check && node --experimental-strip-types scripts/verify-anatomy-data.mjs",
-    "prebuild": "npm run verify:anatomy-data && npm run verify:systems && npm run verify:appearance",
+    "prebuild": "npm run verify:anatomy-data && npm run verify:systems && npm run verify:appearance && npm run verify:dissection && npm run verify:microscopic",
     "verify:appearance": "node scripts/generate-appearance.mjs --check",
     "verify:systems": "node --experimental-strip-types scripts/verify-systems.mjs",
     "verify:batching": "node --experimental-strip-types scripts/verify-batching.mjs",
     "verify:batching-browser": "node scripts/verify-batching-browser.cjs",
-    "audit:assets": "node scripts/audit-core-assets.mjs"
+    "audit:assets": "node scripts/audit-core-assets.mjs",
+    "verify:organs": "node --experimental-strip-types scripts/verify-organs.mjs",
+    "prepare:dissection": "node scripts/prepare-heart-dissection.mjs",
+    "verify:dissection": "node scripts/prepare-heart-dissection.mjs --check && node --experimental-strip-types scripts/verify-dissection.mjs",
+    "verify:microscopic": "node --experimental-strip-types scripts/verify-microscopic.mjs"
   },
   "dependencies": {
     "@react-three/drei": "10.7.9",

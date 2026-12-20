@@ -17,3 +17,9 @@
 - Every removal can be restored and reset without losing the exploration session.
 
 Record the changed assets/content, checks performed, results and unresolved limitations in this module’s README when work is delivered. Mark todos complete only with supporting implementation or review evidence.
+
+## Delivery decision — 2026-12-20
+
+The source library has no accepted tissue-plane asset. Prepare a separate geometric atrial-window preview from the existing licensed heart surfaces, retaining the original GLB and source concept IDs. Partition actual triangles into two removable window pieces and two complementary remnants; do not invent cut-face tissue or silently replace missing anatomy. Keep cavity-volume overlays distinct from tissue and hidden initially.
+
+The derivative is an engineering preview pending qualified review, not a certified surgical plane or medical teaching asset. Reproducibility, source geometry conservation and actual rays through the windows provide technical evidence; they cannot establish anatomical correctness. See [delivery](README.md) and [validation](VALIDATION.md).

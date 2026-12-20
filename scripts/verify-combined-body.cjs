@@ -3,7 +3,7 @@ const engines=require('@playwright/test');const browserName=process.env.ANATOMY_
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 (async()=>{
- const browser=await chromium.launch({headless:true,...(browserName==='chromium'?{args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']}:{})});
+ const browser=await chromium.launch({headless:true,...(browserName==='chromium'?(process.env.ANATOMY_GPU==='hardware'?{channel:'chrome'}:{args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']}):{})});
  const page=await browser.newPage({viewport:{width:1440,height:1000}});
  page.setDefaultTimeout(120000);const errors=[],models=[];
  page.on('pageerror',e=>errors.push(e.message));

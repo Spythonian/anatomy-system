@@ -1,12 +1,16 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {assets} from '../src/data/asset-catalog.ts';
 import {bodySystems,assetsForSystems,hasVisibleSystem,isStructureVisible,availableSystem} from '../src/data/anatomy/systems.ts';
 const references=new Set(['bp3d','body-systems','bp3d-memberships']);
 assert.equal(bodySystems.length,11);assert.equal(new Set(bodySystems.map(s=>s.id)).size,11);
 assert.equal(bodySystems.filter(s=>availableSystem(s.id)).length,11);
 assert.equal(availableSystem('system:unknown'),false);assert.deepEqual(assetsForSystems(['system:unknown']),[]);assert.equal(bodySystems.find(s=>s.id==='system:reproductive').meshIds.length,1);
 const all=new Map();
-for(const file of fs.readdirSync('public/data/anatomy')){
+// System coverage belongs to registered body assets; prepared dissection
+// derivatives intentionally reuse identities and have a separate validation gate.
+for(const {id} of assets){
+ const file=id+'.json';
  const manifest=JSON.parse(fs.readFileSync('public/data/anatomy/'+file));
  for(const b of manifest.bindings){
   b.systemIds.forEach(id=>assert.ok(bodySystems.some(s=>s.id===id)));

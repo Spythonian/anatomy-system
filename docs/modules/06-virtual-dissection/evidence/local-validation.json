@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-20",
+  "scope": "Local engineering preview; anatomical and physical-device acceptance pending",
+  "preparedAsset": {
+    "bytes": 1700812,
+    "concepts": 40,
+    "meshParts": 85,
+    "wallWindows": 2
+  },
+  "sourceConservation": {
+    "sourceFingerprintsVerified": true,
+    "complementaryWallAreaRelativeTolerance": 1e-05,
+    "wallBoundsToleranceMeters": 1e-07,
+    "uncutSurfaceAreasVerified": true
+  },
+  "actualRevealRays": {
+    "grid": [
+      32,
+      32
+    ],
+    "raysHittingWindowsBeforeRemoval": 192,
+    "raysHittingUnderlyingSourceComponentsAfterRemoval": 171,
+    "raysHittingValveOrPapillaryComponentsAfterRemoval": 5
+  },
+  "browserChecks": {
+    "windowCanvasChanges": true,
+    "undoRestoresIdenticalCanvas": true,
+    "independentWindowRestoreIdenticalCanvas": true,
+    "nestedHeartReturnIdenticalCanvas": true,
+    "nestedBodyReturnIdenticalCanvas": true,
+    "labelSelection": true,
+    "keyboardSelection": true,
+    "mixedGroupCheckbox": true,
+    "noModelRefetchOnControls": true,
+    "failedFetchTextAndRetry": true,
+    "pendingEditsSurviveRetry": true,
+    "pendingHiddenSelectionRevealed": true,
+    "staleLoadCancelled": true,
+    "mobileHorizontalOverflow": false,
+    "uncaughtPageErrors": []
+  },
+  "lifecycleProbe": {
+    "initialModelRequests": 1,
+    "initialModel": "skin",
+    "postReturnTrackedAllocations": [
+      {
+        "buffers": 4,
+        "textures": 1
+      },
+      {
+        "buffers": 4,
+        "textures": 1
+      },
+      {
+        "buffers": 4,
+        "textures": 1
+      }
+    ],
+    "idleDraws": 0,
+    "idleMilliseconds": 600,
+    "limitation": "Tracks allocations after instrumentation, not total GPU/process memory or physical-device frame time"
+  },
+  "browserViewports": {
+    "desktop": [
+      1440,
+      1000
+    ],
+    "mobileLayout": [
+      390,
+      844
+    ]
+  },
+  "expectedConsoleError": "Injected heart-dissection.glb HTTP 503 for recovery tests",
+  "knownConsoleWarning": "Existing Three.js Clock deprecation",
+  "checks": {
+    "productionBuild": "pass",
+    "typecheck": "pass",
+    "verifyDissection": "pass",
+    "verifyOrgans": "pass",
+    "existingWholeBodyBrowserRegression": "pass"
+  }
+}

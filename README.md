@@ -23,7 +23,7 @@ The main screen opens **Body systems** with only the BodyParts3D skin preview re
 
 The model selector also retains individual subset views. The `/asset-review` route starts with the isolated skin model and shares the same viewer. Selection, source-backed information, focus, camera controls, progress and load retry are available. Shared mesh IDs and declared aliases are suppressed to avoid rendering duplicate representations; this is not an exhaustive surface-intersection check.
 
-Attribution and provenance are retained in the interface and `public/models/bodyparts3d`. Specialist anatomical acceptance, combined placement/intersection review, eight muscle identities and lung surface coverage remain open. Existing airway/vascular lung models are shown without invented parenchymal envelopes. Visibility reveals available geometry; prepared tissue planes, organ cutaways and microscopic anatomy are not implemented.
+Attribution and provenance are retained in the interface and `public/models/bodyparts3d`. Specialist anatomical acceptance, combined placement/intersection review, eight muscle identities and lung surface coverage remain open. Existing airway/vascular lung models are shown without invented parenchymal envelopes. Whole-body visibility reveals available geometry. Module 06 adds a separate, unreviewed prepared atrial-window preview; accepted tissue-plane dissection and specimen-derived microscopic anatomy remain unimplemented. Module 07 provides a separate, explicitly schematic microscopic teaching preview.
 
 The muscle bundle remains about 36 MB compressed, and the combined view has millions of triangles. Loading is sequential and rendering is on demand. Physical-device performance and memory qualification remain open.
 
@@ -61,7 +61,7 @@ Module 04 now owns the illustrative palette and colour key. Runtime materials us
 
 ## Core discovery and evidence
 
-Search all available anatomy queries a generated 738-concept index without downloading every GLB. Selecting a result loads/reveals/focuses its actual model; related structures and system memberships navigate in the same workspace. Referenced text remains available while a supported target loads or graphics are unavailable. Eight mesh-backed draft explanations and five distinct model-level overviews retain explicit review and coverage limitations.
+Search all available anatomy queries a generated 738-concept index without downloading every GLB. Selecting a result loads/reveals/focuses its actual model; related structures and system memberships navigate in the same workspace. Referenced text remains available while a supported target loads or graphics are unavailable. Sixteen mesh-backed draft explanations and five distinct model-level overviews retain explicit review and coverage limitations.
 
 Run `npm run audit:assets` for fingerprints, finite/index/transform checks, bounds, triangle/geometry-buffer counts and exact zero-area findings across every current GLB. Run `node scripts/inspect-lung-candidate.mjs` for the acquired, unintegrated HRA candidate. The [core status](docs/core-body/STATUS.md) records current checks, measured lifecycle behavior and remaining specialist/device gates.
 
@@ -71,4 +71,22 @@ Browser scripts accept `EXPLORER_URL` and `ANATOMY_BROWSER=chromium|firefox|webk
 
 ## Progressive rendering batches
 
-The shared viewer now converts each arriving anatomical asset into one merged render batch while retaining source component IDs, palette, visibility, selection and focus. `npm run verify:batching` compares all actual GLB geometry and CPU ray identities; `npm run verify:batching-browser` adds actual canvas picking, shader diagnostics and WebGL submission checks against a fresh running production build. Geometry checks pass (1,016 canonical components / 14 batches); browser performance acceptance is pending because the sandbox cannot launch Chromium and elevated approval review ran out of workspace credits. See [Module 04 validation](docs/modules/04-body-systems/VALIDATION.md) for the memory trade-off and exact qualification limits.
+The shared viewer now converts each arriving anatomical asset into one merged render batch while retaining source component IDs, palette, visibility, selection and focus. `npm run verify:batching` compares all actual GLB geometry and CPU ray identities; `npm run verify:batching-browser` adds actual canvas picking, shader diagnostics and WebGL submission checks against a fresh running production build. Set `ANATOMY_GPU=hardware` to use installed Chrome on the native GPU; the default uses Chromium/SwiftShader. Geometry checks and local native Apple M1/Metal plus SwiftShader browser checks pass: 1,016 canonical components render in 14 batches, with selection, visibility, progressive loading and resource cleanup verified. Full system/combined and isolated-model browser regressions pass; sustained frame-time/peak-memory and wider-device qualification remain open. See [Module 04 validation](docs/modules/04-body-systems/VALIDATION.md) for the memory trade-off and exact qualification limits.
+
+## Module 05 — Organ exploration
+
+Choose **Explore heart**, or select a heart component and choose **Explore this organ**. The shared viewer loads the existing heart bundle on demand, with four optional numbered part locators, keyboard-accessible part controls and referenced draft information. **Return to body** restores the previous body camera, selection, systems, visibility and list filter. **Restore organ** resets the heart without discarding the body checkpoint.
+
+The Module 05 heart view reuses existing source geometry. Module 06 provides a separate prepared atrial-window preview. Anatomy, text and locator positions remain pending specialist review. Run `npm run verify:organs` for the focused state/data checks. See [Module 05](docs/modules/05-organ-exploration/README.md) for scope and validation.
+
+## Module 06 — Prepared dissection preview
+
+Choose **Dissection preview** from the body or heart view. A separate, on-demand heart derivative has two prepared atrial-wall windows with independently restorable remaining surfaces. Open both windows or use six component groups, internal labels, keyboard part controls, undo and reset. Returning preserves the prior camera, visibility and selection, including a nested return through the heart to the body.
+
+This is an unreviewed geometric cutaway with open boundaries. It does not represent validated tissue planes, surgical technique or a complete heart wall. Cavity meshes are optional space overlays. The original assets remain unchanged. Run `npm run verify:dissection`; see [Module 06](docs/modules/06-virtual-dissection/README.md) for preparation, provenance and remaining review gates.
+
+## Module 07 — Microscopic exploration
+
+Choose **Explore heart → Microscopic view** to follow cardiac muscle tissue → a representative cardiomyocyte → mitochondrion, nucleus or sarcolemma. Original 3D diagrams support selection, labels, camera controls, referenced explanations, scale notices and keyboard equivalents. **Return to heart** preserves the prior organ camera, selection and visibility, and **Return to body** still restores the body checkpoint.
+
+These are unreviewed schematic teaching diagrams, with independent enlargement and no calibrated scale. No microscopic specimen assets or scientific acceptance are claimed. Run `npm run verify:microscopic`; see [Module 07](docs/modules/07-microscopic-exploration/README.md) for scope, references and validation.

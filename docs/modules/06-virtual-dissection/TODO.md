@@ -1,18 +1,22 @@
 # Virtual dissection — todo
 
-[Plan](PLAN.md) · [Todo](TODO.md) · [Module index](../README.md)
+[Plan](PLAN.md) · [Module index](../README.md)
 
-## Existing work
+## Implemented engineering scope
 
-No completed items yet.
+- [x] Inventory source heart components, identities, license and geometry before designing reveal operations.
+- [x] Prepare a dedicated derivative with two complementary wall-window/remnant pairs; retain source registration, original assets and modification provenance.
+- [x] Document exact window planes, available layers, cavity-space overlays and anatomical limitations.
+- [x] Implement independent layer controls, selection highlight, internal locators/text, undo and reset in the shared viewer.
+- [x] Preserve nested organ/body cameras and visibility when leaving the dissection session.
+- [x] Verify source mappings, actual underlying-surface reveal, area/bounds preservation, loading/retry/cancellation, restoration and browser interactions.
 
-## Remaining work
+## Acceptance and expansion still open
 
-- [ ] Obtain prepared layered meshes or dedicated cutaway assets.
-- [ ] Document which dissection interactions each asset supports.
-- [ ] Implement reveal/hide and restore for supported anatomical layers.
-- [ ] Implement reviewed organ cutaways and internal-part selection.
-- [ ] Add dissection reset and coherent selection when a layer is removed.
-- [ ] Verify each sequence with a qualified anatomy reviewer and a learner.
+- [ ] Qualified anatomical review of source coverage, window locations/planes, cut boundaries, internal labels and educational suitability.
+- [ ] Specialist review and publication acceptance of leaflet content.
+- [ ] Blender review/editable preparation for a medically accepted release.
+- [ ] Physical-device, screen-reader and learner walkthrough acceptance.
+- [ ] Additional reviewed tissue-plane or organ cutaway assets where appropriate; this preview does not supply whole-body dissection.
 
-Completion requires the criteria in [README](README.md), including any asset rights and scientific review requirements.
+Technical completion of this preview does not close specialist acceptance. See [validation](VALIDATION.md).

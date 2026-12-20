@@ -1,0 +1,35 @@
+{
+  "browser": "159.0.8154.108",
+  "requestedRenderer": "hardware",
+  "webgl": {
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)",
+    "maxTextureSize": 16384
+  },
+  "initialResources": {
+    "buffers": 4,
+    "textures": 6
+  },
+  "glErrors": [],
+  "initialSkin": 1,
+  "bodyWhileFinalAssetPending": 13,
+  "allSystems": 14,
+  "withoutSkin": 13,
+  "bonesAndOrgans": 12,
+  "idleDrawCalls": 0,
+  "modelsFetched": 14,
+  "actualCanvasSelection": "Left femur",
+  "paletteRestoredExactly": true,
+  "hiddenPickingExcluded": true,
+  "allResources": {
+    "buffers": 56,
+    "textures": 19
+  },
+  "finalSkinResources": {
+    "buffers": 4,
+    "textures": 6
+  },
+  "afterContextRetry": 1,
+  "contextRecovery": true,
+  "pageErrors": []
+}

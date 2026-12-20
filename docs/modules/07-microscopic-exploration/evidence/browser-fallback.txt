@@ -1,0 +1,18 @@
+async page => {
+ const fallback=await page.context().newPage();
+ const errors=[];fallback.on('pageerror',e=>errors.push(e.message));
+ try {
+  await fallback.addInitScript(()=>{const original=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(type,...args){if(type==='webgl2')return null;return original.call(this,type,...args)}});
+  await fallback.goto(new URL(page.url()).origin);
+  await fallback.getByRole('button',{name:'Explore heart',exact:true}).click();
+  await fallback.getByRole('button',{name:'Microscopic view',exact:true}).click();
+  await fallback.getByRole('alert').filter({hasText:'WebGL 2 is unavailable. Use the named microscopic controls'}).waitFor();
+  await fallback.getByRole('complementary',{name:'Microscopic navigation',exact:true}).getByRole('button',{name:'Nucleus',exact:true}).click();
+  await fallback.getByRole('complementary',{name:'Microscopic information',exact:true}).getByRole('heading',{name:'Nucleus',exact:true}).waitFor();
+  await fallback.getByRole('button',{name:'Return to heart',exact:true}).click();
+  await fallback.getByRole('button',{name:'Return to body',exact:true}).click();
+  await fallback.getByRole('heading',{name:'The human body',exact:true}).waitFor();
+  if(errors.length)throw Error(errors.join('\n'));
+  await page.evaluate(result=>{window.__m07NoGL=result},{result:'PASS',webgl:false,referencedTextNavigation:true,nestedReturn:true,pageErrors:errors});
+ } finally {await fallback.close()}
+}
