@@ -57,7 +57,7 @@ The main view now opens with on-demand Body systems navigation. Explore any of e
 
 ## Whole-body appearance
 
-Module 04 now owns the illustrative palette and colour key. Runtime materials distinguish model groups and source-confirmed arteries/veins, keep unresolved identities neutral, and use mint selection with balanced front/back lighting. Source GLBs and scientific memberships are unchanged. `npm run verify:appearance` checks reproducible publisher-table colour mappings and runs before builds. See [Module 04](docs/modules/04-body-systems/README.md) for implementation, conventions and [local validation](docs/modules/04-body-systems/VALIDATION.md).
+Module 04 now owns the illustrative palette and colour key. Runtime materials use a richer tissue-inspired palette, per-component surface roughness and soft studio highlights. They distinguish model groups, source-confirmed arteries/veins and exact heart/brain components, keep unresolved identities neutral, and preserve mint selection. Cavity-space overlays are blue rather than tissue-coloured. These illustrative materials do not reproduce specimen textures. Source GLBs and scientific memberships are unchanged. `npm run verify:appearance` checks reproducible publisher-table colour mappings and runs before builds. See [Module 04](docs/modules/04-body-systems/README.md) for implementation, conventions and [local validation](docs/modules/04-body-systems/VALIDATION.md).
 
 ## Core discovery and evidence
 

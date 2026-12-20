@@ -16,6 +16,7 @@ import {references,editorialRecords,withEducationalContent} from '@/data/anatomy
 import {assetsForSystems,isStructureVisible} from '@/data/anatomy/systems';
 import {anatomyPalette,appearanceForStructure,selectionColor} from '@/data/anatomy/appearance';
 import {AnatomyBatch,type BatchEntry} from './batching/anatomy-batch';
+import AnatomicalLighting from './anatomical-lighting';
 const referenceIds=new Set(references.map(r=>r.id));
 function dispose(root:Group){
  const geometry=new Set<import('three').BufferGeometry>(),materials=new Set<Material>();
@@ -24,7 +25,7 @@ function dispose(root:Group){
 }
 export default function AssetScene(){
  const assetId=useAssetReview(s=>s.assetId),requestRevision=useAssetReview(s=>s.requestRevision);
- return <SceneSession key={`${assetId}:${requestRevision}`} mode={assetId}/>;
+ return <><AnatomicalLighting/><SceneSession key={`${assetId}:${requestRevision}`} mode={assetId}/></>;
 }
 function SceneSession({mode}:{mode:ModelId}){
  const selected=useAssetReview(s=>s.selection?.id),hidden=useAssetReview(s=>s.hidden);
@@ -75,7 +76,7 @@ function SceneSession({mode}:{mode:ModelId}){
        if(!resolved.binding.aliasOf&&!seen.has(meshId)){
         newRecords.push(selection);
         const appearance=appearanceForStructure(id,selection.anatomicalId,selection.record.identityStatus);
-        entries.push({mesh:o,selection,color:anatomyPalette[appearance].color});
+        entries.push({mesh:o,selection,...anatomyPalette[appearance]});
        }
       }});
       if(mapped.size!==manifest.bindings.length)throw Error('Anatomical manifest does not cover the loaded model');
@@ -125,5 +126,5 @@ function SceneSession({mode}:{mode:ModelId}){
   const selection=e.object.selectionAt(e.instanceId);
   if(selection){e.stopPropagation();useAssetReview.getState().select(selection);}
  }
- return <><ambientLight intensity={.3}/><hemisphereLight args={['#f3f5ff','#55505b',.9]}/><directionalLight position={[3,4,5]} intensity={2.2} color="#fff3e8"/><directionalLight position={[-4,1,3]} intensity={.9} color="#e1ebff"/><directionalLight position={[1,3,-5]} intensity={1.5} color="#f1f4ff"/><primitive object={root} dispose={null} onClick={select}/><OrbitControls ref={controls} makeDefault enableDamping={false} onStart={()=>{interacted.current=true}}/></>;
+ return <><primitive object={root} dispose={null} onClick={select}/><OrbitControls ref={controls} makeDefault enableDamping={false} onStart={()=>{interacted.current=true}}/></>;
 }

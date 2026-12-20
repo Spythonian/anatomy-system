@@ -6,10 +6,11 @@ import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';
 import {MeshoptDecoder} from 'meshoptimizer';
 import {AnatomyBatch} from '../src/anatomy-engine/batching/anatomy-batch.ts';
 import {anatomyPalette,appearanceForStructure,selectionColor} from '../src/data/anatomy/appearance.ts';
+import {resolveMesh} from '../src/data/anatomy/resolve.ts';
 
 const record=id=>({id,name:id,anatomicalId:id,sourceMeshId:id,sourceTree:'fixture',systemIds:[],record:{id,name:id,identityStatus:'publisher-mapped'}});
 const make=(id,x)=>{const mesh=new Mesh(new BoxGeometry(1,1,1),new MeshStandardMaterial({side:DoubleSide}));mesh.position.x=x;mesh.updateMatrixWorld(true);return {mesh,selection:record(id),color:'#a95350'};};
-const left=make('left',-2),right=make('right',2),group=new Group();
+const left={...make('left',-2),roughness:.44},right={...make('right',2),roughness:.68},group=new Group();
 group.position.set(.1,.3,-.2);group.rotation.y=.18;group.add(left.mesh,right.mesh);group.updateWorldMatrix(true,true);
 const batch=new AnatomyBatch([left,right],selectionColor);
 assert.equal(batch.visible,false,'Pending state must not show every structure');
@@ -17,12 +18,16 @@ batch.updateState(()=>true,'left');
 const pixels=batch.stateTexture.image.data;
 assert.equal(pixels[3],2);assert.equal(pixels[7],1);
 const color=new Color(left.color);assert.ok(Math.abs(pixels[0]-color.r)<1e-7);
+assert.equal(batch.stateTexture.image.height,2);
+const surfaceOffset=batch.stateTexture.image.width*4;
+assert.ok(Math.abs(pixels[surfaceOffset]-.44)<1e-7&&Math.abs(pixels[surfaceOffset+4]-.68)<1e-7,'Different component surfaces must survive one merged material');
 const positions=batch.geometry.attributes.position.array,indices=batch.geometry.index.array;
 batch.updateState(s=>s.id==='right','left');
 assert.equal(pixels[3],0);assert.equal(pixels[7],1);
 assert.equal(batch.geometry.attributes.position.array,positions,'Visibility must not rebuild geometry');
 assert.equal(batch.geometry.index.array,indices);
 batch.updateState(s=>s.id==='right');assert.equal(pixels[7],1);assert.ok(Math.abs(pixels[4]-color.r)<1e-7,'Deselect restores the retained base colour');
+assert.ok(Math.abs(pixels[surfaceOffset]-.44)<1e-7,'Selection and visibility must not overwrite surface roughness');
 const bounds=new Box3();batch.visibleBounds(bounds);
 const expectedBounds=new Box3().setFromObject(right.mesh);assert.ok(bounds.min.distanceTo(expectedBounds.min)<1e-6);assert.ok(bounds.max.distanceTo(expectedBounds.max)<1e-6);
 assert.ok(batch.parts.every(part=>part.picker.geometry.attributes.position===batch.geometry.attributes.position));
@@ -56,18 +61,24 @@ const assetFiles=fs.readdirSync('public/data/anatomy').filter(f=>f.endsWith('.js
 let maxPositionError=0,maxNormalError=0,sourceBytes=0,batchBytes=0,triangles=0;
 for(const file of assetFiles){
  const manifest=JSON.parse(fs.readFileSync(`public/data/anatomy/${file}`));if(!manifest.bindings)continue;
+ // Prepared derivatives run in their own scene session and share source IDs.
+ const derivative=manifest.assetId==='heart-dissection',sessionSeen=derivative?new Set():seen;
  const bytes=fs.readFileSync(`public${manifest.modelUrl}`),start=performance.now();
  const root=(await loader.parseAsync(bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength),'')).scene;
  root.updateWorldMatrix(true,true);const entries=[],sourceGeometries=new Set(),sourceMaterials=new Set();
  root.traverse(mesh=>{if(!(mesh instanceof Mesh))return;sourceGeometries.add(mesh.geometry);for(const m of [mesh.material].flat())sourceMaterials.add(m);
-  const binding=manifest.bindings.find(b=>b.nodeName===mesh.name||b.sourceMeshId===mesh.userData.sourceMeshId);
-  assert.ok(binding,`${file}: source mapping missing`);if(binding.aliasOf||seen.has(binding.meshId))return;seen.add(binding.meshId);
+  const {binding}=resolveMesh(manifest,mesh.name,mesh.userData);
+  assert.ok(binding,`${file}: source mapping missing`);if(binding.aliasOf||sessionSeen.has(binding.meshId))return;sessionSeen.add(binding.meshId);
   const anatomical=manifest.records.find(r=>r.id===binding.recordId);
   const selection={...record(binding.meshId),record:anatomical,anatomicalId:anatomical.id,systemIds:binding.systemIds};
-  entries.push({mesh,selection,color:anatomyPalette[appearanceForStructure(manifest.assetId,anatomical.id,anatomical.identityStatus)].color});
+  const appearance=anatomyPalette[appearanceForStructure(derivative?'heart':manifest.assetId,anatomical.id,anatomical.identityStatus)];
+  assert.ok(appearance,`${file}: appearance missing for ${anatomical.id}`);
+  entries.push({mesh,selection,...appearance});
  });
  const batchStart=performance.now(),merged=new AnatomyBatch(entries,selectionColor),preparationMs=performance.now()-batchStart;
  merged.updateState(()=>true);assert.ok(merged.visible);assert.equal(merged.parts.length,entries.length);
+ for(let slot=0;slot<entries.length;slot++)assert.ok(Math.abs(merged.stateTexture.image.data[(merged.stateTexture.image.width+slot)*4]-entries[slot].roughness)<1e-7,`${file}: component surface profile`);
+ if(derivative)assert.equal(entries.length,85,'All prepared components must retain their appearance');
  let vertexOffset=0,indexOffset=0;const point=new Vector3(),normal=new Vector3();
  const normalMatrix=new Matrix3();
  for(const entry of entries){
@@ -106,5 +117,6 @@ for(const file of assetFiles){
 assert.equal(seen.size,1016);assert.ok(maxPositionError<1e-6);assert.ok(maxNormalError<1e-6);
 const summary={canonicalMeshes:seen.size,batches:results.length,triangles,maxPositionError,maxNormalError,sourceBufferBytes:sourceBytes,batchBufferBytes:batchBytes,results};
 fs.mkdirSync('output/playwright',{recursive:true});fs.writeFileSync('output/playwright/batching-geometry.json',JSON.stringify(summary,null,2)+'\n');
-console.log(`PASS: ${seen.size} canonical structures → ${results.length} asset batches; ${triangles} unchanged canonical triangles; max position error ${maxPositionError} m; ray identities, hidden picking, selection state, shared buffers and idempotent disposal passed.`);
+const derivativeComponents=results.find(r=>r.asset==='heart-dissection')?.canonicalMeshes??0;
+console.log(`PASS: ${seen.size} canonical body structures${derivativeComponents?` plus the separate ${derivativeComponents}-component dissection session`:''}; ${results.length} verified batches; ${triangles} unchanged triangles across both sessions; max position error ${maxPositionError} m; ray identities, hidden picking, selection/surface state, shared buffers and idempotent disposal passed.`);
 console.log(`CPU geometry/state buffers: ${sourceBytes} source bytes → ${batchBytes} batch bytes. This is not GPU/process memory or measured WebGL submission time.`);

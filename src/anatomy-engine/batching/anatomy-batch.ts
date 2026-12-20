@@ -5,7 +5,7 @@ import {
 } from 'three';
 import type {StructureSelection} from '@/stores/asset-review';
 
-export interface BatchEntry {mesh:Mesh;selection:StructureSelection;color:string;}
+export interface BatchEntry {mesh:Mesh;selection:StructureSelection;color:string;roughness?:number;}
 interface BatchPart {selection:StructureSelection;bounds:Box3;picker:Mesh;visible:boolean;}
 
 /** One draw per arriving asset, with immutable registered geometry. CPU pickers
@@ -38,12 +38,14 @@ export class AnatomyBatch extends Mesh<BufferGeometry,MeshStandardMaterial> {
   geometry.setAttribute('normal',new BufferAttribute(normals,3));
   geometry.setAttribute('anatomyPart',new BufferAttribute(slots,1));
   geometry.setIndex(new BufferAttribute(indices,1));
-  const width=2**Math.ceil(Math.log2(entries.length)),stateData=new Float32Array(width*4);
-  const stateTexture=new DataTexture(stateData,width,1,RGBAFormat,FloatType);
-  const material=new MeshStandardMaterial({color:'#ffffff',roughness:.72,metalness:0,side:DoubleSide});
+  // Row one: base colour + visibility/selection. Row two: surface roughness.
+  // Material variation stays per component without extra draws or vertex data.
+  const width=2**Math.ceil(Math.log2(entries.length)),stateData=new Float32Array(width*4*2);
+  const stateTexture=new DataTexture(stateData,width,2,RGBAFormat,FloatType);
+  const material=new MeshStandardMaterial({color:'#ffffff',roughness:1,metalness:0,side:DoubleSide});
   const parts:BatchPart[]=[],point=new Vector3(),normal=new Vector3(),normalMatrix=new Matrix3();
   let vertexOffset=0,indexOffset=0;
-  entries.forEach(({mesh,selection,color},slot)=>{
+  entries.forEach(({mesh,selection,color,roughness=.54},slot)=>{
    const source=mesh.geometry,position=source.attributes.position,norm=source.attributes.normal;
    const count=source.index?.count??position.count,bounds=new Box3();
    normalMatrix.getNormalMatrix(mesh.matrixWorld);
@@ -70,6 +72,7 @@ export class AnatomyBatch extends Mesh<BufferGeometry,MeshStandardMaterial> {
    const picker=new Mesh(pickGeometry,material);picker.matrixAutoUpdate=false;
    parts.push({selection,bounds,picker,visible:false});
    new Color(color).toArray(stateData,slot*4);
+   stateData[(width+slot)*4]=Math.min(.85,Math.max(.4,roughness));
    vertexOffset+=position.count;indexOffset+=count;
   });
   geometry.computeBoundingBox();geometry.computeBoundingSphere();
@@ -77,18 +80,20 @@ export class AnatomyBatch extends Mesh<BufferGeometry,MeshStandardMaterial> {
    shader.uniforms.anatomyState={value:stateTexture};
    shader.uniforms.anatomyStateWidth={value:width};
    shader.uniforms.anatomySelection={value:new Color(highlight)};
-   shader.vertexShader='attribute float anatomyPart; uniform sampler2D anatomyState; uniform float anatomyStateWidth; uniform vec3 anatomySelection; varying vec3 anatomyColor; varying float anatomyVisible;\n'+shader.vertexShader;
+   shader.vertexShader='attribute float anatomyPart; uniform sampler2D anatomyState; uniform float anatomyStateWidth; uniform vec3 anatomySelection; varying vec3 anatomyColor; varying float anatomyVisible; varying float anatomyRoughness;\n'+shader.vertexShader;
    shader.vertexShader=shader.vertexShader.replace('#include <begin_vertex>',`#include <begin_vertex>
-    vec4 anatomy = texture2D(anatomyState, vec2((anatomyPart + 0.5) / anatomyStateWidth, 0.5));
+    vec4 anatomy = texture2D(anatomyState, vec2((anatomyPart + 0.5) / anatomyStateWidth, 0.25));
+    anatomyRoughness = texture2D(anatomyState, vec2((anatomyPart + 0.5) / anatomyStateWidth, 0.75)).r;
     anatomyColor = anatomy.a > 1.5 ? anatomySelection : anatomy.rgb;
     anatomyVisible = anatomy.a;`);
    shader.vertexShader=shader.vertexShader.replace('#include <project_vertex>',`#include <project_vertex>
     if (anatomyVisible < 0.5) gl_Position = vec4(2.0, 2.0, 2.0, 1.0);`);
-   shader.fragmentShader='varying vec3 anatomyColor; varying float anatomyVisible;\n'+shader.fragmentShader;
+   shader.fragmentShader='varying vec3 anatomyColor; varying float anatomyVisible; varying float anatomyRoughness;\n'+shader.fragmentShader;
    shader.fragmentShader=shader.fragmentShader.replace('#include <clipping_planes_fragment>','#include <clipping_planes_fragment>\nif (anatomyVisible < 0.5) discard;');
    shader.fragmentShader=shader.fragmentShader.replace('#include <color_fragment>','#include <color_fragment>\ndiffuseColor.rgb *= anatomyColor;');
+   shader.fragmentShader=shader.fragmentShader.replace('#include <roughnessmap_fragment>','#include <roughnessmap_fragment>\nroughnessFactor = anatomyRoughness;');
   };
-  material.customProgramCacheKey=()=> 'anatomy-batch-v1';
+  material.customProgramCacheKey=()=> 'anatomy-batch-v2';
   super(geometry,material);
   this.parts=parts;this.stateTexture=stateTexture;this.stateData=stateData;
   this.visible=false;
