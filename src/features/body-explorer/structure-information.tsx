@@ -8,7 +8,7 @@ export default function StructureInformation({record}:{record:AnatomicalRecord})
  const navigate=useAssetReview(s=>s.navigateTo);
  const label=(id:string)=>editorialById.get(id)?.name??anatomyIndexById.get(id)?.name??id;
  return <div className="anatomical-content" aria-label="Anatomical record">
-  <div className="record-status"><p>{record.identityStatus==='unresolved'?'Source identity unresolved.':record.description?'Referenced educational draft.':'Publisher identity only; educational content has not been authored.'} {record.review.status==='pending'?'Specialist review pending.':`Reviewed by ${record.review.reviewer}.`}</p></div>
+  <details className="record-status"><summary>Content details</summary><p>{record.identityStatus==='unresolved'?'Source identity unresolved.':record.description?'Referenced educational draft.':'Publisher identity only; educational content has not been authored.'} {record.review.status==='pending'?'Specialist review pending.':`Reviewed by ${record.review.reviewer}.`}</p></details>
   {record.scientificName&&<p>{record.scientificName}</p>}
   {record.description&&<div className="info-block"><h3>Overview</h3><p>{record.description}</p></div>}
   {record.location&&<div className="info-block"><h3>Location</h3><p>{record.location}</p></div>}

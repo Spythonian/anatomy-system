@@ -38,3 +38,6 @@ Thumbs.db
 *~
 *.blend1
 *.blend2
+
+# Sysetem Images
+public/images/systems

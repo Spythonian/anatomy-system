@@ -22,7 +22,8 @@
     "verify:organs": "node --experimental-strip-types scripts/verify-organs.mjs",
     "prepare:dissection": "node scripts/prepare-heart-dissection.mjs",
     "verify:dissection": "node scripts/prepare-heart-dissection.mjs --check && node --experimental-strip-types scripts/verify-dissection.mjs",
-    "verify:microscopic": "node --experimental-strip-types scripts/verify-microscopic.mjs"
+    "verify:microscopic": "node --experimental-strip-types scripts/verify-microscopic.mjs",
+    "render:system-thumbnails": "node scripts/render-system-thumbnails.cjs"
   },
   "dependencies": {
     "@react-three/drei": "10.7.9",

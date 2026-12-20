@@ -17,7 +17,7 @@ export default function OrganNavigation(){
   <div className="next-step"><h2>Explore across scales</h2><p>Heart → cardiac muscle tissue → cardiomyocyte → cellular components. Original schematic diagrams; not to scale; specialist review pending.</p><Button onClick={useMicroscopic.getState().enter}>Microscopic view</Button></div>
   <label className="organ-label-toggle"><input type="checkbox" checked={s.labelsVisible} onChange={s.toggleLabels}/>Show part labels</label>
   <h2>Featured parts</h2>
-  <p>Numbered locators mark component bounds, including internal parts. Use a name to select and focus it. Positions and anatomy await specialist review.</p>
+  <p>Numbered locators mark component bounds, including internal parts. Use a name to select and focus it.</p>
   <ol className="organ-parts">{organ.hotspotIds.map(id=>{
    const parts=s.structures.filter(x=>x.anatomicalId===id),part=parts[0];
    return <li key={id}><button aria-pressed={s.selection?.anatomicalId===id||s.pendingAnatomicalId===id} onClick={()=>s.navigateTo(id)}>{part?.name??anatomyIndexById.get(id)?.name??id}</button></li>;

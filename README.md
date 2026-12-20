@@ -90,3 +90,9 @@ This is an unreviewed geometric cutaway with open boundaries. It does not repres
 Choose **Explore heart → Microscopic view** to follow cardiac muscle tissue → a representative cardiomyocyte → mitochondrion, nucleus or sarcolemma. Original 3D diagrams support selection, labels, camera controls, referenced explanations, scale notices and keyboard equivalents. **Return to heart** preserves the prior organ camera, selection and visibility, and **Return to body** still restores the body checkpoint.
 
 These are unreviewed schematic teaching diagrams, with independent enlargement and no calibrated scale. No microscopic specimen assets or scientific acceptance are claimed. Run `npm run verify:microscopic`; see [Module 07](docs/modules/07-microscopic-exploration/README.md) for scope, references and validation.
+
+## System thumbnails
+
+The system library uses static 200 × 200 WebP captures of the integrated models, rendered with the explorer’s own materials and front camera. These show available system coverage, including partial subsets, rather than illustrative replacement anatomy. Source mappings and attribution are recorded in `public/images/systems/manifest.json`.
+
+To refresh captures after asset or appearance changes, start a local preview, then run `npm run render:system-thumbnails`. Set `EXPLORER_URL` to use a different preview URL. This offline render step uses the existing Playwright and Next.js image-processing dependencies; gallery thumbnails do not create additional WebGL canvases.
