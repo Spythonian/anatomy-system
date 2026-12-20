@@ -7,10 +7,20 @@ import {MeshoptDecoder} from 'meshoptimizer';
 import {AnatomyBatch} from '../src/anatomy-engine/batching/anatomy-batch.ts';
 import {anatomyPalette,appearanceForStructure,selectionColor} from '../src/data/anatomy/appearance.ts';
 import {resolveMesh} from '../src/data/anatomy/resolve.ts';
+import {acquireSurfaceTexture} from '../src/anatomy-engine/batching/surface-texture.ts';
+
+// The same original grain serves every batch and must survive intermediate
+// releases, then dispose once when the final scene owner leaves.
+const firstSurface=acquireSurfaceTexture(),secondSurface=acquireSurfaceTexture();
+assert.equal(firstSurface.texture,secondSurface.texture);
+assert.equal(firstSurface.texture.image.data.byteLength,64*64*64*4);
+let surfaceDisposals=0;firstSurface.texture.addEventListener('dispose',()=>surfaceDisposals++);
+firstSurface.release();firstSurface.release();assert.equal(surfaceDisposals,0);
+secondSurface.release();assert.equal(surfaceDisposals,1);
 
 const record=id=>({id,name:id,anatomicalId:id,sourceMeshId:id,sourceTree:'fixture',systemIds:[],record:{id,name:id,identityStatus:'publisher-mapped'}});
 const make=(id,x)=>{const mesh=new Mesh(new BoxGeometry(1,1,1),new MeshStandardMaterial({side:DoubleSide}));mesh.position.x=x;mesh.updateMatrixWorld(true);return {mesh,selection:record(id),color:'#a95350'};};
-const left={...make('left',-2),roughness:.44},right={...make('right',2),roughness:.68},group=new Group();
+const left={...make('left',-2),roughness:.44,surface:.8},right={...make('right',2),roughness:.68,surface:0},group=new Group();
 group.position.set(.1,.3,-.2);group.rotation.y=.18;group.add(left.mesh,right.mesh);group.updateWorldMatrix(true,true);
 const batch=new AnatomyBatch([left,right],selectionColor);
 assert.equal(batch.visible,false,'Pending state must not show every structure');
@@ -21,6 +31,7 @@ const color=new Color(left.color);assert.ok(Math.abs(pixels[0]-color.r)<1e-7);
 assert.equal(batch.stateTexture.image.height,2);
 const surfaceOffset=batch.stateTexture.image.width*4;
 assert.ok(Math.abs(pixels[surfaceOffset]-.44)<1e-7&&Math.abs(pixels[surfaceOffset+4]-.68)<1e-7,'Different component surfaces must survive one merged material');
+assert.ok(Math.abs(pixels[surfaceOffset+1]-.8)<1e-7&&pixels[surfaceOffset+5]===0,'Space overlays can opt out of surface detail in the same batch');
 const positions=batch.geometry.attributes.position.array,indices=batch.geometry.index.array;
 batch.updateState(s=>s.id==='right','left');
 assert.equal(pixels[3],0);assert.equal(pixels[7],1);

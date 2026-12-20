@@ -13,7 +13,7 @@ function buildWarmStudioProbe(){
  const width=16,height=32,data=new Uint8Array(width*height*4);
  const top=new Color('#fff7f0'),bottom=new Color('#5c4640'),mixed=new Color();
  for(let y=0;y<height;y++){
-  mixed.copy(bottom).lerp(top,Math.pow(1-y/(height-1),.7));
+  mixed.copy(bottom).lerp(top,Math.pow(1-y/(height-1),.7)).convertLinearToSRGB();
   for(let x=0;x<width;x++){
    const i=(y*width+x)*4;
    data[i]=mixed.r*255;data[i+1]=mixed.g*255;data[i+2]=mixed.b*255;data[i+3]=255;
@@ -50,11 +50,11 @@ export default function AnatomicalLighting(){
   };
  },[gl,scene,invalidate]);
  return <>
-  <ambientLight intensity={.4} color="#ffffff"/>
-  <hemisphereLight args={['#fff9f2','#34262e',.72]}/>
-  <directionalLight position={[4.8,6.5,6.8]} intensity={3.3} color="#fff6ef"/>
-  <directionalLight position={[-4.5,1.2,5.2]} intensity={1.15} color="#e6ecff"/>
-  <directionalLight position={[-4,3.5,-5.5]} intensity={1.65} color="#ffc2b6"/>
+  <ambientLight intensity={.2} color="#ffffff"/>
+  <hemisphereLight args={['#fff9f2','#34262e',.45]}/>
+  <directionalLight position={[4.8,6.5,6.8]} intensity={3.0} color="#fff6ef"/>
+  <directionalLight position={[-4.5,1.2,5.2]} intensity={.7} color="#e6ecff"/>
+  <directionalLight position={[-4,3.5,-5.5]} intensity={1.4} color="#ffc2b6"/>
   <directionalLight position={[-3,-2.2,3.5]} intensity={.35} color="#ff9e92"/>
  </>;
 }

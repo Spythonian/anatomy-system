@@ -4,8 +4,9 @@ import {
  type Intersection,type Raycaster,
 } from 'three';
 import type {StructureSelection} from '@/stores/asset-review';
+import {acquireSurfaceTexture} from './surface-texture.ts';
 
-export interface BatchEntry {mesh:Mesh;selection:StructureSelection;color:string;roughness?:number;}
+export interface BatchEntry {mesh:Mesh;selection:StructureSelection;color:string;roughness?:number;surface?:number;}
 interface BatchPart {selection:StructureSelection;bounds:Box3;picker:Mesh;visible:boolean;}
 
 /** Compute normalized per-vertex concavity/curvature in [-1, 1] (+1 = concave
@@ -86,6 +87,7 @@ export class AnatomyBatch extends Mesh<BufferGeometry,MeshPhysicalMaterial> {
  readonly stateTexture:DataTexture;
  private readonly stateData:Float32Array;
  private disposed=false;
+ private readonly surface:ReturnType<typeof acquireSurfaceTexture>;
 
  constructor(entries:BatchEntry[],highlight:string){
   let vertexCount=0,indexCount=0;
@@ -107,14 +109,14 @@ export class AnatomyBatch extends Mesh<BufferGeometry,MeshPhysicalMaterial> {
   geometry.setAttribute('normal',new BufferAttribute(normals,3));
   geometry.setAttribute('anatomyPart',new BufferAttribute(slots,1));
   geometry.setIndex(new BufferAttribute(indices,1));
-  // Row one: base colour + visibility/selection. Row two: surface roughness.
+  // Row one: base colour + visibility/selection. Row two: roughness + grain strength.
   // Material variation stays per component without extra draws or vertex data.
   const width=2**Math.ceil(Math.log2(entries.length)),stateData=new Float32Array(width*4*2);
   const stateTexture=new DataTexture(stateData,width,2,RGBAFormat,FloatType);
-  const material=new MeshPhysicalMaterial({color:'#ffffff',roughness:1,metalness:0,clearcoat:.32,clearcoatRoughness:.30,side:DoubleSide});
+  const material=new MeshPhysicalMaterial({color:'#ffffff',roughness:1,metalness:0,clearcoat:.18,clearcoatRoughness:.48,side:DoubleSide});
   const parts:BatchPart[]=[],point=new Vector3(),normal=new Vector3(),normalMatrix=new Matrix3();
   let vertexOffset=0,indexOffset=0;
-  entries.forEach(({mesh,selection,color,roughness=.54},slot)=>{
+  entries.forEach(({mesh,selection,color,roughness=.54,surface=.5},slot)=>{
    const source=mesh.geometry,position=source.attributes.position,norm=source.attributes.normal;
    const count=source.index?.count??position.count,bounds=new Box3();
    normalMatrix.getNormalMatrix(mesh.matrixWorld);
@@ -142,12 +144,15 @@ export class AnatomyBatch extends Mesh<BufferGeometry,MeshPhysicalMaterial> {
    parts.push({selection,bounds,picker,visible:false});
    new Color(color).toArray(stateData,slot*4);
    stateData[(width+slot)*4]=Math.min(.85,Math.max(.22,roughness));
+   stateData[(width+slot)*4+1]=Math.min(1,Math.max(0,surface));
    vertexOffset+=position.count;indexOffset+=count;
   });
   const crevices=computeCreviceAttribute(positions,normals,indices,vertexCount,indexCount);
   geometry.setAttribute('anatomyCrevice',new BufferAttribute(crevices,1,true));
   geometry.computeBoundingBox();geometry.computeBoundingSphere();
+  const surface=acquireSurfaceTexture();
   material.onBeforeCompile=shader=>{
+   shader.uniforms.anatomySurfaceMap={value:surface.texture};
    shader.uniforms.anatomyState={value:stateTexture};
    shader.uniforms.anatomyStateWidth={value:width};
    shader.uniforms.anatomySelection={value:new Color(highlight)};
@@ -159,12 +164,15 @@ uniform vec3 anatomySelection;
 varying vec3 anatomyColor;
 varying float anatomyVisible;
 varying float anatomyRoughness;
+varying float anatomySurfaceStrength;
 varying float vAnatomyCrevice;
 varying vec3 vAnatomyPos;
 `+shader.vertexShader;
    shader.vertexShader=shader.vertexShader.replace('#include <begin_vertex>',`#include <begin_vertex>
     vec4 anatomy = texture2D(anatomyState, vec2((anatomyPart + 0.5) / anatomyStateWidth, 0.25));
-    anatomyRoughness = texture2D(anatomyState, vec2((anatomyPart + 0.5) / anatomyStateWidth, 0.75)).r;
+    vec2 surfaceProfile = texture2D(anatomyState, vec2((anatomyPart + 0.5) / anatomyStateWidth, 0.75)).rg;
+    anatomyRoughness = surfaceProfile.r;
+    anatomySurfaceStrength = surfaceProfile.g;
     anatomyColor = anatomy.a > 1.5 ? anatomySelection : anatomy.rgb;
     anatomyVisible = anatomy.a;
     vAnatomyCrevice = anatomyCrevice;
@@ -174,51 +182,19 @@ varying vec3 vAnatomyPos;
    shader.fragmentShader=`varying vec3 anatomyColor;
 varying float anatomyVisible;
 varying float anatomyRoughness;
+varying float anatomySurfaceStrength;
 varying float vAnatomyCrevice;
 varying vec3 vAnatomyPos;
-float anatomyHash(vec3 p) {
-  p = fract(p * 0.1031);
-  p += dot(p, p.zyx + 31.32);
-  return fract((p.x + p.y) * p.z);
-}
-float anatomyNoise(vec3 p) {
-  vec3 i = floor(p);
-  vec3 f = fract(p);
-  f = f * f * (3.0 - 2.0 * f);
-  float n000 = anatomyHash(i);
-  float n100 = anatomyHash(i + vec3(1.0, 0.0, 0.0));
-  float n010 = anatomyHash(i + vec3(0.0, 1.0, 0.0));
-  float n110 = anatomyHash(i + vec3(1.0, 1.0, 0.0));
-  float n001 = anatomyHash(i + vec3(0.0, 0.0, 1.0));
-  float n101 = anatomyHash(i + vec3(1.0, 0.0, 1.0));
-  float n011 = anatomyHash(i + vec3(0.0, 1.0, 1.0));
-  float n111 = anatomyHash(i + vec3(1.0, 1.0, 1.0));
-  float nx00 = mix(n000, n100, f.x);
-  float nx10 = mix(n010, n110, f.x);
-  float nx01 = mix(n001, n101, f.x);
-  float nx11 = mix(n011, n111, f.x);
-  float nxy0 = mix(nx00, nx10, f.y);
-  float nxy1 = mix(nx01, nx11, f.y);
-  return mix(nxy0, nxy1, f.z);
-}
-float anatomyFbm(vec3 p) {
-  float v = 0.5 * anatomyNoise(p);
-  p = p * 2.07 + vec3(13.1, 7.7, 19.3);
-  v += 0.25 * anatomyNoise(p);
-  p = p * 2.03 + vec3(5.3, 17.9, 11.1);
-  v += 0.125 * anatomyNoise(p);
-  return v / 0.875;
-}
+uniform highp sampler3D anatomySurfaceMap;
 `+shader.fragmentShader;
    shader.fragmentShader=shader.fragmentShader.replace('#include <clipping_planes_fragment>',`#include <clipping_planes_fragment>
     if (anatomyVisible < 0.5) discard;
     float anatomyUnselected = 1.0 - step(1.5, anatomyVisible);
     float anatomyWetness = clamp((0.50 - anatomyRoughness) * 5.0, 0.0, 1.0);
-    float anatomySulcus = smoothstep(-0.02, 0.44, vAnatomyCrevice);
-    float anatomyRidge = smoothstep(0.04, 0.65, -vAnatomyCrevice);
-    float anatomyFbmVal = anatomyFbm(vAnatomyPos * 40.0);
-    float anatomyFbmFine = anatomyFbm(vAnatomyPos * 110.0 + vec3(4.3, 9.1, 2.7));
-    float anatomyMottle = mix(anatomyFbmVal, anatomyFbmFine, 0.35) - 0.5;`);
+    float anatomySulcus = smoothstep(0.01, 0.34, vAnatomyCrevice) * anatomySurfaceStrength;
+    float anatomyRidge = smoothstep(0.04, 0.65, -vAnatomyCrevice) * anatomySurfaceStrength;
+    vec3 anatomyGrain = texture(anatomySurfaceMap, vAnatomyPos * 12.0).rgb;
+    float anatomyMottle = (anatomyGrain.r - 0.5) * anatomySurfaceStrength;`);
    shader.fragmentShader=shader.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
     vec3 tissueColor = anatomyColor;
     if (anatomyUnselected > 0.5) {
@@ -228,19 +204,29 @@ float anatomyFbm(vec3 p) {
      vec3 dryWarmCrevice = tissueColor * vec3(0.48, 0.41, 0.38);
      vec3 coolCrevice = tissueColor * 0.38;
      vec3 creviceColor = mix(coolCrevice, mix(dryWarmCrevice, warmCrevice, warmWet), warmTissue);
-     tissueColor = mix(tissueColor, creviceColor, anatomySulcus * 0.94);
+     tissueColor = mix(tissueColor, creviceColor, anatomySulcus * 0.75);
      vec3 ridgeLift = mix(vec3(0.08), vec3(0.16, 0.12, 0.11), warmTissue);
      tissueColor *= 1.0 + anatomyRidge * ridgeLift * (0.45 + 0.55 * anatomyWetness);
-     vec3 mottleTint = mix(vec3(0.07), vec3(0.18, 0.11, 0.10), warmTissue);
+     vec3 mottleTint = mix(vec3(0.07), vec3(0.65, 0.38, 0.30), warmTissue);
      tissueColor *= 1.0 + anatomyMottle * mottleTint * (0.35 + 0.65 * anatomyWetness);
     }
     diffuseColor.rgb *= tissueColor;`);
    shader.fragmentShader=shader.fragmentShader.replace('#include <roughnessmap_fragment>',`#include <roughnessmap_fragment>
     float modulatedRoughness = anatomyRoughness;
     if (anatomyUnselected > 0.5) {
-     modulatedRoughness += anatomySulcus * 0.26 - anatomyRidge * 0.08 + anatomyMottle * 0.10;
+     modulatedRoughness += anatomySulcus * 0.26 - anatomyRidge * 0.08 + (anatomyGrain.g - 0.5) * 0.16 * anatomySurfaceStrength;
     }
     roughnessFactor = clamp(modulatedRoughness, 0.18, 0.92);`);
+   // Analytic screen derivatives add microscopic relief without moving the
+   // source surface. Mipmaps fade it at distance; selection stays untextured.
+   shader.fragmentShader=shader.fragmentShader.replace('#include <normal_fragment_maps>',`#include <normal_fragment_maps>
+    float anatomyFineGrain = texture(anatomySurfaceMap, vAnatomyPos * 30.0).b;
+    float anatomyHeight = (anatomyFineGrain - 0.5) * 0.00011 * anatomySurfaceStrength * anatomyUnselected;
+    vec3 anatomyDx = dFdx(-vViewPosition), anatomyDy = dFdy(-vViewPosition);
+    vec3 anatomyRx = cross(anatomyDy, normal), anatomyRy = cross(normal, anatomyDx);
+    float anatomyDet = dot(anatomyDx, anatomyRx);
+    vec3 anatomyGradient = sign(anatomyDet) * (dFdx(anatomyHeight) * anatomyRx + dFdy(anatomyHeight) * anatomyRy);
+    normal = normalize(abs(anatomyDet) * normal - anatomyGradient + normal * 1e-12);`);
    shader.fragmentShader=shader.fragmentShader.replace('#include <emissivemap_fragment>',`#include <emissivemap_fragment>
     if (anatomyUnselected > 0.5 && anatomyWetness > 0.0) {
      vec3 anatomyViewDir = isOrthographic ? vec3(0.0, 0.0, 1.0) : normalize(vViewPosition);
@@ -248,18 +234,18 @@ float anatomyFbm(vec3 p) {
      float warmRim = smoothstep(0.05, 0.24, anatomyColor.r - anatomyColor.b);
      vec3 rimColor = mix(diffuseColor.rgb * 1.25, mix(diffuseColor.rgb * 1.25, vec3(0.95, 0.44, 0.42), 0.35), warmRim);
      float sulcusAtten = 1.0 - anatomySulcus * 0.80;
-     totalEmissiveRadiance += rimColor * anatomyFresnel * 0.16 * anatomyWetness * sulcusAtten;
+     totalEmissiveRadiance += rimColor * anatomyFresnel * 0.06 * anatomyWetness * anatomySurfaceStrength * sulcusAtten;
     }`);
    shader.fragmentShader=shader.fragmentShader.replace('#include <lights_physical_fragment>',`#include <lights_physical_fragment>
     #ifdef USE_CLEARCOAT
-     float anatomyClearcoatMask = anatomyWetness * (1.0 - smoothstep(-0.01, 0.42, vAnatomyCrevice)) * anatomyUnselected;
+     float anatomyClearcoatMask = anatomyWetness * anatomySurfaceStrength * (1.0 - smoothstep(-0.01, 0.42, vAnatomyCrevice)) * anatomyUnselected;
      material.clearcoat *= anatomyClearcoatMask;
      material.clearcoatRoughness = clamp(material.clearcoatRoughness + anatomyMottle * 0.10 - anatomyRidge * 0.06, 0.18, 0.65);
     #endif`);
   };
-  material.customProgramCacheKey=()=>'anatomy-batch-v4';
+  material.customProgramCacheKey=()=>'anatomy-batch-v5';
   super(geometry,material);
-  this.parts=parts;this.stateTexture=stateTexture;this.stateData=stateData;
+  this.parts=parts;this.stateTexture=stateTexture;this.stateData=stateData;this.surface=surface;
   this.visible=false;
  }
 
@@ -294,7 +280,7 @@ float anatomyFbm(vec3 p) {
   if(this.disposed)return;this.disposed=true;
   this.removeFromParent();
   for(const part of this.parts)part.picker.geometry.dispose();
-  this.geometry.dispose();this.material.dispose();this.stateTexture.dispose();
+  this.geometry.dispose();this.material.dispose();this.stateTexture.dispose();this.surface.release();
   this.parts.length=0;
  }
 }
