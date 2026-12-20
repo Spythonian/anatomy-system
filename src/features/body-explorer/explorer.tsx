@@ -36,27 +36,31 @@ export default function Explorer({review=false}:{review?:boolean}){
  const selectionHidden=s.selection&&!isStructureVisible(s.selection,s);
  if(microActive)return <MicroscopicExplorer/>;
  return <div className="app-shell">
-  <header className="app-header"><a className="brand" href="/">Human Anatomy <span>Explorer</span></a><span className="phase">{review?'Engineering asset review · Anatomy acceptance pending':'Explore the human body'}</span><Button onClick={s.reset}>{dissection?'Reset dissection':organ?'Restore organ':systems?'Reset systems':'Restore all'}</Button></header>
+  <header className="app-header"><a className="brand" href="/">Human Anatomy <span>Explorer</span></a><span className="phase">{review?'Engineering asset review · Anatomy acceptance pending':'Interactive anatomy'}</span><Button onClick={s.reset}>{dissection?'Reset dissection':organ?'Restore organ':systems?'Reset systems':'Restore all'}</Button></header>
   <main className="workspace">
    <aside className="navigation" aria-label="Model navigation">
-    {dissection?<DissectionNavigation/>:organ?<OrganNavigation/>:<><div className="panel-heading"><span className="section-marker">Explore</span><h1>{review?'Asset review':'The human body'}</h1><p>{systems?'Explore available body systems and their shared structures.':combined?'Hide the skin and muscles to reveal bones and organs in the same body.':'Explore an individual model, or choose Combined body to reveal its layers.'}</p></div>
-    <div className="selection-actions"><Button onClick={()=>s.enterOrgan('heart')}>Explore heart</Button><Button onClick={s.enterDissection}>Dissection preview</Button></div>
+    {dissection?<DissectionNavigation/>:organ?<OrganNavigation/>:<><div className="panel-heading"><h1>{review?'Asset review':'The human body'}</h1></div>
+    <div className="selection-actions"><Button onClick={()=>s.enterOrgan('heart')}>Explore heart</Button><Button onClick={s.enterDissection}>Dissection</Button></div>
     <AnatomySearch onNavigate={()=>setQuery('')}/>
-    <label className="search-label" htmlFor="asset">Model subset</label>
+    <details className="secondary-details" open={review || undefined}><summary>Models & layers</summary><label className="search-label" htmlFor="asset">Choose model</label>
     <select id="asset" value={s.assetId} onChange={e=>{setQuery('');s.setAsset(e.target.value as ModelId)}}>
      <option value="systems">Body systems</option>
      <option value="combined">Combined body</option>
-     {assets.map(a=><option key={a.id} value={a.id}>{a.name} · {(a.bytes/1000000).toFixed(2)} MB</option>)}
+     {assets.map(a=><option key={a.id} value={a.id}>{a.name}</option>)}
     </select>
-    {systems&&<SystemNavigation onExplore={()=>setQuery('')}/>}
+
     {combined&&<fieldset className="body-layers"><legend>Body layers</legend>{bodyLayers.map(layer=>{
      const count=s.structures.filter(x=>x.layerId===layer.id).length;
      return <label key={layer.id}><input type="checkbox" checked={!s.hiddenLayers.includes(layer.id)} onChange={()=>s.toggleLayer(layer.id)}/><span>{layer.name}</span><small>{count?`${count} structures`:'Pending'}</small></label>;
     })}<p>Layers load progressively. Restore all brings back layers and hidden structures.</p></fieldset>}
+    </details>
+    {systems&&<SystemNavigation onExplore={()=>setQuery('')}/>}
     </>}
-    <label className="search-label" htmlFor="structure">Find a source structure</label><input id="structure" type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search source names…"/>
+    <details className="secondary-details" key={`${organ}-${dissection}`} open={review || !!organ || !!dissection || undefined}><summary>Browse structures</summary>
+    <label className="search-label" htmlFor="structure">Filter structures</label><input id="structure" type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search structures…"/>
     <div className="list-title">{systems?(activeSystem?.name??'Visible systems'):'Structures in visible layers'} <span>{available.length}</span></div>
     <div className="region-list">{!list.length&&<p className="empty">{s.structures.length?systems?'No matching structures in the visible system selection.':'No matching structures in visible layers.':'Structures appear after the model loads.'}</p>}{list.map(r=><div className="region-row" key={r.id}><button data-mesh-id={r.id} className="region-select" aria-pressed={s.selection?.id===r.id} onClick={()=>s.select(r)}>{r.name}</button><button className="visibility" aria-label={`${s.hidden.includes(r.id)?'Show':'Hide'} ${r.name}`} aria-pressed={!s.hidden.includes(r.id)} onClick={()=>s.toggle(r.id)}>{s.hidden.includes(r.id)?'Show':'Hide'}</button></div>)}</div>
+    </details>
    </aside>
    <section className="stage" aria-label="3D exploration">
     <div className="stage-heading"><span role="status">{s.status}</span><span className="stage-status">BodyParts3D · Preview</span></div>
@@ -66,15 +70,18 @@ export default function Explorer({review=false}:{review?:boolean}){
     <div className="stage-caption"><p>Drag to rotate · Scroll to zoom · Right-drag to pan</p><strong>{dissection?'Prepared wall windows · Unreviewed geometric cutaway':'Anatomical source models · Specialist review pending'}</strong></div>
    </section>
    <aside className="information" aria-label="Selection information">
-    <span className="section-marker">Selected source structure</span><div aria-live="polite"><h2>{s.selection?.name||pendingRecord?.name||activeSystem?.name||modelOverview?.name||'Select a structure'}</h2></div>
-    {s.selection&&<>{!organ&&!dissection&&organForSelection(s.selection)&&<Button onClick={()=>s.enterOrgan(organForSelection(s.selection)!.id)}>Explore this organ</Button>}<p>{s.selection.anatomicalId}</p><p>Source: {s.selection.sourceTree} / {s.selection.sourceMeshId}</p><div className="selection-actions"><Button disabled={Boolean(selectionHidden)} onClick={()=>s.camera('Focus')}>Focus selection</Button><Button onClick={()=>s.toggle(s.selection!.id)}>{s.hidden.includes(s.selection.id)?'Show selection':'Hide selection'}</Button></div><StructureInformation record={s.selection.record}/></>}
+    <span className="section-marker">Anatomy</span><div aria-live="polite"><h2>{s.selection?.name||pendingRecord?.name||activeSystem?.name||modelOverview?.name||'Select a structure'}</h2></div>
+    {s.selection&&<>{!organ&&!dissection&&organForSelection(s.selection)&&<Button onClick={()=>s.enterOrgan(organForSelection(s.selection)!.id)}>Explore this organ</Button>}<details className="source-details"><summary>Source identifiers</summary><p>{s.selection.anatomicalId}</p><p>{s.selection.sourceTree} / {s.selection.sourceMeshId}</p></details><div className="selection-actions"><Button disabled={Boolean(selectionHidden)} onClick={()=>s.camera('Focus')}>Focus selection</Button><Button onClick={()=>s.toggle(s.selection!.id)}>{s.hidden.includes(s.selection.id)?'Show selection':'Hide selection'}</Button></div><StructureInformation record={s.selection.record}/></>}
     {!s.selection&&pendingRecord&&<StructureInformation record={pendingRecord}/>}
     {!s.selection&&!pendingRecord&&modelOverview&&<StructureInformation record={modelOverview}/>}
-    {!s.selection&&!pendingRecord&&activeSystem&&systemRecord&&<><p>{s.enabledSystems.includes(activeSystem.id)?'Visible':'Hidden'} · {activeSystem.meshIds.length} available source component{activeSystem.meshIds.length===1?'':'s'}</p><div className="selection-actions"><Button onClick={()=>s.exploreSystem(activeSystem.id)}>Show only this system</Button><Button onClick={()=>s.camera('Reset')}>Fit visible systems</Button></div><StructureInformation record={systemRecord}/></>}
+    {!s.selection&&!pendingRecord&&activeSystem&&systemRecord&&<><p>{s.enabledSystems.includes(activeSystem.id)?'Visible':'Hidden'} · {activeSystem.meshIds.length} available structure{activeSystem.meshIds.length===1?'':'s'}</p><div className="selection-actions"><Button onClick={()=>s.exploreSystem(activeSystem.id)}>Show only this system</Button><Button onClick={()=>s.camera('Reset')}>Fit visible systems</Button></div><StructureInformation record={systemRecord}/></>}
     {s.selection&&modelOverview&&<Button onClick={()=>s.select(null)}>Model overview</Button>}
+    {!s.selection&&!pendingRecord&&!activeSystem&&!modelOverview&&<p className="selection-hint">Select a structure on the model, or choose a body system to explore its anatomy.</p>}
+    <details className="secondary-details preview-details"><summary>About the models & credits</summary>
     <details className="colour-key"><summary>Illustrative colour key</summary><p>Illustrative tissue-inspired colours, surface grain and crease shading distinguish available structures; they are not measured or scanned tissue appearance. Vessels and selected heart/brain components use exact source concept mappings. Other components use their model group colour. Blue cavity overlays represent spaces, not tissue.</p><ul>{Object.entries(anatomyPalette).map(([id,entry])=><li key={id}><span className="colour-swatch" style={{backgroundColor:entry.color}}/>{entry.label}</li>)}<li><span className="colour-swatch" style={{backgroundColor:selectionColor}}/>Selected structure · mint</li></ul></details>
-    <div className="notice"><h3>About this preview</h3><p>These source-based models await specialist review, including their combined placement and intersections. Some muscle identities and lung coverage remain unresolved. {dissection?'This prepared derivative uses geometric wall windows with open edges. Tissue thickness and surgical planes are not represented.':'Layer controls reveal available structures; a prepared atrial-window preview is available under Dissection preview.'}</p></div>
+    <div className="notice"><h3>About this preview</h3><p>These source-based models await specialist review, including their combined placement and intersections. Some muscle identities and lung coverage remain unresolved. {dissection?'This prepared derivative uses geometric wall windows with open edges. Tissue thickness and surgical planes are not represented.':'Layer controls reveal available structures; a prepared atrial-window preview is available under Dissection.'}</p></div>
     <div className="info-block"><h3>Attribution</h3><p>BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.</p><p><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="/models/bodyparts3d/PROVENANCE.json">Asset provenance</a></p></div>
+    </details>
     <p className="selection-footer">{s.hidden.length} structures hidden{combined?` · ${s.hiddenLayers.length} layers hidden`:systems?` · ${s.enabledSystems.length} systems shown`:''}</p>
    </aside>
   </main>
