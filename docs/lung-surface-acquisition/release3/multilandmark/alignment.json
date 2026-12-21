@@ -1,0 +1,444 @@
+{
+  "units": "mm in original source XYZ",
+  "method": "Weighted Kabsch / uniform similarity fit with equal total weight per organ group; no reflection, shear or per-lobe transform",
+  "landmarkStatus": "Geometric surface-region centroid proxies; not expert-annotated homologous landmarks",
+  "landmarks": [
+    {
+      "name": "Tracheal inferior end centroid",
+      "group": "trachea",
+      "source": [
+        -0.8832376363636399,
+        -84.35641404958677,
+        1305.050991735537
+      ],
+      "target": [
+        1.9545505861386148,
+        -85.18287623762376,
+        1292.7167326732674
+      ],
+      "sourceVertices": 121,
+      "targetVertices": 101
+    },
+    {
+      "name": "Tracheal superior end centroid",
+      "group": "trachea",
+      "source": [
+        -1.45039802631579,
+        -104.86527456140347,
+        1414.912807017544
+      ],
+      "target": [
+        -0.6002694752475262,
+        -100.4725871287129,
+        1393.2528712871288
+      ],
+      "sourceVertices": 114,
+      "targetVertices": 101
+    },
+    {
+      "name": "Bronchial tree superior inlet centroid",
+      "group": "bronchi",
+      "source": [
+        -16.212473605150237,
+        -81.08114914163092,
+        1364.3854935622314
+      ],
+      "target": [
+        -11.05203446054753,
+        -78.6623388083735,
+        1342.631449275361
+      ],
+      "sourceVertices": 466,
+      "targetVertices": 621
+    },
+    {
+      "name": "right bronchial lateral extent centroid",
+      "group": "bronchi",
+      "source": [
+        -115.37521247563338,
+        -86.3786023391813,
+        1179.249181286549
+      ],
+      "target": [
+        -108.05351287553646,
+        -94.81089763948495,
+        1207.9135729613731
+      ],
+      "sourceVertices": 513,
+      "targetVertices": 932
+    },
+    {
+      "name": "right diaphragm superior cap centroid",
+      "group": "diaphragm",
+      "source": [
+        -61.493094867256545,
+        -125.91770424778757,
+        1202.9900176991139
+      ],
+      "target": [
+        -62.85918812351543,
+        -120.74725914489304,
+        1189.3734916864603
+      ],
+      "sourceVertices": 565,
+      "targetVertices": 842
+    },
+    {
+      "name": "right diaphragm lateral rim centroid",
+      "group": "diaphragm",
+      "source": [
+        -119.09620353982298,
+        -108.28110398230082,
+        1111.1231858407082
+      ],
+      "target": [
+        -119.28889716840541,
+        -105.48903159463498,
+        1099.7664232488821
+      ],
+      "sourceVertices": 452,
+      "targetVertices": 671
+    },
+    {
+      "name": "right diaphragm anterior rim centroid",
+      "group": "diaphragm",
+      "source": [
+        -36.439964317180596,
+        -192.8266211453742,
+        1150.7159251101318
+      ],
+      "target": [
+        -45.586886865671694,
+        -197.38489104477614,
+        1128.1207462686568
+      ],
+      "sourceVertices": 454,
+      "targetVertices": 670
+    },
+    {
+      "name": "left bronchial lateral extent centroid",
+      "group": "bronchi",
+      "source": [
+        119.08736714975835,
+        -118.71151038647344,
+        1163.330555555556
+      ],
+      "target": [
+        117.78546551724146,
+        -104.77619724137934,
+        1152.8158620689665
+      ],
+      "sourceVertices": 414,
+      "targetVertices": 290
+    },
+    {
+      "name": "left diaphragm superior cap centroid",
+      "group": "diaphragm",
+      "source": [
+        35.428361379310346,
+        -113.79849333333333,
+        1188.3778390804594
+      ],
+      "target": [
+        37.53068534370946,
+        -151.88771167315176,
+        1172.297600518807
+      ],
+      "sourceVertices": 435,
+      "targetVertices": 771
+    },
+    {
+      "name": "left diaphragm lateral rim centroid",
+      "group": "diaphragm",
+      "source": [
+        117.93409275362315,
+        -103.29966260869571,
+        1088.8691304347826
+      ],
+      "target": [
+        117.29346925566345,
+        -103.54855064724919,
+        1071.0283980582526
+      ],
+      "sourceVertices": 345,
+      "targetVertices": 618
+    },
+    {
+      "name": "left diaphragm anterior rim centroid",
+      "group": "diaphragm",
+      "source": [
+        41.31598699421967,
+        -192.58311271676305,
+        1144.431416184971
+      ],
+      "target": [
+        36.23875623987035,
+        -200.94895786061588,
+        1139.6139708265796
+      ],
+      "sourceVertices": 346,
+      "targetVertices": 617
+    }
+  ],
+  "validationSampling": "Deterministic samples exclude vertices used to compute region-centroid proxies; same source meshes, not independent specimens.",
+  "unconstrainedSimilarityScale": 0.9613788415525227,
+  "screen": {
+    "maxLandmarkResidualMm": 5,
+    "maxBidirectionalSurfaceP95Mm": 5,
+    "uniformScaleBounds": [
+      0.9,
+      1.1
+    ],
+    "status": "Conservative engineering screen, not a clinical accuracy standard; defined in script before fitting"
+  },
+  "models": {
+    "tracheaOnly": {
+      "rotation": [
+        [
+          0.9999864570931382,
+          -0.004238116540840504,
+          -0.003020595719325317
+        ],
+        [
+          0.004418046909092654,
+          0.9980485606393845,
+          0.06228604552516028
+        ],
+        [
+          0.0027507256901423,
+          -0.062298547124628706,
+          0.9980537683583678
+        ]
+      ],
+      "translationMm": [
+        3.732091252291,
+        -78.93607058179165,
+        -24.90065357648973
+      ],
+      "scale": 1,
+      "landmarkResidualsMm": [
+        10.74558150173518,
+        5.115793194308878,
+        6.444028642757126,
+        51.31345914009575,
+        11.139753935781231,
+        15.877074266116507,
+        12.842978466300439,
+        21.681089538500945,
+        33.81470696658163,
+        10.537916535147998,
+        11.986796284943626
+      ],
+      "landmarkSummaryMm": {
+        "median": 11.986796284943626,
+        "p95": 42.56408305333869,
+        "max": 51.31345914009575
+      },
+      "surfaceChecksMm": {
+        "trachea": {
+          "candidateToExisting": {
+            "median": 0.8646491826869676,
+            "p95": 3.7595146951984204,
+            "max": 8.407148191216427
+          },
+          "existingToCandidate": {
+            "median": 0.8909006612750132,
+            "p95": 1.9918546025845345,
+            "max": 6.455308621960084
+          }
+        },
+        "bronchi": {
+          "candidateToExisting": {
+            "median": 7.306678144144846,
+            "p95": 27.886665913612237,
+            "max": 44.637536912527615
+          },
+          "existingToCandidate": {
+            "median": 4.934663210547889,
+            "p95": 17.49199867502494,
+            "max": 29.980559506735275
+          }
+        },
+        "diaphragm": {
+          "candidateToExisting": {
+            "median": 7.077166021515499,
+            "p95": 22.725909041835095,
+            "max": 29.892841752401754
+          },
+          "existingToCandidate": {
+            "median": 5.08443300255343,
+            "p95": 12.267897620037651,
+            "max": 16.09084455599831
+          }
+        }
+      },
+      "passesEngineeringScreen": false
+    },
+    "balancedRigid": {
+      "rotation": [
+        [
+          0.99888141994732,
+          -0.021947842863148843,
+          0.04188318370993369
+        ],
+        [
+          0.02128438776915797,
+          0.9996418567491268,
+          0.016221377020801894
+        ],
+        [
+          -0.042224207764239394,
+          -0.015311774188950161,
+          0.9989908237065387
+        ]
+      ],
+      "translationMm": [
+        -53.6140293593021,
+        -21.146996256863844,
+        -11.41076204411479
+      ],
+      "scale": 1,
+      "landmarkResidualsMm": [
+        1.2725041020176375,
+        12.925779754378349,
+        11.033336197812899,
+        36.55850137543435,
+        9.820696127917852,
+        10.966220087611822,
+        16.63031698594768,
+        14.66372761566649,
+        37.36322274744215,
+        5.620738851331868,
+        10.046175799453765
+      ],
+      "landmarkSummaryMm": {
+        "median": 11.033336197812899,
+        "p95": 36.96086206143825,
+        "max": 37.36322274744215
+      },
+      "surfaceChecksMm": {
+        "trachea": {
+          "candidateToExisting": {
+            "median": 4.129181219150594,
+            "p95": 9.445734253495187,
+            "max": 15.825158746610425
+          },
+          "existingToCandidate": {
+            "median": 3.513628735200311,
+            "p95": 7.107681708788504,
+            "max": 9.182973813677222
+          }
+        },
+        "bronchi": {
+          "candidateToExisting": {
+            "median": 6.6120459523419015,
+            "p95": 22.38129933802207,
+            "max": 47.28837017322465
+          },
+          "existingToCandidate": {
+            "median": 4.237002935866753,
+            "p95": 15.145782400917447,
+            "max": 28.553399210088404
+          }
+        },
+        "diaphragm": {
+          "candidateToExisting": {
+            "median": 4.748716922855873,
+            "p95": 17.26355498717972,
+            "max": 25.52586921952767
+          },
+          "existingToCandidate": {
+            "median": 3.9893824957532487,
+            "p95": 8.685802004676571,
+            "max": 14.019956926459862
+          }
+        }
+      },
+      "passesEngineeringScreen": false
+    },
+    "balancedSimilarity": {
+      "rotation": [
+        [
+          0.99888141994732,
+          -0.021947842863148843,
+          0.04188318370993369
+        ],
+        [
+          0.02128438776915797,
+          0.9996418567491268,
+          0.016221377020801894
+        ],
+        [
+          -0.042224207764239394,
+          -0.015311774188950161,
+          0.9989908237065387
+        ]
+      ],
+      "translationMm": [
+        -51.619025211567205,
+        -24.607507253733516,
+        36.80180002758857
+      ],
+      "scale": 0.9613788415525227,
+      "landmarkResidualsMm": [
+        1.2686506629496288,
+        8.398441295209146,
+        7.044439100356403,
+        33.14208572824342,
+        10.773729241732147,
+        13.45736793288649,
+        20.960410900663668,
+        14.61896250871295,
+        37.98001197756387,
+        12.730614820367123,
+        10.458088218004152
+      ],
+      "landmarkSummaryMm": {
+        "median": 12.730614820367123,
+        "p95": 35.561048852903646,
+        "max": 37.98001197756387
+      },
+      "surfaceChecksMm": {
+        "trachea": {
+          "candidateToExisting": {
+            "median": 4.150255737970871,
+            "p95": 8.816326852891137,
+            "max": 12.56964791639505
+          },
+          "existingToCandidate": {
+            "median": 3.7755148032546577,
+            "p95": 8.040365388689633,
+            "max": 10.407523421817352
+          }
+        },
+        "bronchi": {
+          "candidateToExisting": {
+            "median": 6.48359122118255,
+            "p95": 23.252726454970112,
+            "max": 46.84018885115025
+          },
+          "existingToCandidate": {
+            "median": 4.744035224143406,
+            "p95": 16.088882500045166,
+            "max": 26.72324651036298
+          }
+        },
+        "diaphragm": {
+          "candidateToExisting": {
+            "median": 5.113451148899271,
+            "p95": 16.433347782642162,
+            "max": 21.861764569792292
+          },
+          "existingToCandidate": {
+            "median": 4.5541158343076145,
+            "p95": 12.332660322045077,
+            "max": 15.529942508128315
+          }
+        }
+      },
+      "passesEngineeringScreen": false
+    }
+  },
+  "integrationAccepted": false,
+  "decision": "No integration unless engineering screen and anatomical relationships pass. Automated proxies alone cannot provide anatomical approval."
+}

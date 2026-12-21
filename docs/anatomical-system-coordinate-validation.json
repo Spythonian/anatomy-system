@@ -1,0 +1,57 @@
+[
+  {
+    "meshId": "partof:FJ2541",
+    "triangles": 4996,
+    "maxCoordinateErrorMeters": 5.964673337900562e-8
+  },
+  {
+    "meshId": "partof:FJ2450",
+    "triangles": 4136,
+    "maxCoordinateErrorMeters": 5.96606812051839e-8
+  },
+  {
+    "meshId": "partof:FJ2539",
+    "triangles": 4468,
+    "maxCoordinateErrorMeters": 5.9553548481771555e-8
+  },
+  {
+    "meshId": "partof:FJ3144",
+    "triangles": 2062,
+    "maxCoordinateErrorMeters": 5.9595926127451766e-8
+  },
+  {
+    "meshId": "partof:FJ3146",
+    "triangles": 1924,
+    "maxCoordinateErrorMeters": 5.943498778041576e-8
+  },
+  {
+    "meshId": "partof:FJ3148",
+    "triangles": 440,
+    "maxCoordinateErrorMeters": 3.017859960046028e-8
+  },
+  {
+    "meshId": "partof:FJ3149",
+    "triangles": 226,
+    "maxCoordinateErrorMeters": 2.978194445120986e-8
+  },
+  {
+    "meshId": "partof:FJ2554",
+    "triangles": 366,
+    "maxCoordinateErrorMeters": 5.965667514660653e-8
+  },
+  {
+    "meshId": "partof:FJ2555",
+    "triangles": 414,
+    "maxCoordinateErrorMeters": 5.97438943538493e-8
+  },
+  {
+    "meshId": "partof:FJ2556",
+    "triangles": 424,
+    "maxCoordinateErrorMeters": 5.8720420072126524e-8
+  },
+  {
+    "meshId": "partof:FJ2558",
+    "triangles": 476,
+    "maxCoordinateErrorMeters": 5.98966211186325e-8
+  }
+]

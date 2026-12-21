@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "assetId": "external-nose-components",
+  "modelUrl": "/models/bodyparts3d/external-nose-components.glb",
+  "records": [
+    {
+      "id": "bp3d:FMA59505",
+      "name": "Right major alar cartilage",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA59506",
+      "name": "Left major alar cartilage",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA59513",
+      "name": "Left lateral nasal cartilage",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA59512",
+      "name": "Right lateral nasal cartilage",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    }
+  ],
+  "bindings": [
+    {
+      "meshId": "partof:FJ2554",
+      "nodeName": "partof:FJ2554__Right major alar cartilage",
+      "recordId": "bp3d:FMA59505",
+      "sourceMeshId": "FJ2554",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA59505",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2555",
+      "nodeName": "partof:FJ2555__Left major alar cartilage",
+      "recordId": "bp3d:FMA59506",
+      "sourceMeshId": "FJ2555",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA59506",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2556",
+      "nodeName": "partof:FJ2556__Left lateral nasal cartilage",
+      "recordId": "bp3d:FMA59513",
+      "sourceMeshId": "FJ2556",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA59513",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2558",
+      "nodeName": "partof:FJ2558__Right lateral nasal cartilage",
+      "recordId": "bp3d:FMA59512",
+      "sourceMeshId": "FJ2558",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA59512",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    }
+  ]
+}

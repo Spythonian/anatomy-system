@@ -7656,5 +7656,115 @@
     "meshIds": [
       "partof:FJ3139"
     ]
+  },
+  {
+    "id": "bp3d:FMA7394",
+    "name": "Trachea",
+    "assetIds": [
+      "respiratory-airways"
+    ],
+    "meshIds": [
+      "partof:FJ2541"
+    ]
+  },
+  {
+    "id": "bp3d:FMA7396",
+    "name": "Left main bronchus",
+    "assetIds": [
+      "respiratory-airways"
+    ],
+    "meshIds": [
+      "partof:FJ2450"
+    ]
+  },
+  {
+    "id": "bp3d:FMA68418",
+    "name": "Right main bronchus proper",
+    "assetIds": [
+      "respiratory-airways"
+    ],
+    "meshIds": [
+      "partof:FJ2539"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15572",
+    "name": "Left ureter",
+    "assetIds": [
+      "urinary-tract"
+    ],
+    "meshIds": [
+      "partof:FJ3144"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15571",
+    "name": "Right ureter",
+    "assetIds": [
+      "urinary-tract"
+    ],
+    "meshIds": [
+      "partof:FJ3146"
+    ]
+  },
+  {
+    "id": "bp3d:FMA19667",
+    "name": "Urethra",
+    "assetIds": [
+      "urinary-tract"
+    ],
+    "meshIds": [
+      "partof:FJ3148"
+    ]
+  },
+  {
+    "id": "bp3d:FMA15900",
+    "name": "Urinary bladder",
+    "assetIds": [
+      "urinary-tract"
+    ],
+    "meshIds": [
+      "partof:FJ3149"
+    ]
+  },
+  {
+    "id": "bp3d:FMA59505",
+    "name": "Right major alar cartilage",
+    "assetIds": [
+      "external-nose-components"
+    ],
+    "meshIds": [
+      "partof:FJ2554"
+    ]
+  },
+  {
+    "id": "bp3d:FMA59506",
+    "name": "Left major alar cartilage",
+    "assetIds": [
+      "external-nose-components"
+    ],
+    "meshIds": [
+      "partof:FJ2555"
+    ]
+  },
+  {
+    "id": "bp3d:FMA59513",
+    "name": "Left lateral nasal cartilage",
+    "assetIds": [
+      "external-nose-components"
+    ],
+    "meshIds": [
+      "partof:FJ2556"
+    ]
+  },
+  {
+    "id": "bp3d:FMA59512",
+    "name": "Right lateral nasal cartilage",
+    "assetIds": [
+      "external-nose-components"
+    ],
+    "meshIds": [
+      "partof:FJ2558"
+    ]
   }
 ]

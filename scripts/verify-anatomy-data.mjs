@@ -20,7 +20,7 @@ for(const asset of provenance.records){
  const loadedIds=new Set();gltf.scene.traverse(o=>{if(o.isMesh){const resolved=resolveMesh(manifest,o.name,o.userData);assert.ok(!loadedIds.has(resolved.binding.meshId));loadedIds.add(resolved.binding.meshId);o.geometry.dispose();for(const m of[o.material].flat())m.dispose();}});assert.equal(loadedIds.size,nodes.length);
  sample=manifest;
 }
-assert.equal(unresolved,8);assert.equal(aliases,2);assert.equal(count,1018);
+assert.equal(unresolved,8);assert.equal(aliases,2);assert.equal(count,1029);
 for(const record of editorialRecords){if(record.type!=='system')assert.ok(concepts.has(record.id),'Editorial record has no mesh: '+record.id);assert.equal(record.review.status,'pending');}
 assert.equal(withEducationalContent(concepts.get('bp3d:FMA7198')).systemIds.length,2);
 function rejects(edit,pattern){const copy=structuredClone(sample);edit(copy);assert.throws(()=>validateManifest(copy,refs,editorialRecords),pattern);}

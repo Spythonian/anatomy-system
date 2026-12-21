@@ -1817,6 +1817,7 @@
       "parentIds": [],
       "relatedStructureIds": [],
       "systemIds": [
+        "system:respiratory",
         "system:skeletal"
       ],
       "referenceIds": [
@@ -3833,6 +3834,7 @@
       "parentIds": [],
       "relatedStructureIds": [],
       "systemIds": [
+        "system:respiratory",
         "system:skeletal"
       ],
       "referenceIds": [
@@ -5182,6 +5184,7 @@
       "sourceTree": "isa",
       "sourceAnatomicalId": "bp3d:FMA53648",
       "systemIds": [
+        "system:respiratory",
         "system:skeletal"
       ]
     },
@@ -6249,6 +6252,7 @@
       "sourceTree": "isa",
       "sourceAnatomicalId": "bp3d:FMA53647",
       "systemIds": [
+        "system:respiratory",
         "system:skeletal"
       ]
     },

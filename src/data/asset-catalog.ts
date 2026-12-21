@@ -83,6 +83,24 @@ export const assets = [
     "name": "Prostate",
     "url": "/models/bodyparts3d/prostate.glb",
     "bytes": 8652
+  },
+  {
+    "id": "respiratory-airways",
+    "name": "Respiratory Airways",
+    "url": "/models/bodyparts3d/respiratory-airways.glb",
+    "bytes": 189280
+  },
+  {
+    "id": "urinary-tract",
+    "name": "Urinary Tract",
+    "url": "/models/bodyparts3d/urinary-tract.glb",
+    "bytes": 75172
+  },
+  {
+    "id": "external-nose-components",
+    "name": "External Nose Components",
+    "url": "/models/bodyparts3d/external-nose-components.glb",
+    "bytes": 34884
   }
 ] as const;
 export type AssetId = typeof assets[number]["id"];

@@ -2363,7 +2363,8 @@
       "parentIds": [],
       "relatedStructureIds": [],
       "systemIds": [
-        "system:muscular"
+        "system:muscular",
+        "system:respiratory"
       ],
       "referenceIds": [
         "bp3d",
@@ -2447,7 +2448,8 @@
       "parentIds": [],
       "relatedStructureIds": [],
       "systemIds": [
-        "system:muscular"
+        "system:muscular",
+        "system:respiratory"
       ],
       "referenceIds": [
         "bp3d",
@@ -2489,7 +2491,8 @@
       "parentIds": [],
       "relatedStructureIds": [],
       "systemIds": [
-        "system:muscular"
+        "system:muscular",
+        "system:respiratory"
       ],
       "referenceIds": [
         "bp3d",
@@ -6521,7 +6524,8 @@
       "parentIds": [],
       "relatedStructureIds": [],
       "systemIds": [
-        "system:muscular"
+        "system:muscular",
+        "system:respiratory"
       ],
       "referenceIds": [
         "bp3d",
@@ -7776,7 +7780,8 @@
       "sourceTree": "isa",
       "sourceAnatomicalId": "bp3d:FMA9756",
       "systemIds": [
-        "system:muscular"
+        "system:muscular",
+        "system:respiratory"
       ]
     },
     {
@@ -7820,7 +7825,8 @@
       "sourceTree": "isa",
       "sourceAnatomicalId": "bp3d:FMA9758",
       "systemIds": [
-        "system:muscular"
+        "system:muscular",
+        "system:respiratory"
       ]
     },
     {
@@ -7842,7 +7848,8 @@
       "sourceTree": "isa",
       "sourceAnatomicalId": "bp3d:FMA9757",
       "systemIds": [
-        "system:muscular"
+        "system:muscular",
+        "system:respiratory"
       ]
     },
     {
@@ -10086,7 +10093,8 @@
       "sourceTree": "isa",
       "sourceAnatomicalId": "bp3d:FMA13295",
       "systemIds": [
-        "system:muscular"
+        "system:muscular",
+        "system:respiratory"
       ]
     }
   ]

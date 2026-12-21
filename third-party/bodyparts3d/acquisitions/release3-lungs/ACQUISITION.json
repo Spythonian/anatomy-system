@@ -1,0 +1,62 @@
+{
+  "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/20110915/BodyParts3D_3.0_obj_99.zip",
+  "archiveBytes": 134338019,
+  "etag": "\"801d5e3-66219f9a93bbb\"",
+  "method": "HTTP byte ranges; ZIP directory and selected entries; zipfile validates each entry CRC; complete archive not retained",
+  "records": [
+    {
+      "entry": "BodyParts3D_3.0_obj_99/FMA7204.obj",
+      "file": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA7204.obj",
+      "sha256": "1cbc1bc37ca6ede6daf4f69aa0e405ac80b0444af710a7ecb679eaabec2753c6",
+      "bytes": 147631
+    },
+    {
+      "entry": "BodyParts3D_3.0_obj_99/FMA7370.obj",
+      "file": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA7370.obj",
+      "sha256": "f035beaeb26687be4d480234c8a723371f08a4876b3dfabd84cb7edd5eee3e3f",
+      "bytes": 574738
+    },
+    {
+      "entry": "BodyParts3D_3.0_obj_99/FMA7371.obj",
+      "file": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA7371.obj",
+      "sha256": "6835d97626a8da61be4f35bcf93eb57f4019955a21ff00a7942ff2041be5392c",
+      "bytes": 655065
+    },
+    {
+      "entry": "BodyParts3D_3.0_obj_99/FMA7394.obj",
+      "file": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA7394.obj",
+      "sha256": "d73e06f844397ab38786c15f3f9538513fbe8a01126be80818d8fbb8249e1e6c",
+      "bytes": 412737
+    },
+    {
+      "entry": "BodyParts3D_3.0_obj_99/FMA7383.obj",
+      "file": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA7383.obj",
+      "sha256": "9336a11328886cd6e3c066d216539e6e195044a5de09e817b0b6695cd2ad7724",
+      "bytes": 374674
+    },
+    {
+      "entry": "BodyParts3D_3.0_obj_99/FMA7409.obj",
+      "file": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA7409.obj",
+      "sha256": "2e499cc854f267a36698065977fe47bc7c57c1977f0454cfb71c6997044f8bdd",
+      "bytes": 3291505
+    },
+    {
+      "entry": "BodyParts3D_3.0_obj_99/FMA7337.obj",
+      "file": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA7337.obj",
+      "sha256": "07d009c0f8f27fe51826f7f97ed85ef2085be919ddfd7b1e760cc42ee6b79e7d",
+      "bytes": 882565
+    },
+    {
+      "entry": "BodyParts3D_3.0_obj_99/FMA13295.obj",
+      "file": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA13295.obj",
+      "sha256": "5bf635d56658e232c8d5820ab9ad4930409adff59e1633d286941e09173edbba",
+      "bytes": 2830534
+    },
+    {
+      "entry": "BodyParts3D_3.0_obj_99/FMA7333.obj",
+      "file": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA7333.obj",
+      "sha256": "df7dd723ba18e8fe663152d9a22f290bb5548a12d0982e2c55416befa53c4543",
+      "bytes": 435799
+    }
+  ]
+}

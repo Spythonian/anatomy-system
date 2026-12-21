@@ -1,0 +1,42 @@
+{
+  "url": "http://127.0.0.1:3278",
+  "availableIdentities": 88,
+  "loadedIdentities": 88,
+  "respiratoryMeshComponents": 293,
+  "groups": [
+    {
+      "name": "External nose skeleton \u00b7 source components",
+      "loadedComponents": 6,
+      "isolationHiddenCount": 287
+    },
+    {
+      "name": "Right superior lobe \u00b7 components",
+      "loadedComponents": 62,
+      "isolationHiddenCount": 231
+    },
+    {
+      "name": "Right middle lobe \u00b7 components",
+      "loadedComponents": 25,
+      "isolationHiddenCount": 268
+    },
+    {
+      "name": "Right inferior lobe \u00b7 components",
+      "loadedComponents": 69,
+      "isolationHiddenCount": 224
+    },
+    {
+      "name": "Left superior lobe \u00b7 components",
+      "loadedComponents": 68,
+      "isolationHiddenCount": 225
+    },
+    {
+      "name": "Left inferior lobe \u00b7 components",
+      "loadedComponents": 56,
+      "isolationHiddenCount": 237
+    }
+  ],
+  "restoreHiddenCount": 0,
+  "consoleErrors": 0,
+  "screenshot": "output/external-nose-components.png",
+  "anatomicalAcceptance": "pending"
+}

@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "assetId": "urinary-tract",
+  "modelUrl": "/models/bodyparts3d/urinary-tract.glb",
+  "records": [
+    {
+      "id": "bp3d:FMA15572",
+      "name": "Left ureter",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:urinary"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA15571",
+      "name": "Right ureter",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:urinary"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA19667",
+      "name": "Urethra",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:urinary"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA15900",
+      "name": "Urinary bladder",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:urinary"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    }
+  ],
+  "bindings": [
+    {
+      "meshId": "partof:FJ3144",
+      "nodeName": "partof:FJ3144__Left ureter",
+      "recordId": "bp3d:FMA15572",
+      "sourceMeshId": "FJ3144",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15572",
+      "systemIds": [
+        "system:urinary"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3146",
+      "nodeName": "partof:FJ3146__Right ureter",
+      "recordId": "bp3d:FMA15571",
+      "sourceMeshId": "FJ3146",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15571",
+      "systemIds": [
+        "system:urinary"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3148",
+      "nodeName": "partof:FJ3148__Urethra",
+      "recordId": "bp3d:FMA19667",
+      "sourceMeshId": "FJ3148",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA19667",
+      "systemIds": [
+        "system:urinary"
+      ]
+    },
+    {
+      "meshId": "partof:FJ3149",
+      "nodeName": "partof:FJ3149__Urinary bladder",
+      "recordId": "bp3d:FMA15900",
+      "sourceMeshId": "FJ3149",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA15900",
+      "systemIds": [
+        "system:urinary"
+      ]
+    }
+  ]
+}

@@ -18,7 +18,7 @@ for(const {id} of assets){
   if(!b.aliasOf)all.set(b.meshId,b);
  }
 }
-assert.equal(all.size,1016);
+assert.equal(all.size,1027);
 for(const system of bodySystems){
  const expected=[...all.values()].filter(b=>b.systemIds.includes(system.id)).map(b=>b.meshId).sort();assert.deepEqual([...system.meshIds].sort(),expected);
  assert.ok(system.coverage&&system.description);for(const assetId of system.assetIds)assert.ok(fs.existsSync(`public/models/bodyparts3d/${assetId}.glb`));
@@ -31,8 +31,8 @@ assert.equal(isStructureVisible(node,{...state,hidden:[node.id]}),false);
 assert.equal(isStructureVisible(node,{...state,assetId:'combined',hiddenLayers:['organs']}),false);
 assert.ok(isStructureVisible(node,{...state,assetId:'stomach',enabledSystems:[]}));
 assert.equal(bodySystems.find(s=>s.id==='system:endocrine').meshIds.length,1,'Duct meshes must not be inferred to be hormone-secreting tissue');
-assert.equal(new Set(assetsForSystems(bodySystems.map(s=>s.id))).size,14);
-console.log('PASS: eleven system entries, eleven partial previews, fourteen existing assets, reproducible mesh memberships, shared-system visibility and alias deduplication.');
+assert.equal(new Set(assetsForSystems(bodySystems.map(s=>s.id))).size,17);
+console.log('PASS: eleven system entries, eleven partial previews, seventeen existing assets, reproducible mesh memberships, shared-system visibility and alias deduplication.');
 // Independently check the new derivative against source coordinates and archive provenance.
 const baseline=JSON.parse(fs.readFileSync('docs/modules/01-anatomical-assets/evidence/completion-v3/compression.json'));const current=JSON.parse(fs.readFileSync('public/models/bodyparts3d/PROVENANCE.json')).records;for(const original of baseline)assert.equal(current.find(r=>r.id===original.id).sha256,original.sha256,'Existing asset bytes changed: '+original.id);
 const {GLTFLoader}=await import('three/examples/jsm/loaders/GLTFLoader.js');
@@ -51,3 +51,7 @@ const maxPointError=Math.max(...found.map(v=>Math.min(...sourcePoints.map(p=>p.d
 fs.writeFileSync('docs/modules/04-body-systems/evidence/prostate-coordinate-validation.json',JSON.stringify({sourcePoints:sourcePoints.length,exportedVertices:found.length,triangles,maxPointErrorMeters:maxPointError,toleranceMeters:1e-6,sourceIdentityVerified:true,anatomicalAcceptance:'pending'},null,2)+'\n');
 assert.equal(prepared.zeroAreaFaces,0);
 console.log(`PASS: prostate source/archive identity, ${sourcePoints.length} world-space source points, ${triangles} triangles and retained registration; anatomical review pending.`);
+
+// Verify source compound coverage and canonical bone reuse as part of system checks.
+const {execFileSync}=await import('node:child_process');
+execFileSync(process.execPath,['scripts/generate-respiratory-groups.mjs','--check'],{stdio:'inherit'});

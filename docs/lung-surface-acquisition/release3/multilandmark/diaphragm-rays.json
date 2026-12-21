@@ -1,0 +1,624 @@
+{
+  "method": "Three.js vertical rays against unchanged diaphragm; lower 30% of sampled lobe vertices; abs(x)>=20 mm. Top intersection is an engineering screening proxy, not a signed tissue-volume or clinical penetration measurement.",
+  "results": {
+    "tracheaOnly": [
+      {
+        "id": "FMA7333",
+        "lowerSurfaceSamples": 156,
+        "withinDiaphragmXYFootprint": 153,
+        "belowTopSurfaceByOver5mm": 0,
+        "maxDepthMm": 0,
+        "examples": []
+      },
+      {
+        "id": "FMA7383",
+        "lowerSurfaceSamples": 153,
+        "withinDiaphragmXYFootprint": 73,
+        "belowTopSurfaceByOver5mm": 0,
+        "maxDepthMm": 0,
+        "examples": []
+      },
+      {
+        "id": "FMA7337",
+        "lowerSurfaceSamples": 171,
+        "withinDiaphragmXYFootprint": 102,
+        "belowTopSurfaceByOver5mm": 81,
+        "maxDepthMm": 67.6542397172093,
+        "examples": [
+          {
+            "candidate": [
+              -120.0356562369332,
+              -96.97879429840143,
+              1100.1789842449869
+            ],
+            "diaphragm": [
+              -120.0356562369332,
+              -96.97879429840143,
+              1112.0698309942998
+            ],
+            "depthMm": 11.890846749312914
+          },
+          {
+            "candidate": [
+              -118.9286679496121,
+              -114.05412806589601,
+              1102.5304888950989
+            ],
+            "diaphragm": [
+              -118.9286679496121,
+              -114.05412806589601,
+              1132.1926173022148
+            ],
+            "depthMm": 29.662128407115915
+          },
+          {
+            "candidate": [
+              -119.59233647538905,
+              -119.97693734914192,
+              1103.9199943498636
+            ],
+            "diaphragm": [
+              -119.59233647538905,
+              -119.97693734914192,
+              1120.739922811703
+            ],
+            "depthMm": 16.81992846183948
+          },
+          {
+            "candidate": [
+              -119.79314798953568,
+              -124.69876156029754,
+              1105.2561310312283
+            ],
+            "diaphragm": [
+              -119.79314798953568,
+              -124.69876156029754,
+              1115.3911827802285
+            ],
+            "depthMm": 10.13505174900024
+          }
+        ]
+      },
+      {
+        "id": "FMA7370",
+        "lowerSurfaceSamples": 181,
+        "withinDiaphragmXYFootprint": 161,
+        "belowTopSurfaceByOver5mm": 2,
+        "maxDepthMm": 5.201567186115199,
+        "examples": [
+          {
+            "candidate": [
+              39.46825393017276,
+              -179.37342963130732,
+              1167.714295502825
+            ],
+            "diaphragm": [
+              39.46825393017276,
+              -179.37342963130732,
+              1172.9158626889403
+            ],
+            "depthMm": 5.201567186115199
+          },
+          {
+            "candidate": [
+              47.90325415748006,
+              -163.898130759478,
+              1169.1486657923888
+            ],
+            "diaphragm": [
+              47.90325415748006,
+              -163.898130759478,
+              1174.1768059287465
+            ],
+            "depthMm": 5.028140136357706
+          }
+        ]
+      },
+      {
+        "id": "FMA7371",
+        "lowerSurfaceSamples": 171,
+        "withinDiaphragmXYFootprint": 95,
+        "belowTopSurfaceByOver5mm": 58,
+        "maxDepthMm": 36.13965589039208,
+        "examples": [
+          {
+            "candidate": [
+              25.761745423648307,
+              -70.7393302528445,
+              1117.3183106574265
+            ],
+            "diaphragm": [
+              25.761745423648307,
+              -70.7393302528445,
+              1130.9842684360533
+            ],
+            "depthMm": 13.665957778626762
+          },
+          {
+            "candidate": [
+              30.670095049256542,
+              -58.30850570266749,
+              1108.8825398199467
+            ],
+            "diaphragm": [
+              30.670095049256542,
+              -58.30850570266749,
+              1132.4054509548678
+            ],
+            "depthMm": 23.52291113492106
+          },
+          {
+            "candidate": [
+              30.41882675203807,
+              -61.223909046883854,
+              1117.660409608041
+            ],
+            "diaphragm": [
+              30.41882675203807,
+              -61.223909046883854,
+              1135.3798275587592
+            ],
+            "depthMm": 17.719417950718253
+          },
+          {
+            "candidate": [
+              29.452620852966675,
+              -64.40952866668965,
+              1129.8997508637779
+            ],
+            "diaphragm": [
+              29.452620852966675,
+              -64.40952866668965,
+              1136.99521667151
+            ],
+            "depthMm": 7.0954658077321255
+          }
+        ]
+      }
+    ],
+    "balancedRigid": [
+      {
+        "id": "FMA7333",
+        "lowerSurfaceSamples": 147,
+        "withinDiaphragmXYFootprint": 146,
+        "belowTopSurfaceByOver5mm": 0,
+        "maxDepthMm": 0,
+        "examples": []
+      },
+      {
+        "id": "FMA7383",
+        "lowerSurfaceSamples": 150,
+        "withinDiaphragmXYFootprint": 75,
+        "belowTopSurfaceByOver5mm": 0,
+        "maxDepthMm": 0,
+        "examples": []
+      },
+      {
+        "id": "FMA7337",
+        "lowerSurfaceSamples": 178,
+        "withinDiaphragmXYFootprint": 92,
+        "belowTopSurfaceByOver5mm": 54,
+        "maxDepthMm": 44.807921987519876,
+        "examples": [
+          {
+            "candidate": [
+              -102.53397271381212,
+              -48.082704501437014,
+              1111.9487532354683
+            ],
+            "diaphragm": [
+              -102.53397271381212,
+              -48.082704501437014,
+              1118.3111980948202
+            ],
+            "depthMm": 6.362444859351854
+          },
+          {
+            "candidate": [
+              -97.03830588766125,
+              -43.73965518611524,
+              1111.5878262093804
+            ],
+            "diaphragm": [
+              -97.03830588766125,
+              -43.73965518611524,
+              1123.0766720114752
+            ],
+            "depthMm": 11.48884580209483
+          },
+          {
+            "candidate": [
+              -94.11635088874972,
+              -42.30380410665757,
+              1114.6251507862466
+            ],
+            "diaphragm": [
+              -94.11635088874972,
+              -42.30380410665757,
+              1126.1691557441184
+            ],
+            "depthMm": 11.54400495787172
+          },
+          {
+            "candidate": [
+              -93.00578984482931,
+              -43.348474400449234,
+              1128.60969581604
+            ],
+            "diaphragm": [
+              -93.00578984482931,
+              -43.348474400449234,
+              1133.7734347905052
+            ],
+            "depthMm": 5.163738974465332
+          }
+        ]
+      },
+      {
+        "id": "FMA7370",
+        "lowerSurfaceSamples": 182,
+        "withinDiaphragmXYFootprint": 181,
+        "belowTopSurfaceByOver5mm": 0,
+        "maxDepthMm": 0,
+        "examples": []
+      },
+      {
+        "id": "FMA7371",
+        "lowerSurfaceSamples": 169,
+        "withinDiaphragmXYFootprint": 110,
+        "belowTopSurfaceByOver5mm": 61,
+        "maxDepthMm": 36.84775021883797,
+        "examples": [
+          {
+            "candidate": [
+              43.86500124732073,
+              -37.146056544910806,
+              1112.019767172656
+            ],
+            "diaphragm": [
+              43.86500124732073,
+              -37.146056544910806,
+              1127.1714112452319
+            ],
+            "depthMm": 15.151644072575891
+          },
+          {
+            "candidate": [
+              51.2115470497588,
+              -36.48807318876993,
+              1119.1585525138912
+            ],
+            "diaphragm": [
+              51.2115470497588,
+              -36.48807318876993,
+              1129.85353125544
+            ],
+            "depthMm": 10.694978741548766
+          },
+          {
+            "candidate": [
+              54.37884974778206,
+              -36.02117380738369,
+              1112.4916965482987
+            ],
+            "diaphragm": [
+              54.37884974778206,
+              -36.02117380738369,
+              1129.8657063404025
+            ],
+            "depthMm": 17.374009792103834
+          },
+          {
+            "candidate": [
+              54.739573162070876,
+              -35.322482650171835,
+              1109.9526824921682
+            ],
+            "diaphragm": [
+              54.739573162070876,
+              -35.322482650171835,
+              1129.2412145372823
+            ],
+            "depthMm": 19.288532045114152
+          }
+        ]
+      }
+    ],
+    "balancedSimilarity": [
+      {
+        "id": "FMA7333",
+        "lowerSurfaceSamples": 145,
+        "withinDiaphragmXYFootprint": 145,
+        "belowTopSurfaceByOver5mm": 0,
+        "maxDepthMm": 0,
+        "examples": []
+      },
+      {
+        "id": "FMA7383",
+        "lowerSurfaceSamples": 148,
+        "withinDiaphragmXYFootprint": 136,
+        "belowTopSurfaceByOver5mm": 0,
+        "maxDepthMm": 0,
+        "examples": []
+      },
+      {
+        "id": "FMA7337",
+        "lowerSurfaceSamples": 178,
+        "withinDiaphragmXYFootprint": 125,
+        "belowTopSurfaceByOver5mm": 86,
+        "maxDepthMm": 42.146770111061414,
+        "examples": [
+          {
+            "candidate": [
+              -118.76141478744103,
+              -110.0981079440561,
+              1127.7676155222537
+            ],
+            "diaphragm": [
+              -118.76141478744103,
+              -110.0981079440561,
+              1145.3729783044394
+            ],
+            "depthMm": 17.605362782185694
+          },
+          {
+            "candidate": [
+              -118.6736769733183,
+              -108.5002654685973,
+              1130.5576114623059
+            ],
+            "diaphragm": [
+              -118.6736769733183,
+              -108.5002654685973,
+              1148.432260428005
+            ],
+            "depthMm": 17.87464896569918
+          },
+          {
+            "candidate": [
+              -117.29625105104361,
+              -95.58420711272159,
+              1120.974651864524
+            ],
+            "diaphragm": [
+              -117.29625105104361,
+              -95.58420711272159,
+              1157.3257259342283
+            ],
+            "depthMm": 36.35107406970428
+          },
+          {
+            "candidate": [
+              -117.59918961069137,
+              -99.37327958254771,
+              1124.1476176552221
+            ],
+            "diaphragm": [
+              -117.59918961069137,
+              -99.37327958254771,
+              1156.840042227891
+            ],
+            "depthMm": 32.69242457266887
+          }
+        ]
+      },
+      {
+        "id": "FMA7370",
+        "lowerSurfaceSamples": 181,
+        "withinDiaphragmXYFootprint": 181,
+        "belowTopSurfaceByOver5mm": 0,
+        "maxDepthMm": 0,
+        "examples": []
+      },
+      {
+        "id": "FMA7371",
+        "lowerSurfaceSamples": 165,
+        "withinDiaphragmXYFootprint": 139,
+        "belowTopSurfaceByOver5mm": 76,
+        "maxDepthMm": 37.410622096029556,
+        "examples": [
+          {
+            "candidate": [
+              42.095252308690746,
+              -39.988665299385076,
+              1116.8441407707453
+            ],
+            "diaphragm": [
+              42.095252308690746,
+              -39.988665299385076,
+              1129.2757944949865
+            ],
+            "depthMm": 12.431653724241187
+          },
+          {
+            "candidate": [
+              44.641426032766944,
+              -33.55917168445276,
+              1112.7354260007655
+            ],
+            "diaphragm": [
+              44.641426032766944,
+              -33.55917168445276,
+              1120.186609010536
+            ],
+            "depthMm": 7.451183009770375
+          },
+          {
+            "candidate": [
+              49.15806600165122,
+              -39.35609402269752,
+              1123.707217952194
+            ],
+            "diaphragm": [
+              49.15806600165122,
+              -39.35609402269752,
+              1131.8346787354128
+            ],
+            "depthMm": 8.127460783218794
+          },
+          {
+            "candidate": [
+              52.203043800323,
+              -38.907226836298825,
+              1117.2978436871954
+            ],
+            "diaphragm": [
+              52.203043800323,
+              -38.907226836298825,
+              1132.0154660926828
+            ],
+            "depthMm": 14.717622405487418
+          }
+        ]
+      }
+    ],
+    "sourceNativeControl": [
+      {
+        "id": "FMA7333",
+        "lowerSurfaceSamples": 153,
+        "withinDiaphragmXYFootprint": 147,
+        "belowTopSurfaceByOver5mm": 0,
+        "maxDepthMm": 0,
+        "examples": []
+      },
+      {
+        "id": "FMA7383",
+        "lowerSurfaceSamples": 155,
+        "withinDiaphragmXYFootprint": 114,
+        "belowTopSurfaceByOver5mm": 0,
+        "maxDepthMm": 0,
+        "examples": []
+      },
+      {
+        "id": "FMA7337",
+        "lowerSurfaceSamples": 174,
+        "withinDiaphragmXYFootprint": 88,
+        "belowTopSurfaceByOver5mm": 65,
+        "maxDepthMm": 42.14512385053422,
+        "examples": [
+          {
+            "candidate": [
+              -119.71299743652344,
+              -104.76699829101562,
+              1123.4200439453125
+            ],
+            "diaphragm": [
+              -119.71299743652344,
+              -104.76699829101562,
+              1165.4255660804542
+            ],
+            "depthMm": 42.005522135141746
+          },
+          {
+            "candidate": [
+              -120.39900207519531,
+              -110.76200103759766,
+              1124.43994140625
+            ],
+            "diaphragm": [
+              -120.39900207519531,
+              -110.76200103759766,
+              1165.918589656883
+            ],
+            "depthMm": 41.47864825063289
+          },
+          {
+            "candidate": [
+              -120.61699676513672,
+              -115.55699920654297,
+              1125.47998046875
+            ],
+            "diaphragm": [
+              -120.61699676513672,
+              -115.55699920654297,
+              1165.1165305684144
+            ],
+            "depthMm": 39.63655009966442
+          },
+          {
+            "candidate": [
+              -119.56999969482422,
+              -104.73600006103516,
+              1129.280029296875
+            ],
+            "diaphragm": [
+              -119.56999969482422,
+              -104.73600006103516,
+              1165.9545084921178
+            ],
+            "depthMm": 36.67447919524284
+          }
+        ]
+      },
+      {
+        "id": "FMA7370",
+        "lowerSurfaceSamples": 179,
+        "withinDiaphragmXYFootprint": 173,
+        "belowTopSurfaceByOver5mm": 0,
+        "maxDepthMm": 0,
+        "examples": []
+      },
+      {
+        "id": "FMA7371",
+        "lowerSurfaceSamples": 169,
+        "withinDiaphragmXYFootprint": 96,
+        "belowTopSurfaceByOver5mm": 48,
+        "maxDepthMm": 35.67698683074377,
+        "examples": [
+          {
+            "candidate": [
+              25.207500457763672,
+              -63.07120132446289,
+              1140.43994140625
+            ],
+            "diaphragm": [
+              25.207500457763672,
+              -63.07120132446289,
+              1150.8279498256338
+            ],
+            "depthMm": 10.388008419383823
+          },
+          {
+            "candidate": [
+              24.70949935913086,
+              -66.06089782714844,
+              1152.4599609375
+            ],
+            "diaphragm": [
+              24.70949935913086,
+              -66.06089782714844,
+              1157.9614708063373
+            ],
+            "depthMm": 5.5015098688372746
+          },
+          {
+            "candidate": [
+              29.907499313354492,
+              -53.61539840698242,
+              1141.3599853515625
+            ],
+            "diaphragm": [
+              29.907499313354492,
+              -53.61539840698242,
+              1146.4812331121798
+            ],
+            "depthMm": 5.12124776061728
+          },
+          {
+            "candidate": [
+              32.902198791503906,
+              -48.64500045776367,
+              1135.31005859375
+            ],
+            "diaphragm": [
+              32.902198791503906,
+              -48.64500045776367,
+              1141.5794667795199
+            ],
+            "depthMm": 6.269408185769862
+          }
+        ]
+      }
+    ]
+  }
+}

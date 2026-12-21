@@ -939,10 +939,20 @@
   {
     "id": "system:respiratory",
     "assetIds": [
+      "skeleton-bones",
+      "muscles",
       "right-lung",
-      "left-lung"
+      "left-lung",
+      "respiratory-airways",
+      "external-nose-components"
     ],
     "meshIds": [
+      "isa:FJ3272",
+      "isa:FJ3378",
+      "isa:FJ1451M",
+      "isa:FJ1454M",
+      "isa:FJ1455M",
+      "isa:FJ3131",
       "partof:FJ2041",
       "partof:FJ2044",
       "partof:FJ2449",
@@ -1222,7 +1232,14 @@
       "partof:FJ2962",
       "partof:FJ2963",
       "partof:FJ2964",
-      "partof:FJ2965"
+      "partof:FJ2965",
+      "partof:FJ2541",
+      "partof:FJ2450",
+      "partof:FJ2539",
+      "partof:FJ2554",
+      "partof:FJ2555",
+      "partof:FJ2556",
+      "partof:FJ2558"
     ]
   },
   {
@@ -1303,11 +1320,16 @@
     "id": "system:urinary",
     "assetIds": [
       "right-kidney",
-      "left-kidney"
+      "left-kidney",
+      "urinary-tract"
     ],
     "meshIds": [
       "partof:FJ3147",
-      "partof:FJ3145"
+      "partof:FJ3145",
+      "partof:FJ3144",
+      "partof:FJ3146",
+      "partof:FJ3148",
+      "partof:FJ3149"
     ]
   },
   {

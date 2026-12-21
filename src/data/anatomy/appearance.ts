@@ -47,7 +47,7 @@ const assetAppearance: Record<AssetId,AnatomyAppearance> = {
  skin:'skin','skeleton-bones':'bone',muscles:'muscle',heart:'heart',
  liver:'liver',brain:'brain','right-lung':'respiratory','left-lung':'respiratory',
  stomach:'stomach','right-kidney':'kidney','left-kidney':'kidney',
- spleen:'spleen',pancreas:'pancreas',prostate:'prostate',
+ spleen:'spleen',pancreas:'pancreas',prostate:'prostate','respiratory-airways':'respiratory','urinary-tract':'kidney','external-nose-components':'neutral',
 };
 export const selectionColor = '#70e0d0';
 export function appearanceForStructure(assetId:AssetId,anatomicalId:string,identityStatus:string):AnatomyAppearance {

@@ -1,0 +1,41 @@
+{
+  "method": "Deterministic unique source vertex samples; three oblique Three.js ray directions with deduplicated triangle intersections; majority inside classification and unanimity diagnostics. Not exhaustive mesh collision or clinical acceptance.",
+  "lobesVsDiaphragm": [
+    {
+      "id": "FMA7333",
+      "samples": 350,
+      "verticesInsideDiaphragm": 0,
+      "unanimous": 350
+    },
+    {
+      "id": "FMA7383",
+      "samples": 350,
+      "verticesInsideDiaphragm": 65,
+      "unanimous": 350
+    },
+    {
+      "id": "FMA7337",
+      "samples": 350,
+      "verticesInsideDiaphragm": 109,
+      "unanimous": 350
+    },
+    {
+      "id": "FMA7370",
+      "samples": 350,
+      "verticesInsideDiaphragm": 1,
+      "unanimous": 350
+    },
+    {
+      "id": "FMA7371",
+      "samples": 350,
+      "verticesInsideDiaphragm": 81,
+      "unanimous": 350
+    }
+  ],
+  "bronchiVsLobes": {
+    "samples": 600,
+    "insideAtLeastOneLobe": 585,
+    "unanimousAcrossAllLobeTests": 600,
+    "note": "Main/extrapulmonary bronchial portions are expected outside lobe volumes. No acceptance threshold inferred."
+  }
+}

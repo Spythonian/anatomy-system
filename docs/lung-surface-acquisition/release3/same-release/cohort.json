@@ -1,0 +1,208 @@
+{
+  "cohort": "BodyParts3D Release 3.0, official 20110915 archive, 99% reduction",
+  "identity": "Original FMA identities retained; separate mesh representation keys would be release3:<FMA ID>. No runtime records added.",
+  "registration": "Native source XYZ coordinates retained for every mesh; identity transform between cohort members. Viewer applies the same global (x,z,-y) axis conversion to every mesh. No per-organ fitting.",
+  "records": [
+    {
+      "id": "FMA7333",
+      "anatomicalId": "bp3d:FMA7333",
+      "publisherName": "upper lobe of right lung",
+      "sourceFile": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA7333.obj",
+      "sha256": "df7dd723ba18e8fe663152d9a22f290bb5548a12d0982e2c55416befa53c4543",
+      "triangles": 6078,
+      "vertices": 3978,
+      "exactWeldedVertices": 3045,
+      "boundaryEdgesExactWeld": 0,
+      "nonManifoldEdgesExactWeld": 0,
+      "zeroAreaTriangles": 0,
+      "boundsSourceMm": [
+        [
+          -116.002,
+          -181.058,
+          1183.27
+        ],
+        [
+          -7.12815,
+          -27.383,
+          1372.38
+        ]
+      ]
+    },
+    {
+      "id": "FMA7383",
+      "anatomicalId": "bp3d:FMA7383",
+      "publisherName": "middle lobe of lung",
+      "sourceFile": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA7383.obj",
+      "sha256": "9336a11328886cd6e3c066d216539e6e195044a5de09e817b0b6695cd2ad7724",
+      "triangles": 4694,
+      "vertices": 3726,
+      "exactWeldedVertices": 2349,
+      "boundaryEdgesExactWeld": 0,
+      "nonManifoldEdgesExactWeld": 0,
+      "zeroAreaTriangles": 0,
+      "boundsSourceMm": [
+        [
+          -121.349,
+          -197.439,
+          1160.83
+        ],
+        [
+          -5.71029,
+          -51.2323,
+          1266.29
+        ]
+      ]
+    },
+    {
+      "id": "FMA7337",
+      "anatomicalId": "bp3d:FMA7337",
+      "publisherName": "lower lobe of right lung",
+      "sourceFile": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA7337.obj",
+      "sha256": "07d009c0f8f27fe51826f7f97ed85ef2085be919ddfd7b1e760cc42ee6b79e7d",
+      "triangles": 13118,
+      "vertices": 7375,
+      "exactWeldedVertices": 6563,
+      "boundaryEdgesExactWeld": 0,
+      "nonManifoldEdgesExactWeld": 0,
+      "zeroAreaTriangles": 0,
+      "boundsSourceMm": [
+        [
+          -128.054,
+          -190.638,
+          1118.04
+        ],
+        [
+          -1.5859,
+          -16.4378,
+          1297.02
+        ]
+      ]
+    },
+    {
+      "id": "FMA7370",
+      "anatomicalId": "bp3d:FMA7370",
+      "publisherName": "upper lobe of left lung",
+      "sourceFile": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA7370.obj",
+      "sha256": "f035beaeb26687be4d480234c8a723371f08a4876b3dfabd84cb7edd5eee3e3f",
+      "triangles": 8130,
+      "vertices": 5179,
+      "exactWeldedVertices": 4071,
+      "boundaryEdgesExactWeld": 0,
+      "nonManifoldEdgesExactWeld": 0,
+      "zeroAreaTriangles": 0,
+      "boundsSourceMm": [
+        [
+          5.3392,
+          -196.705,
+          1165.47
+        ],
+        [
+          119.017,
+          -29.1877,
+          1373.47
+        ]
+      ]
+    },
+    {
+      "id": "FMA7371",
+      "anatomicalId": "bp3d:FMA7371",
+      "publisherName": "lower lobe of left lung",
+      "sourceFile": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA7371.obj",
+      "sha256": "6835d97626a8da61be4f35bcf93eb57f4019955a21ff00a7942ff2041be5392c",
+      "triangles": 8860,
+      "vertices": 6096,
+      "exactWeldedVertices": 4418,
+      "boundaryEdgesExactWeld": 0,
+      "nonManifoldEdgesExactWeld": 0,
+      "zeroAreaTriangles": 0,
+      "boundsSourceMm": [
+        [
+          16.0421,
+          -195.425,
+          1114.65
+        ],
+        [
+          125.315,
+          -17.3328,
+          1307.82
+        ]
+      ]
+    },
+    {
+      "id": "FMA7394",
+      "anatomicalId": "bp3d:FMA7394",
+      "publisherName": "trachea",
+      "sourceFile": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA7394.obj",
+      "sha256": "d73e06f844397ab38786c15f3f9538513fbe8a01126be80818d8fbb8249e1e6c",
+      "triangles": 5548,
+      "vertices": 3964,
+      "exactWeldedVertices": 2778,
+      "boundaryEdgesExactWeld": 0,
+      "nonManifoldEdgesExactWeld": 0,
+      "zeroAreaTriangles": 0,
+      "boundsSourceMm": [
+        [
+          -13.464,
+          -119.319,
+          1299.14
+        ],
+        [
+          12.2939,
+          -77.2487,
+          1416.89
+        ]
+      ]
+    },
+    {
+      "id": "FMA7409",
+      "anatomicalId": "bp3d:FMA7409",
+      "publisherName": "bronchus",
+      "sourceFile": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA7409.obj",
+      "sha256": "2e499cc854f267a36698065977fe47bc7c57c1977f0454cfb71c6997044f8bdd",
+      "triangles": 46252,
+      "vertices": 26206,
+      "exactWeldedVertices": 23140,
+      "boundaryEdgesExactWeld": 0,
+      "nonManifoldEdgesExactWeld": 0,
+      "zeroAreaTriangles": 0,
+      "boundsSourceMm": [
+        [
+          -120.522,
+          -180.697,
+          1125.14
+        ],
+        [
+          123.35,
+          -24.5331,
+          1369.83
+        ]
+      ]
+    },
+    {
+      "id": "FMA13295",
+      "anatomicalId": "bp3d:FMA13295",
+      "publisherName": "diaphragm",
+      "sourceFile": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA13295.obj",
+      "sha256": "5bf635d56658e232c8d5820ab9ad4930409adff59e1633d286941e09173edbba",
+      "triangles": 42132,
+      "vertices": 22595,
+      "exactWeldedVertices": 21064,
+      "boundaryEdgesExactWeld": 0,
+      "nonManifoldEdgesExactWeld": 0,
+      "zeroAreaTriangles": 0,
+      "boundsSourceMm": [
+        [
+          -122.653,
+          -196.966,
+          992.972
+        ],
+        [
+          120.647,
+          -32.7469,
+          1209.23
+        ]
+      ]
+    }
+  ],
+  "runtimeIntegrated": false
+}

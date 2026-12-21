@@ -1,0 +1,321 @@
+[
+  {
+    "meshIdentity": "partof:FJ2541",
+    "sourceMeshId": "FJ2541",
+    "sourceTree": "partof",
+    "anatomicalId": "bp3d:FMA7394",
+    "anatomicalName": "Trachea",
+    "sourceSha256": "52c8835575fd24c8edf2f5730b4feeb227d90b6e408b6787bfe1577e8de59b60",
+    "sourceArchiveSha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+    "sourceArchiveUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+    "validationStatus": "Engineering preview; anatomical acceptance pending",
+    "assetId": "respiratory-airways",
+    "sourceFile": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2541.obj",
+    "triangles": 4996,
+    "boundsMeters": [
+      [
+        -0.013124100000000001,
+        1.2850899999999998,
+        0.077366
+      ],
+      [
+        0.012814500000000001,
+        1.39544,
+        0.110131
+      ]
+    ],
+    "processing": "mm to m; (x,y,z) to (x,z,-y), matching existing Blender glTF; original triangle indices and corner normals retained; no recentering or repair"
+  },
+  {
+    "meshIdentity": "partof:FJ2450",
+    "sourceMeshId": "FJ2450",
+    "sourceTree": "partof",
+    "anatomicalId": "bp3d:FMA7396",
+    "anatomicalName": "Left main bronchus",
+    "sourceSha256": "452b532a41f88e702f45ce59b68d486d43e539727180d7a6a0cb9851b984ff45",
+    "sourceArchiveSha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+    "sourceArchiveUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+    "validationStatus": "Engineering preview; anatomical acceptance pending",
+    "assetId": "respiratory-airways",
+    "sourceFile": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2450.obj",
+    "triangles": 4136,
+    "boundsMeters": [
+      [
+        0.00042119600000000004,
+        1.22082,
+        0.0610014
+      ],
+      [
+        0.07234739999999999,
+        1.29671,
+        0.0933835
+      ]
+    ],
+    "processing": "mm to m; (x,y,z) to (x,z,-y), matching existing Blender glTF; original triangle indices and corner normals retained; no recentering or repair"
+  },
+  {
+    "meshIdentity": "partof:FJ2539",
+    "sourceMeshId": "FJ2539",
+    "sourceTree": "partof",
+    "anatomicalId": "bp3d:FMA68418",
+    "anatomicalName": "Right main bronchus proper",
+    "sourceSha256": "2b071dc838a14ceacc746568ec0ed0a42eb39726d07e5a6b01a848fd908501af",
+    "sourceArchiveSha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+    "sourceArchiveUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+    "validationStatus": "Engineering preview; anatomical acceptance pending",
+    "assetId": "respiratory-airways",
+    "sourceFile": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2539.obj",
+    "triangles": 4468,
+    "boundsMeters": [
+      [
+        -0.0504191,
+        1.20403,
+        0.0613287
+      ],
+      [
+        -0.000377242,
+        1.298,
+        0.0984928
+      ]
+    ],
+    "processing": "mm to m; (x,y,z) to (x,z,-y), matching existing Blender glTF; original triangle indices and corner normals retained; no recentering or repair"
+  },
+  {
+    "meshIdentity": "partof:FJ3144",
+    "sourceMeshId": "FJ3144",
+    "sourceTree": "partof",
+    "anatomicalId": "bp3d:FMA15572",
+    "anatomicalName": "Left ureter",
+    "sourceSha256": "1d18fa6fb23c41d25cc9a78e8587a128489f4eb2af1dfd46c55c024b8b55b4c5",
+    "sourceArchiveSha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+    "sourceArchiveUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+    "validationStatus": "Engineering preview; anatomical acceptance pending",
+    "assetId": "urinary-tract",
+    "sourceFile": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ3144.obj",
+    "triangles": 2062,
+    "boundsMeters": [
+      [
+        0.0232688,
+        0.818039,
+        0.061611
+      ],
+      [
+        0.07937659999999999,
+        1.07257,
+        0.11975100000000001
+      ]
+    ],
+    "processing": "mm to m; (x,y,z) to (x,z,-y), matching existing Blender glTF; original triangle indices and corner normals retained; no recentering or repair"
+  },
+  {
+    "meshIdentity": "partof:FJ3146",
+    "sourceMeshId": "FJ3146",
+    "sourceTree": "partof",
+    "anatomicalId": "bp3d:FMA15571",
+    "anatomicalName": "Right ureter",
+    "sourceSha256": "72328b8bf65ae1103fc0b4e11ef2b2c689f2dcf421c62876a0feb3c4501d4bab",
+    "sourceArchiveSha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+    "sourceArchiveUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+    "validationStatus": "Engineering preview; anatomical acceptance pending",
+    "assetId": "urinary-tract",
+    "sourceFile": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ3146.obj",
+    "triangles": 1924,
+    "boundsMeters": [
+      [
+        -0.0727935,
+        0.811203,
+        0.0603459
+      ],
+      [
+        -0.009399290000000001,
+        1.057,
+        0.11896899999999999
+      ]
+    ],
+    "processing": "mm to m; (x,y,z) to (x,z,-y), matching existing Blender glTF; original triangle indices and corner normals retained; no recentering or repair"
+  },
+  {
+    "meshIdentity": "partof:FJ3148",
+    "sourceMeshId": "FJ3148",
+    "sourceTree": "partof",
+    "anatomicalId": "bp3d:FMA19667",
+    "anatomicalName": "Urethra",
+    "sourceSha256": "cc4b6a5f88d7ddedfacc4ef55d105c1eaedc807a40af39b5c473cb6d535726c4",
+    "sourceArchiveSha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+    "sourceArchiveUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+    "validationStatus": "Engineering preview; anatomical acceptance pending",
+    "assetId": "urinary-tract",
+    "sourceFile": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ3148.obj",
+    "triangles": 440,
+    "boundsMeters": [
+      [
+        -0.00160824,
+        0.708569,
+        0.0799527
+      ],
+      [
+        0.000313633,
+        0.792512,
+        0.184174
+      ]
+    ],
+    "processing": "mm to m; (x,y,z) to (x,z,-y), matching existing Blender glTF; original triangle indices and corner normals retained; no recentering or repair"
+  },
+  {
+    "meshIdentity": "partof:FJ3149",
+    "sourceMeshId": "FJ3149",
+    "sourceTree": "partof",
+    "anatomicalId": "bp3d:FMA15900",
+    "anatomicalName": "Urinary bladder",
+    "sourceSha256": "0da39c2413c96f8b9639e68fcc08dad684450737fcb221e0f8aa72d52353e221",
+    "sourceArchiveSha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+    "sourceArchiveUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+    "validationStatus": "Engineering preview; anatomical acceptance pending",
+    "assetId": "urinary-tract",
+    "sourceFile": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ3149.obj",
+    "triangles": 226,
+    "boundsMeters": [
+      [
+        -0.0341466,
+        0.789732,
+        0.0565253
+      ],
+      [
+        0.0326238,
+        0.8299890000000001,
+        0.12824000000000002
+      ]
+    ],
+    "processing": "mm to m; (x,y,z) to (x,z,-y), matching existing Blender glTF; original triangle indices and corner normals retained; no recentering or repair"
+  },
+  {
+    "meshIdentity": "partof:FJ2554",
+    "sourceMeshId": "FJ2554",
+    "sourceTree": "partof",
+    "anatomicalId": "bp3d:FMA59505",
+    "anatomicalName": "Right major alar cartilage",
+    "sourceSha256": "78be0aad5824957ea2829bc1b11703a5129f4716010403a2c713ff069fd7af42",
+    "sourceArchiveSha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+    "sourceArchiveUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+    "validationStatus": "Engineering preview; anatomical acceptance pending",
+    "assetId": "external-nose-components",
+    "sourceFile": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2554.obj",
+    "triangles": 366,
+    "boundsMeters": [
+      [
+        -0.0150315,
+        1.47586,
+        0.172656
+      ],
+      [
+        -0.00109711,
+        1.4906400000000002,
+        0.20782499999999998
+      ]
+    ],
+    "processing": "mm to m; (x,y,z) to (x,z,-y), matching existing Blender glTF; original triangle indices and corner normals retained; no recentering or repair"
+  },
+  {
+    "meshIdentity": "partof:FJ2555",
+    "sourceMeshId": "FJ2555",
+    "sourceTree": "partof",
+    "anatomicalId": "bp3d:FMA59506",
+    "anatomicalName": "Left major alar cartilage",
+    "sourceSha256": "f83e0eee53ed4b0cc06001a02a78f24c117b585d79fbe9e01b5b719dceb34ae2",
+    "sourceArchiveSha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+    "sourceArchiveUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+    "validationStatus": "Engineering preview; anatomical acceptance pending",
+    "assetId": "external-nose-components",
+    "sourceFile": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2555.obj",
+    "triangles": 414,
+    "boundsMeters": [
+      [
+        0.000123852,
+        1.47594,
+        0.172655
+      ],
+      [
+        0.014012600000000002,
+        1.49075,
+        0.207827
+      ]
+    ],
+    "processing": "mm to m; (x,y,z) to (x,z,-y), matching existing Blender glTF; original triangle indices and corner normals retained; no recentering or repair"
+  },
+  {
+    "meshIdentity": "partof:FJ2556",
+    "sourceMeshId": "FJ2556",
+    "sourceTree": "partof",
+    "anatomicalId": "bp3d:FMA59513",
+    "anatomicalName": "Left lateral nasal cartilage",
+    "sourceSha256": "7e8128e5fc18af34077f930fa20a2b13c32196058588197bc04c99917d6a091c",
+    "sourceArchiveSha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+    "sourceArchiveUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+    "validationStatus": "Engineering preview; anatomical acceptance pending",
+    "assetId": "external-nose-components",
+    "sourceFile": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2556.obj",
+    "triangles": 424,
+    "boundsMeters": [
+      [
+        -0.000345748,
+        1.48233,
+        0.17081700000000002
+      ],
+      [
+        0.0136251,
+        1.51083,
+        0.208453
+      ]
+    ],
+    "processing": "mm to m; (x,y,z) to (x,z,-y), matching existing Blender glTF; original triangle indices and corner normals retained; no recentering or repair"
+  },
+  {
+    "meshIdentity": "partof:FJ2558",
+    "sourceMeshId": "FJ2558",
+    "sourceTree": "partof",
+    "anatomicalId": "bp3d:FMA59512",
+    "anatomicalName": "Right lateral nasal cartilage",
+    "sourceSha256": "e13cf706206ba4f0ca312e5fa1782cc4375a8198c4c1fc50151d71d59a831a49",
+    "sourceArchiveSha256": "1fba9424c85fafa28ccebf939fd4a6b36cce216f51ae5936f790b0419cccee11",
+    "sourceArchiveUrl": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/partof_BP3D_4.0_obj_99.zip",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
+    "validationStatus": "Engineering preview; anatomical acceptance pending",
+    "assetId": "external-nose-components",
+    "sourceFile": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2558.obj",
+    "triangles": 476,
+    "boundsMeters": [
+      [
+        -0.0146005,
+        1.4826300000000001,
+        0.17091
+      ],
+      [
+        -0.000818862,
+        1.5108,
+        0.208456
+      ]
+    ],
+    "processing": "mm to m; (x,y,z) to (x,z,-y), matching existing Blender glTF; original triangle indices and corner normals retained; no recentering or repair"
+  }
+]

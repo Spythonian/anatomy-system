@@ -13,6 +13,8 @@ import AnatomySearch from './anatomy-search';
 import StructureInformation from './structure-information';
 import SystemThumbnail from './system-thumbnail';
 import SystemNavigation from './system-navigation';
+import SystemAvailability from './system-availability';
+import RespiratoryGroups from './respiratory-groups';
 import {bodySystems,hasVisibleSystem,isStructureVisible} from '@/data/anatomy/systems';
 import {editorialById,modelOverviews} from '@/data/anatomy/content';
 import {assets} from '@/data/asset-catalog';
@@ -76,7 +78,7 @@ export default function Explorer({review=false}:{review?:boolean}){
     {s.selection&&<>{!organ&&!dissection&&organForSelection(s.selection)&&<Button onClick={()=>s.enterOrgan(organForSelection(s.selection)!.id)}>Explore this organ</Button>}<details className="source-details"><summary>Source identifiers</summary><p>{s.selection.anatomicalId}</p><p>{s.selection.sourceTree} / {s.selection.sourceMeshId}</p></details><div className="selection-actions"><Button aria-label="Focus selection" disabled={Boolean(selectionHidden)} onClick={()=>s.camera('Focus')}><Icon name="focus" size={17}/>Focus</Button><Button onClick={()=>s.toggle(s.selection!.id)}><Icon name={s.hidden.includes(s.selection.id)?'eye':'hide'} size={17}/>{s.hidden.includes(s.selection.id)?'Show selection':'Hide selection'}</Button></div><StructureInformation record={s.selection.record}/></>}
     {!s.selection&&pendingRecord&&<StructureInformation record={pendingRecord}/>}
     {!s.selection&&!pendingRecord&&modelOverview&&<StructureInformation record={modelOverview}/>}
-    {!s.selection&&!pendingRecord&&activeSystem&&systemRecord&&<><div className="system-fact"><Icon name="layers" size={16}/>{activeSystem.meshIds.length} structure{activeSystem.meshIds.length===1?'':'s'}<span>{s.enabledSystems.includes(activeSystem.id)?'Visible':'Hidden'}</span></div><div className="selection-actions"><Button onClick={()=>s.exploreSystem(activeSystem.id)}><Icon name="focus" size={16}/>Isolate</Button><Button onClick={()=>s.camera('Reset')}><Icon name="reset" size={16}/>Fit view</Button></div><StructureInformation record={systemRecord}/></>}
+    {!s.selection&&!pendingRecord&&activeSystem&&systemRecord&&<><div className="system-fact"><Icon name="layers" size={16}/>{activeSystem.meshIds.length} mesh components<span>{s.enabledSystems.includes(activeSystem.id)?'Visible':'Hidden'}</span></div><div className="selection-actions"><Button onClick={()=>s.exploreSystem(activeSystem.id)}><Icon name="focus" size={16}/>Isolate</Button><Button onClick={()=>s.camera('Reset')}><Icon name="reset" size={16}/>Fit view</Button></div><SystemAvailability systemId={activeSystem.id}/>{activeSystem.id==='system:respiratory'&&<RespiratoryGroups/>}<StructureInformation record={systemRecord}/></>}
     {s.selection&&modelOverview&&<Button onClick={()=>s.select(null)}>Model overview</Button>}
     {!s.selection&&!pendingRecord&&!activeSystem&&!modelOverview&&<p className="selection-hint">Select a structure on the model, or choose a body system to explore its anatomy.</p>}
     <details className="secondary-details preview-details"><summary>About the models & credits</summary>

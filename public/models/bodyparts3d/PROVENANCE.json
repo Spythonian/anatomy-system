@@ -157,6 +157,39 @@
       "sha256": "d5219a278d219511299e0f77fb62d8cf34f124722486240d60f7cd93e44db0c4",
       "bufferViewsVerifiedBitExact": 3,
       "processing": "Lossless Meshopt; no quantization, decimation, filtering, topology changes or relabeling"
+    },
+    {
+      "id": "respiratory-airways",
+      "source": "third-party/bodyparts3d/prepared/system-supplements/respiratory-airways.glb",
+      "file": "public/models/bodyparts3d/respiratory-airways.glb",
+      "sourceBytes": 347028,
+      "bytes": 189280,
+      "sourceSha256": "febf36ba839ca5f60fa53154c4b884575d3f6081b1479717d269ebf50971cbeb",
+      "sha256": "5baa938aa627abe5c5da50e2914ca1e5861ec4b3cea00a7fb8213814b2472634",
+      "bufferViewsVerifiedBitExact": 9,
+      "processing": "Lossless Meshopt; no quantization, decimation, filtering, topology changes or relabeling"
+    },
+    {
+      "id": "urinary-tract",
+      "source": "third-party/bodyparts3d/prepared/system-supplements/urinary-tract.glb",
+      "file": "public/models/bodyparts3d/urinary-tract.glb",
+      "sourceBytes": 127348,
+      "bytes": 75172,
+      "sourceSha256": "5b7972695a8db3a74d597fb59067570152521a03cbc0ea0a7a9ee6ec6587c6c9",
+      "sha256": "0b7b986cf809426c372861e5fff25a2f915a45a07b98b69815494e173a3f0a55",
+      "bufferViewsVerifiedBitExact": 12,
+      "processing": "Lossless Meshopt; no quantization, decimation, filtering, topology changes or relabeling"
+    },
+    {
+      "id": "external-nose-components",
+      "source": "third-party/bodyparts3d/prepared/system-supplements/external-nose-components.glb",
+      "file": "public/models/bodyparts3d/external-nose-components.glb",
+      "sourceBytes": 53304,
+      "bytes": 34884,
+      "sourceSha256": "75bc0567f73d483f138fb7fc28cd38d01385800715cc1150fa022af9fff54b62",
+      "sha256": "c5af067177b6b007db329213a09002de2d91ff2d786887115cdbf79efaeed1b0",
+      "bufferViewsVerifiedBitExact": 12,
+      "processing": "Lossless Meshopt; no quantization, decimation, filtering, topology changes or relabeling"
     }
   ]
 }

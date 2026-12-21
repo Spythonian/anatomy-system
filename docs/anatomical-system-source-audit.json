@@ -1,0 +1,4250 @@
+[
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ1302",
+    "conceptId": "FMA59556",
+    "name": "Left nasolacrimal duct",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ1302.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ1310",
+    "conceptId": "FMA52670",
+    "name": "Left nasociliary nerve",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ1310.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ1311",
+    "conceptId": "FMA52674",
+    "name": "Communicating branch of left nasociliary nerve with left ciliary ganglion",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ1311.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ1353",
+    "conceptId": "FMA59555",
+    "name": "Right nasolacrimal duct",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ1353.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ1361",
+    "conceptId": "FMA52669",
+    "name": "Right nasociliary nerve",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ1361.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ1362",
+    "conceptId": "FMA52673",
+    "name": "Communicating branch of right nasociliary nerve with right ciliary ganglion",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ1362.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ1451M",
+    "conceptId": "FMA9756",
+    "name": "External intercostal muscle",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ1451M.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ1451M",
+        "nodeName": "isa:FJ1451M__External intercostal muscle",
+        "recordId": "bp3d:FMA9756",
+        "sourceMeshId": "FJ1451M",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA9756",
+        "systemIds": [
+          "system:muscular",
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ1454M",
+    "conceptId": "FMA9758",
+    "name": "Innermost intercostal muscle",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ1454M.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ1454M",
+        "nodeName": "isa:FJ1454M__Innermost intercostal muscle",
+        "recordId": "bp3d:FMA9758",
+        "sourceMeshId": "FJ1454M",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA9758",
+        "systemIds": [
+          "system:muscular",
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ1455M",
+    "conceptId": "FMA9757",
+    "name": "Internal intercostal muscle",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ1455M.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ1455M",
+        "nodeName": "isa:FJ1455M__Internal intercostal muscle",
+        "recordId": "bp3d:FMA9757",
+        "sourceMeshId": "FJ1455M",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA9757",
+        "systemIds": [
+          "system:muscular",
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ1570",
+    "conceptId": "FMA13393",
+    "name": "Left scalenus anterior",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ1570.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ1570",
+        "nodeName": "isa:FJ1570__Left scalenus anterior",
+        "recordId": "bp3d:FMA13393",
+        "sourceMeshId": "FJ1570",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA13393",
+        "systemIds": [
+          "system:muscular"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ1571",
+    "conceptId": "FMA13391",
+    "name": "Left scalenus medius",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ1571.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ1571",
+        "nodeName": "isa:FJ1571__Left scalenus medius",
+        "recordId": "bp3d:FMA13391",
+        "sourceMeshId": "FJ1571",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA13391",
+        "systemIds": [
+          "system:muscular"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ1572",
+    "conceptId": "FMA13389",
+    "name": "Left scalenus posterior",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ1572.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ1572",
+        "nodeName": "isa:FJ1572__Left scalenus posterior",
+        "recordId": "bp3d:FMA13389",
+        "sourceMeshId": "FJ1572",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA13389",
+        "systemIds": [
+          "system:muscular"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ1573",
+    "conceptId": "FMA13409",
+    "name": "Left sternocleidomastoid",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ1573.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ1573",
+        "nodeName": "isa:FJ1573__Left sternocleidomastoid",
+        "recordId": "bp3d:FMA13409",
+        "sourceMeshId": "FJ1573",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA13409",
+        "systemIds": [
+          "system:muscular"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ1592",
+    "conceptId": "FMA13392",
+    "name": "Right scalenus anterior",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ1592.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ1592",
+        "nodeName": "isa:FJ1592__Right scalenus anterior",
+        "recordId": "bp3d:FMA13392",
+        "sourceMeshId": "FJ1592",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA13392",
+        "systemIds": [
+          "system:muscular"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ1593",
+    "conceptId": "FMA13390",
+    "name": "Right scalenus medius",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ1593.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ1593",
+        "nodeName": "isa:FJ1593__Right scalenus medius",
+        "recordId": "bp3d:FMA13390",
+        "sourceMeshId": "FJ1593",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA13390",
+        "systemIds": [
+          "system:muscular"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ1594",
+    "conceptId": "FMA13388",
+    "name": "Right scalenus posterior",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ1594.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ1594",
+        "nodeName": "isa:FJ1594__Right scalenus posterior",
+        "recordId": "bp3d:FMA13388",
+        "sourceMeshId": "FJ1594",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA13388",
+        "systemIds": [
+          "system:muscular"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ1595",
+    "conceptId": "FMA13408",
+    "name": "Right sternocleidomastoid",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ1595.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ1595",
+        "nodeName": "isa:FJ1595__Right sternocleidomastoid",
+        "recordId": "bp3d:FMA13408",
+        "sourceMeshId": "FJ1595",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA13408",
+        "systemIds": [
+          "system:muscular"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ1933",
+    "conceptId": "FMA68109",
+    "name": "Bronchial artery",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ1933.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2441",
+    "conceptId": "FMA68227",
+    "name": "Inferior lingular bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2441.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2442",
+    "conceptId": "FMA68230",
+    "name": "Left medial basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2442.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2443",
+    "conceptId": "FMA68222",
+    "name": "Left anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2443.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2444",
+    "conceptId": "FMA68223",
+    "name": "Left apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2444.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2445",
+    "conceptId": "FMA68232",
+    "name": "Left lateral basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2445.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2446",
+    "conceptId": "FMA68233",
+    "name": "Left posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2446.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2447",
+    "conceptId": "FMA68225",
+    "name": "Left posterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2447.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2448",
+    "conceptId": "FMA68228",
+    "name": "Left superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2448.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2449",
+    "conceptId": "FMA68215",
+    "name": "Lateral segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2449.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2450",
+    "conceptId": "FMA7396",
+    "name": "Left main bronchus",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2450.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2451",
+    "conceptId": "FMA68214",
+    "name": "Medial segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2451.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2452",
+    "conceptId": "FMA68321",
+    "name": "Right anterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2452.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2453",
+    "conceptId": "FMA68212",
+    "name": "Right anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2453.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2454",
+    "conceptId": "FMA68211",
+    "name": "Right apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2454.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2455",
+    "conceptId": "FMA68220",
+    "name": "Right lateral basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2455.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2456",
+    "conceptId": "FMA68218",
+    "name": "Right medial basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2456.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2457",
+    "conceptId": "FMA68221",
+    "name": "Right posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2457.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2458",
+    "conceptId": "FMA68213",
+    "name": "Right posterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2458.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2459",
+    "conceptId": "FMA68216",
+    "name": "Right superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2459.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2460",
+    "conceptId": "FMA68223",
+    "name": "Left apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2460.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2461",
+    "conceptId": "FMA68223",
+    "name": "Left apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2461.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2462",
+    "conceptId": "FMA68223",
+    "name": "Left apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2462.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2463",
+    "conceptId": "FMA68223",
+    "name": "Left apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2463.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2464",
+    "conceptId": "FMA68223",
+    "name": "Left apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2464.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2465",
+    "conceptId": "FMA68225",
+    "name": "Left posterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2465.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2466",
+    "conceptId": "FMA68225",
+    "name": "Left posterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2466.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2467",
+    "conceptId": "FMA68222",
+    "name": "Left anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2467.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2468",
+    "conceptId": "FMA68222",
+    "name": "Left anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2468.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2469",
+    "conceptId": "FMA68222",
+    "name": "Left anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2469.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2470",
+    "conceptId": "FMA68221",
+    "name": "Right posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2470.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2471",
+    "conceptId": "FMA68222",
+    "name": "Left anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2471.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2472",
+    "conceptId": "FMA68222",
+    "name": "Left anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2472.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2473",
+    "conceptId": "FMA68222",
+    "name": "Left anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2473.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2474",
+    "conceptId": "FMA68222",
+    "name": "Left anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2474.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2475",
+    "conceptId": "FMA68227",
+    "name": "Inferior lingular bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2475.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2476",
+    "conceptId": "FMA68226",
+    "name": "Superior lingular bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2476.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2477",
+    "conceptId": "FMA68226",
+    "name": "Superior lingular bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2477.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2478",
+    "conceptId": "FMA68226",
+    "name": "Superior lingular bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2478.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2479",
+    "conceptId": "FMA68228",
+    "name": "Left superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2479.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2480",
+    "conceptId": "FMA68228",
+    "name": "Left superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2480.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2481",
+    "conceptId": "FMA68221",
+    "name": "Right posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2481.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2482",
+    "conceptId": "FMA68228",
+    "name": "Left superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2482.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2483",
+    "conceptId": "FMA68228",
+    "name": "Left superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2483.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2484",
+    "conceptId": "FMA68228",
+    "name": "Left superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2484.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2485",
+    "conceptId": "FMA68228",
+    "name": "Left superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2485.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2486",
+    "conceptId": "FMA68221",
+    "name": "Right posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2486.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2487",
+    "conceptId": "FMA68221",
+    "name": "Right posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2487.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2488",
+    "conceptId": "FMA68218",
+    "name": "Right medial basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2488.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2489",
+    "conceptId": "FMA68221",
+    "name": "Right posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2489.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2490",
+    "conceptId": "FMA68220",
+    "name": "Right lateral basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2490.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2491",
+    "conceptId": "FMA68220",
+    "name": "Right lateral basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2491.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2492",
+    "conceptId": "FMA68220",
+    "name": "Right lateral basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2492.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2493",
+    "conceptId": "FMA68321",
+    "name": "Right anterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2493.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2494",
+    "conceptId": "FMA68321",
+    "name": "Right anterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2494.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2495",
+    "conceptId": "FMA68216",
+    "name": "Right superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2495.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2496",
+    "conceptId": "FMA68216",
+    "name": "Right superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2496.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2497",
+    "conceptId": "FMA68216",
+    "name": "Right superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2497.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2498",
+    "conceptId": "FMA68216",
+    "name": "Right superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2498.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2499",
+    "conceptId": "FMA68216",
+    "name": "Right superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2499.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2500",
+    "conceptId": "FMA68216",
+    "name": "Right superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2500.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2501",
+    "conceptId": "FMA68216",
+    "name": "Right superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2501.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2502",
+    "conceptId": "FMA68216",
+    "name": "Right superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2502.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2503",
+    "conceptId": "FMA68215",
+    "name": "Lateral segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2503.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2504",
+    "conceptId": "FMA68215",
+    "name": "Lateral segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2504.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2505",
+    "conceptId": "FMA68215",
+    "name": "Lateral segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2505.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2506",
+    "conceptId": "FMA68214",
+    "name": "Medial segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2506.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2507",
+    "conceptId": "FMA68214",
+    "name": "Medial segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2507.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2508",
+    "conceptId": "FMA68214",
+    "name": "Medial segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2508.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2509",
+    "conceptId": "FMA68212",
+    "name": "Right anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2509.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2510",
+    "conceptId": "FMA68212",
+    "name": "Right anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2510.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2511",
+    "conceptId": "FMA68212",
+    "name": "Right anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2511.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2512",
+    "conceptId": "FMA68212",
+    "name": "Right anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2512.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2513",
+    "conceptId": "FMA68212",
+    "name": "Right anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2513.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2514",
+    "conceptId": "FMA68212",
+    "name": "Right anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2514.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2515",
+    "conceptId": "FMA68213",
+    "name": "Right posterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2515.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2516",
+    "conceptId": "FMA68213",
+    "name": "Right posterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2516.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2517",
+    "conceptId": "FMA68213",
+    "name": "Right posterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2517.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2518",
+    "conceptId": "FMA68213",
+    "name": "Right posterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2518.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2519",
+    "conceptId": "FMA68213",
+    "name": "Right posterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2519.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2520",
+    "conceptId": "FMA68211",
+    "name": "Right apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2520.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2521",
+    "conceptId": "FMA68211",
+    "name": "Right apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2521.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2522",
+    "conceptId": "FMA68211",
+    "name": "Right apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2522.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2523",
+    "conceptId": "FMA68211",
+    "name": "Right apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2523.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2524",
+    "conceptId": "FMA68211",
+    "name": "Right apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2524.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2525",
+    "conceptId": "FMA68211",
+    "name": "Right apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2525.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2526",
+    "conceptId": "FMA68211",
+    "name": "Right apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2526.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2527",
+    "conceptId": "FMA68233",
+    "name": "Left posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2527.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2528",
+    "conceptId": "FMA68233",
+    "name": "Left posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2528.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2529",
+    "conceptId": "FMA68233",
+    "name": "Left posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2529.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2530",
+    "conceptId": "FMA68233",
+    "name": "Left posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2530.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2531",
+    "conceptId": "FMA68233",
+    "name": "Left posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2531.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2532",
+    "conceptId": "FMA68232",
+    "name": "Left lateral basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2532.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2533",
+    "conceptId": "FMA68232",
+    "name": "Left lateral basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2533.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2534",
+    "conceptId": "FMA68232",
+    "name": "Left lateral basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2534.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2535",
+    "conceptId": "FMA68231",
+    "name": "Left anterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2535.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2536",
+    "conceptId": "FMA68231",
+    "name": "Left anterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2536.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2537",
+    "conceptId": "FMA68230",
+    "name": "Left medial basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2537.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2538",
+    "conceptId": "FMA68231",
+    "name": "Left anterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2538.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2539",
+    "conceptId": "FMA68418",
+    "name": "Right main bronchus proper",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2539.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2540",
+    "conceptId": "FMA68226",
+    "name": "Superior lingular bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2540.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2541",
+    "conceptId": "FMA7394",
+    "name": "Trachea",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2541.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2556",
+    "conceptId": "FMA59513",
+    "name": "Left lateral nasal cartilage",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2556.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2557",
+    "conceptId": "FMA59503",
+    "name": "Septal nasal cartilage",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2557.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2558",
+    "conceptId": "FMA59512",
+    "name": "Right lateral nasal cartilage",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2558.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2655",
+    "conceptId": "FMA4706",
+    "name": "Coronary sinus",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2655.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2740",
+    "conceptId": "FMA46636",
+    "name": "Left inferior pharyngeal constrictor",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2740.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ2740",
+        "nodeName": "isa:FJ2740__Left inferior pharyngeal constrictor",
+        "recordId": "bp3d:FMA46636",
+        "sourceMeshId": "FJ2740",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA46636",
+        "systemIds": [
+          "system:muscular"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2742",
+    "conceptId": "FMA46633",
+    "name": "Right middle pharyngeal constrictor",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2742.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ2742",
+        "nodeName": "isa:FJ2742__Right middle pharyngeal constrictor",
+        "recordId": "bp3d:FMA46633",
+        "sourceMeshId": "FJ2742",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA46633",
+        "systemIds": [
+          "system:muscular"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2743",
+    "conceptId": "FMA46672",
+    "name": "Left palatopharyngeus",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2743.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ2743",
+        "nodeName": "isa:FJ2743__Left palatopharyngeus",
+        "recordId": "bp3d:FMA46672",
+        "sourceMeshId": "FJ2743",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA46672",
+        "systemIds": [
+          "system:muscular"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2745",
+    "conceptId": "FMA46670",
+    "name": "Left salpingopharyngeus",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2745.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ2745",
+        "nodeName": "isa:FJ2745__Left salpingopharyngeus",
+        "recordId": "bp3d:FMA46670",
+        "sourceMeshId": "FJ2745",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA46670",
+        "systemIds": [
+          "system:muscular"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2746",
+    "conceptId": "FMA46668",
+    "name": "Left stylopharyngeus",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2746.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ2746",
+        "nodeName": "isa:FJ2746__Left stylopharyngeus",
+        "recordId": "bp3d:FMA46668",
+        "sourceMeshId": "FJ2746",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA46668",
+        "systemIds": [
+          "system:muscular"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2747",
+    "conceptId": "FMA46632",
+    "name": "Left superior pharyngeal constrictor",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2747.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ2747",
+        "nodeName": "isa:FJ2747__Left superior pharyngeal constrictor",
+        "recordId": "bp3d:FMA46632",
+        "sourceMeshId": "FJ2747",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA46632",
+        "systemIds": [
+          "system:muscular"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2749",
+    "conceptId": "FMA55077",
+    "name": "Pharyngeal raphe",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2749.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2752",
+    "conceptId": "FMA46635",
+    "name": "Right inferior pharyngeal constrictor",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2752.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ2752",
+        "nodeName": "isa:FJ2752__Right inferior pharyngeal constrictor",
+        "recordId": "bp3d:FMA46635",
+        "sourceMeshId": "FJ2752",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA46635",
+        "systemIds": [
+          "system:muscular"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2754",
+    "conceptId": "FMA46634",
+    "name": "Left middle pharyngeal constrictor",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2754.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ2754",
+        "nodeName": "isa:FJ2754__Left middle pharyngeal constrictor",
+        "recordId": "bp3d:FMA46634",
+        "sourceMeshId": "FJ2754",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA46634",
+        "systemIds": [
+          "system:muscular"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2755",
+    "conceptId": "FMA46671",
+    "name": "Right palatopharyngeus",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2755.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ2755",
+        "nodeName": "isa:FJ2755__Right palatopharyngeus",
+        "recordId": "bp3d:FMA46671",
+        "sourceMeshId": "FJ2755",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA46671",
+        "systemIds": [
+          "system:muscular"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2757",
+    "conceptId": "FMA46669",
+    "name": "Right salpingopharyngeus",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2757.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ2757",
+        "nodeName": "isa:FJ2757__Right salpingopharyngeus",
+        "recordId": "bp3d:FMA46669",
+        "sourceMeshId": "FJ2757",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA46669",
+        "systemIds": [
+          "system:muscular"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2758",
+    "conceptId": "FMA46667",
+    "name": "Right stylopharyngeus",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2758.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ2758",
+        "nodeName": "isa:FJ2758__Right stylopharyngeus",
+        "recordId": "bp3d:FMA46667",
+        "sourceMeshId": "FJ2758",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA46667",
+        "systemIds": [
+          "system:muscular"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ2759",
+    "conceptId": "FMA46631",
+    "name": "Right superior pharyngeal constrictor",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ2759.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ2759",
+        "nodeName": "isa:FJ2759__Right superior pharyngeal constrictor",
+        "recordId": "bp3d:FMA46631",
+        "sourceMeshId": "FJ2759",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA46631",
+        "systemIds": [
+          "system:muscular"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ3131",
+    "conceptId": "FMA13295",
+    "name": "Diaphragm",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ3131.obj",
+    "bindings": [
+      {
+        "assetId": "muscles",
+        "meshId": "isa:FJ3131",
+        "nodeName": "isa:FJ3131__Diaphragm",
+        "recordId": "bp3d:FMA13295",
+        "sourceMeshId": "FJ3131",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA13295",
+        "systemIds": [
+          "system:muscular",
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ3144",
+    "conceptId": "FMA15572",
+    "name": "Left ureter",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ3144.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ3145",
+    "conceptId": "FMA7205",
+    "name": "Left kidney",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ3145.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ3146",
+    "conceptId": "FMA15571",
+    "name": "Right ureter",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ3146.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ3147",
+    "conceptId": "FMA7204",
+    "name": "Right kidney",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ3147.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ3148",
+    "conceptId": "FMA19667",
+    "name": "Urethra",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ3148.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ3149",
+    "conceptId": "FMA15900",
+    "name": "Urinary bladder",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ3149.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ3263",
+    "conceptId": "FMA54738",
+    "name": "Left inferior nasal concha",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ3263.obj",
+    "bindings": [
+      {
+        "assetId": "skeleton-bones",
+        "meshId": "isa:FJ3263",
+        "nodeName": "isa:FJ3263__Left inferior nasal concha",
+        "recordId": "bp3d:FMA54738",
+        "sourceMeshId": "FJ3263",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA54738",
+        "systemIds": [
+          "system:skeletal"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ3272",
+    "conceptId": "FMA53648",
+    "name": "Left nasal bone",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ3272.obj",
+    "bindings": [
+      {
+        "assetId": "skeleton-bones",
+        "meshId": "isa:FJ3272",
+        "nodeName": "isa:FJ3272__Left nasal bone",
+        "recordId": "bp3d:FMA53648",
+        "sourceMeshId": "FJ3272",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA53648",
+        "systemIds": [
+          "system:respiratory",
+          "system:skeletal"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ3369",
+    "conceptId": "FMA54737",
+    "name": "Right inferior nasal concha",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ3369.obj",
+    "bindings": [
+      {
+        "assetId": "skeleton-bones",
+        "meshId": "isa:FJ3369",
+        "nodeName": "isa:FJ3369__Right inferior nasal concha",
+        "recordId": "bp3d:FMA54737",
+        "sourceMeshId": "FJ3369",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA54737",
+        "systemIds": [
+          "system:skeletal"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ3378",
+    "conceptId": "FMA53647",
+    "name": "Right nasal bone",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ3378.obj",
+    "bindings": [
+      {
+        "assetId": "skeleton-bones",
+        "meshId": "isa:FJ3378",
+        "nodeName": "isa:FJ3378__Right nasal bone",
+        "recordId": "bp3d:FMA53647",
+        "sourceMeshId": "FJ3378",
+        "sourceTree": "isa",
+        "sourceAnatomicalId": "bp3d:FMA53647",
+        "systemIds": [
+          "system:respiratory",
+          "system:skeletal"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ3418",
+    "conceptId": "FMA14177",
+    "name": "Bronchial branch of arch of aorta",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ3418.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ3481",
+    "conceptId": "FMA70493",
+    "name": "Ureteric segment of left renal artery",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ3481.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ3581",
+    "conceptId": "FMA70492",
+    "name": "Ureteric segment of right renal artery",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ3581.obj",
+    "bindings": []
+  },
+  {
+    "tree": "isa",
+    "meshId": "isa:FJ3582",
+    "conceptId": "FMA70492",
+    "name": "Ureteric segment of right renal artery",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/isa-v1/meshes/FJ3582.obj",
+    "bindings": []
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ1302",
+    "conceptId": "FMA59556",
+    "name": "Left nasolacrimal duct",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ1302.obj",
+    "bindings": []
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ1353",
+    "conceptId": "FMA59555",
+    "name": "Right nasolacrimal duct",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ1353.obj",
+    "bindings": []
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2441",
+    "conceptId": "FMA68227",
+    "name": "Inferior lingular bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2441.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2441",
+        "nodeName": "partof:FJ2441__Inferior lingular bronchial tree",
+        "recordId": "bp3d:FMA68227",
+        "sourceMeshId": "FJ2441",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68227",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2442",
+    "conceptId": "FMA68230",
+    "name": "Left medial basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2442.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2442",
+        "nodeName": "partof:FJ2442__Left medial basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68230",
+        "sourceMeshId": "FJ2442",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68230",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2443",
+    "conceptId": "FMA68222",
+    "name": "Left anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2443.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2443",
+        "nodeName": "partof:FJ2443__Left anterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68222",
+        "sourceMeshId": "FJ2443",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68222",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2444",
+    "conceptId": "FMA68223",
+    "name": "Left apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2444.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2444",
+        "nodeName": "partof:FJ2444__Left apical segmental bronchial tree",
+        "recordId": "bp3d:FMA68223",
+        "sourceMeshId": "FJ2444",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68223",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2445",
+    "conceptId": "FMA68232",
+    "name": "Left lateral basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2445.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2445",
+        "nodeName": "partof:FJ2445__Left lateral basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68232",
+        "sourceMeshId": "FJ2445",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68232",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2446",
+    "conceptId": "FMA68233",
+    "name": "Left posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2446.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2446",
+        "nodeName": "partof:FJ2446__Left posterior basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68233",
+        "sourceMeshId": "FJ2446",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68233",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2447",
+    "conceptId": "FMA68225",
+    "name": "Left posterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2447.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2447",
+        "nodeName": "partof:FJ2447__Left posterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68225",
+        "sourceMeshId": "FJ2447",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68225",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2448",
+    "conceptId": "FMA68228",
+    "name": "Left superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2448.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2448",
+        "nodeName": "partof:FJ2448__Left superior segmental bronchial tree",
+        "recordId": "bp3d:FMA68228",
+        "sourceMeshId": "FJ2448",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68228",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2449",
+    "conceptId": "FMA68215",
+    "name": "Lateral segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2449.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2449",
+        "nodeName": "partof:FJ2449__Lateral segmental bronchial tree",
+        "recordId": "bp3d:FMA68215",
+        "sourceMeshId": "FJ2449",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68215",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2450",
+    "conceptId": "FMA7396",
+    "name": "Left main bronchus",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2450.obj",
+    "bindings": [
+      {
+        "assetId": "respiratory-airways",
+        "meshId": "partof:FJ2450",
+        "nodeName": "partof:FJ2450__Left main bronchus",
+        "recordId": "bp3d:FMA7396",
+        "sourceMeshId": "FJ2450",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA7396",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2451",
+    "conceptId": "FMA68214",
+    "name": "Medial segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2451.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2451",
+        "nodeName": "partof:FJ2451__Medial segmental bronchial tree",
+        "recordId": "bp3d:FMA68214",
+        "sourceMeshId": "FJ2451",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68214",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2452",
+    "conceptId": "FMA68321",
+    "name": "Right anterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2452.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2452",
+        "nodeName": "partof:FJ2452__Right anterior basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68321",
+        "sourceMeshId": "FJ2452",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68321",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2453",
+    "conceptId": "FMA68212",
+    "name": "Right anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2453.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2453",
+        "nodeName": "partof:FJ2453__Right anterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68212",
+        "sourceMeshId": "FJ2453",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68212",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2454",
+    "conceptId": "FMA68211",
+    "name": "Right apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2454.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2454",
+        "nodeName": "partof:FJ2454__Right apical segmental bronchial tree",
+        "recordId": "bp3d:FMA68211",
+        "sourceMeshId": "FJ2454",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68211",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2455",
+    "conceptId": "FMA68220",
+    "name": "Right lateral basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2455.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2455",
+        "nodeName": "partof:FJ2455__Right lateral basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68220",
+        "sourceMeshId": "FJ2455",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68220",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2456",
+    "conceptId": "FMA68218",
+    "name": "Right medial basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2456.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2456",
+        "nodeName": "partof:FJ2456__Right medial basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68218",
+        "sourceMeshId": "FJ2456",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68218",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2457",
+    "conceptId": "FMA68221",
+    "name": "Right posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2457.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2457",
+        "nodeName": "partof:FJ2457__Right posterior basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68221",
+        "sourceMeshId": "FJ2457",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68221",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2458",
+    "conceptId": "FMA68213",
+    "name": "Right posterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2458.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2458",
+        "nodeName": "partof:FJ2458__Right posterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68213",
+        "sourceMeshId": "FJ2458",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68213",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2459",
+    "conceptId": "FMA68216",
+    "name": "Right superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2459.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2459",
+        "nodeName": "partof:FJ2459__Right superior segmental bronchial tree",
+        "recordId": "bp3d:FMA68216",
+        "sourceMeshId": "FJ2459",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68216",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2460",
+    "conceptId": "FMA68223",
+    "name": "Left apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2460.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2460",
+        "nodeName": "partof:FJ2460__Left apical segmental bronchial tree",
+        "recordId": "bp3d:FMA68223",
+        "sourceMeshId": "FJ2460",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68223",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2461",
+    "conceptId": "FMA68223",
+    "name": "Left apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2461.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2461",
+        "nodeName": "partof:FJ2461__Left apical segmental bronchial tree",
+        "recordId": "bp3d:FMA68223",
+        "sourceMeshId": "FJ2461",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68223",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2462",
+    "conceptId": "FMA68223",
+    "name": "Left apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2462.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2462",
+        "nodeName": "partof:FJ2462__Left apical segmental bronchial tree",
+        "recordId": "bp3d:FMA68223",
+        "sourceMeshId": "FJ2462",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68223",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2463",
+    "conceptId": "FMA68223",
+    "name": "Left apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2463.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2463",
+        "nodeName": "partof:FJ2463__Left apical segmental bronchial tree",
+        "recordId": "bp3d:FMA68223",
+        "sourceMeshId": "FJ2463",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68223",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2464",
+    "conceptId": "FMA68223",
+    "name": "Left apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2464.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2464",
+        "nodeName": "partof:FJ2464__Left apical segmental bronchial tree",
+        "recordId": "bp3d:FMA68223",
+        "sourceMeshId": "FJ2464",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68223",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2465",
+    "conceptId": "FMA68225",
+    "name": "Left posterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2465.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2465",
+        "nodeName": "partof:FJ2465__Left posterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68225",
+        "sourceMeshId": "FJ2465",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68225",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2466",
+    "conceptId": "FMA68225",
+    "name": "Left posterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2466.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2466",
+        "nodeName": "partof:FJ2466__Left posterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68225",
+        "sourceMeshId": "FJ2466",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68225",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2467",
+    "conceptId": "FMA68222",
+    "name": "Left anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2467.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2467",
+        "nodeName": "partof:FJ2467__Left anterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68222",
+        "sourceMeshId": "FJ2467",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68222",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2468",
+    "conceptId": "FMA68222",
+    "name": "Left anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2468.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2468",
+        "nodeName": "partof:FJ2468__Left anterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68222",
+        "sourceMeshId": "FJ2468",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68222",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2469",
+    "conceptId": "FMA68222",
+    "name": "Left anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2469.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2469",
+        "nodeName": "partof:FJ2469__Left anterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68222",
+        "sourceMeshId": "FJ2469",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68222",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2470",
+    "conceptId": "FMA68221",
+    "name": "Right posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2470.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2470",
+        "nodeName": "partof:FJ2470__Right posterior basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68221",
+        "sourceMeshId": "FJ2470",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68221",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2471",
+    "conceptId": "FMA68222",
+    "name": "Left anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2471.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2471",
+        "nodeName": "partof:FJ2471__Left anterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68222",
+        "sourceMeshId": "FJ2471",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68222",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2472",
+    "conceptId": "FMA68222",
+    "name": "Left anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2472.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2472",
+        "nodeName": "partof:FJ2472__Left anterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68222",
+        "sourceMeshId": "FJ2472",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68222",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2473",
+    "conceptId": "FMA68222",
+    "name": "Left anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2473.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2473",
+        "nodeName": "partof:FJ2473__Left anterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68222",
+        "sourceMeshId": "FJ2473",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68222",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2474",
+    "conceptId": "FMA68222",
+    "name": "Left anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2474.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2474",
+        "nodeName": "partof:FJ2474__Left anterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68222",
+        "sourceMeshId": "FJ2474",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68222",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2475",
+    "conceptId": "FMA68227",
+    "name": "Inferior lingular bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2475.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2475",
+        "nodeName": "partof:FJ2475__Inferior lingular bronchial tree",
+        "recordId": "bp3d:FMA68227",
+        "sourceMeshId": "FJ2475",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68227",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2476",
+    "conceptId": "FMA68226",
+    "name": "Superior lingular bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2476.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2476",
+        "nodeName": "partof:FJ2476__Superior lingular bronchial tree",
+        "recordId": "bp3d:FMA68226",
+        "sourceMeshId": "FJ2476",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68226",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2477",
+    "conceptId": "FMA68226",
+    "name": "Superior lingular bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2477.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2477",
+        "nodeName": "partof:FJ2477__Superior lingular bronchial tree",
+        "recordId": "bp3d:FMA68226",
+        "sourceMeshId": "FJ2477",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68226",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2478",
+    "conceptId": "FMA68226",
+    "name": "Superior lingular bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2478.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2478",
+        "nodeName": "partof:FJ2478__Superior lingular bronchial tree",
+        "recordId": "bp3d:FMA68226",
+        "sourceMeshId": "FJ2478",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68226",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2479",
+    "conceptId": "FMA68228",
+    "name": "Left superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2479.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2479",
+        "nodeName": "partof:FJ2479__Left superior segmental bronchial tree",
+        "recordId": "bp3d:FMA68228",
+        "sourceMeshId": "FJ2479",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68228",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2480",
+    "conceptId": "FMA68228",
+    "name": "Left superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2480.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2480",
+        "nodeName": "partof:FJ2480__Left superior segmental bronchial tree",
+        "recordId": "bp3d:FMA68228",
+        "sourceMeshId": "FJ2480",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68228",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2481",
+    "conceptId": "FMA68221",
+    "name": "Right posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2481.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2481",
+        "nodeName": "partof:FJ2481__Right posterior basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68221",
+        "sourceMeshId": "FJ2481",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68221",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2482",
+    "conceptId": "FMA68228",
+    "name": "Left superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2482.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2482",
+        "nodeName": "partof:FJ2482__Left superior segmental bronchial tree",
+        "recordId": "bp3d:FMA68228",
+        "sourceMeshId": "FJ2482",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68228",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2483",
+    "conceptId": "FMA68228",
+    "name": "Left superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2483.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2483",
+        "nodeName": "partof:FJ2483__Left superior segmental bronchial tree",
+        "recordId": "bp3d:FMA68228",
+        "sourceMeshId": "FJ2483",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68228",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2484",
+    "conceptId": "FMA68228",
+    "name": "Left superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2484.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2484",
+        "nodeName": "partof:FJ2484__Left superior segmental bronchial tree",
+        "recordId": "bp3d:FMA68228",
+        "sourceMeshId": "FJ2484",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68228",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2485",
+    "conceptId": "FMA68228",
+    "name": "Left superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2485.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2485",
+        "nodeName": "partof:FJ2485__Left superior segmental bronchial tree",
+        "recordId": "bp3d:FMA68228",
+        "sourceMeshId": "FJ2485",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68228",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2486",
+    "conceptId": "FMA68221",
+    "name": "Right posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2486.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2486",
+        "nodeName": "partof:FJ2486__Right posterior basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68221",
+        "sourceMeshId": "FJ2486",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68221",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2487",
+    "conceptId": "FMA68221",
+    "name": "Right posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2487.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2487",
+        "nodeName": "partof:FJ2487__Right posterior basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68221",
+        "sourceMeshId": "FJ2487",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68221",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2488",
+    "conceptId": "FMA68218",
+    "name": "Right medial basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2488.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2488",
+        "nodeName": "partof:FJ2488__Right medial basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68218",
+        "sourceMeshId": "FJ2488",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68218",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2489",
+    "conceptId": "FMA68221",
+    "name": "Right posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2489.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2489",
+        "nodeName": "partof:FJ2489__Right posterior basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68221",
+        "sourceMeshId": "FJ2489",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68221",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2490",
+    "conceptId": "FMA68220",
+    "name": "Right lateral basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2490.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2490",
+        "nodeName": "partof:FJ2490__Right lateral basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68220",
+        "sourceMeshId": "FJ2490",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68220",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2491",
+    "conceptId": "FMA68220",
+    "name": "Right lateral basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2491.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2491",
+        "nodeName": "partof:FJ2491__Right lateral basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68220",
+        "sourceMeshId": "FJ2491",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68220",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2492",
+    "conceptId": "FMA68220",
+    "name": "Right lateral basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2492.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2492",
+        "nodeName": "partof:FJ2492__Right lateral basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68220",
+        "sourceMeshId": "FJ2492",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68220",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2493",
+    "conceptId": "FMA68321",
+    "name": "Right anterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2493.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2493",
+        "nodeName": "partof:FJ2493__Right anterior basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68321",
+        "sourceMeshId": "FJ2493",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68321",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2494",
+    "conceptId": "FMA68321",
+    "name": "Right anterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2494.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2494",
+        "nodeName": "partof:FJ2494__Right anterior basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68321",
+        "sourceMeshId": "FJ2494",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68321",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2495",
+    "conceptId": "FMA68216",
+    "name": "Right superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2495.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2495",
+        "nodeName": "partof:FJ2495__Right superior segmental bronchial tree",
+        "recordId": "bp3d:FMA68216",
+        "sourceMeshId": "FJ2495",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68216",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2496",
+    "conceptId": "FMA68216",
+    "name": "Right superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2496.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2496",
+        "nodeName": "partof:FJ2496__Right superior segmental bronchial tree",
+        "recordId": "bp3d:FMA68216",
+        "sourceMeshId": "FJ2496",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68216",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2497",
+    "conceptId": "FMA68216",
+    "name": "Right superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2497.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2497",
+        "nodeName": "partof:FJ2497__Right superior segmental bronchial tree",
+        "recordId": "bp3d:FMA68216",
+        "sourceMeshId": "FJ2497",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68216",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2498",
+    "conceptId": "FMA68216",
+    "name": "Right superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2498.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2498",
+        "nodeName": "partof:FJ2498__Right superior segmental bronchial tree",
+        "recordId": "bp3d:FMA68216",
+        "sourceMeshId": "FJ2498",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68216",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2499",
+    "conceptId": "FMA68216",
+    "name": "Right superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2499.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2499",
+        "nodeName": "partof:FJ2499__Right superior segmental bronchial tree",
+        "recordId": "bp3d:FMA68216",
+        "sourceMeshId": "FJ2499",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68216",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2500",
+    "conceptId": "FMA68216",
+    "name": "Right superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2500.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2500",
+        "nodeName": "partof:FJ2500__Right superior segmental bronchial tree",
+        "recordId": "bp3d:FMA68216",
+        "sourceMeshId": "FJ2500",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68216",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2501",
+    "conceptId": "FMA68216",
+    "name": "Right superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2501.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2501",
+        "nodeName": "partof:FJ2501__Right superior segmental bronchial tree",
+        "recordId": "bp3d:FMA68216",
+        "sourceMeshId": "FJ2501",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68216",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2502",
+    "conceptId": "FMA68216",
+    "name": "Right superior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2502.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2502",
+        "nodeName": "partof:FJ2502__Right superior segmental bronchial tree",
+        "recordId": "bp3d:FMA68216",
+        "sourceMeshId": "FJ2502",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68216",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2503",
+    "conceptId": "FMA68215",
+    "name": "Lateral segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2503.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2503",
+        "nodeName": "partof:FJ2503__Lateral segmental bronchial tree",
+        "recordId": "bp3d:FMA68215",
+        "sourceMeshId": "FJ2503",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68215",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2504",
+    "conceptId": "FMA68215",
+    "name": "Lateral segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2504.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2504",
+        "nodeName": "partof:FJ2504__Lateral segmental bronchial tree",
+        "recordId": "bp3d:FMA68215",
+        "sourceMeshId": "FJ2504",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68215",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2505",
+    "conceptId": "FMA68215",
+    "name": "Lateral segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2505.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2505",
+        "nodeName": "partof:FJ2505__Lateral segmental bronchial tree",
+        "recordId": "bp3d:FMA68215",
+        "sourceMeshId": "FJ2505",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68215",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2506",
+    "conceptId": "FMA68214",
+    "name": "Medial segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2506.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2506",
+        "nodeName": "partof:FJ2506__Medial segmental bronchial tree",
+        "recordId": "bp3d:FMA68214",
+        "sourceMeshId": "FJ2506",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68214",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2507",
+    "conceptId": "FMA68214",
+    "name": "Medial segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2507.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2507",
+        "nodeName": "partof:FJ2507__Medial segmental bronchial tree",
+        "recordId": "bp3d:FMA68214",
+        "sourceMeshId": "FJ2507",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68214",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2508",
+    "conceptId": "FMA68214",
+    "name": "Medial segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2508.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2508",
+        "nodeName": "partof:FJ2508__Medial segmental bronchial tree",
+        "recordId": "bp3d:FMA68214",
+        "sourceMeshId": "FJ2508",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68214",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2509",
+    "conceptId": "FMA68212",
+    "name": "Right anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2509.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2509",
+        "nodeName": "partof:FJ2509__Right anterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68212",
+        "sourceMeshId": "FJ2509",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68212",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2510",
+    "conceptId": "FMA68212",
+    "name": "Right anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2510.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2510",
+        "nodeName": "partof:FJ2510__Right anterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68212",
+        "sourceMeshId": "FJ2510",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68212",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2511",
+    "conceptId": "FMA68212",
+    "name": "Right anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2511.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2511",
+        "nodeName": "partof:FJ2511__Right anterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68212",
+        "sourceMeshId": "FJ2511",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68212",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2512",
+    "conceptId": "FMA68212",
+    "name": "Right anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2512.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2512",
+        "nodeName": "partof:FJ2512__Right anterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68212",
+        "sourceMeshId": "FJ2512",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68212",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2513",
+    "conceptId": "FMA68212",
+    "name": "Right anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2513.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2513",
+        "nodeName": "partof:FJ2513__Right anterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68212",
+        "sourceMeshId": "FJ2513",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68212",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2514",
+    "conceptId": "FMA68212",
+    "name": "Right anterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2514.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2514",
+        "nodeName": "partof:FJ2514__Right anterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68212",
+        "sourceMeshId": "FJ2514",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68212",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2515",
+    "conceptId": "FMA68213",
+    "name": "Right posterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2515.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2515",
+        "nodeName": "partof:FJ2515__Right posterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68213",
+        "sourceMeshId": "FJ2515",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68213",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2516",
+    "conceptId": "FMA68213",
+    "name": "Right posterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2516.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2516",
+        "nodeName": "partof:FJ2516__Right posterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68213",
+        "sourceMeshId": "FJ2516",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68213",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2517",
+    "conceptId": "FMA68213",
+    "name": "Right posterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2517.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2517",
+        "nodeName": "partof:FJ2517__Right posterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68213",
+        "sourceMeshId": "FJ2517",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68213",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2518",
+    "conceptId": "FMA68213",
+    "name": "Right posterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2518.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2518",
+        "nodeName": "partof:FJ2518__Right posterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68213",
+        "sourceMeshId": "FJ2518",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68213",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2519",
+    "conceptId": "FMA68213",
+    "name": "Right posterior segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2519.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2519",
+        "nodeName": "partof:FJ2519__Right posterior segmental bronchial tree",
+        "recordId": "bp3d:FMA68213",
+        "sourceMeshId": "FJ2519",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68213",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2520",
+    "conceptId": "FMA68211",
+    "name": "Right apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2520.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2520",
+        "nodeName": "partof:FJ2520__Right apical segmental bronchial tree",
+        "recordId": "bp3d:FMA68211",
+        "sourceMeshId": "FJ2520",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68211",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2521",
+    "conceptId": "FMA68211",
+    "name": "Right apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2521.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2521",
+        "nodeName": "partof:FJ2521__Right apical segmental bronchial tree",
+        "recordId": "bp3d:FMA68211",
+        "sourceMeshId": "FJ2521",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68211",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2522",
+    "conceptId": "FMA68211",
+    "name": "Right apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2522.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2522",
+        "nodeName": "partof:FJ2522__Right apical segmental bronchial tree",
+        "recordId": "bp3d:FMA68211",
+        "sourceMeshId": "FJ2522",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68211",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2523",
+    "conceptId": "FMA68211",
+    "name": "Right apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2523.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2523",
+        "nodeName": "partof:FJ2523__Right apical segmental bronchial tree",
+        "recordId": "bp3d:FMA68211",
+        "sourceMeshId": "FJ2523",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68211",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2524",
+    "conceptId": "FMA68211",
+    "name": "Right apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2524.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2524",
+        "nodeName": "partof:FJ2524__Right apical segmental bronchial tree",
+        "recordId": "bp3d:FMA68211",
+        "sourceMeshId": "FJ2524",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68211",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2525",
+    "conceptId": "FMA68211",
+    "name": "Right apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2525.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2525",
+        "nodeName": "partof:FJ2525__Right apical segmental bronchial tree",
+        "recordId": "bp3d:FMA68211",
+        "sourceMeshId": "FJ2525",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68211",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2526",
+    "conceptId": "FMA68211",
+    "name": "Right apical segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2526.obj",
+    "bindings": [
+      {
+        "assetId": "right-lung",
+        "meshId": "partof:FJ2526",
+        "nodeName": "partof:FJ2526__Right apical segmental bronchial tree",
+        "recordId": "bp3d:FMA68211",
+        "sourceMeshId": "FJ2526",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68211",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2527",
+    "conceptId": "FMA68233",
+    "name": "Left posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2527.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2527",
+        "nodeName": "partof:FJ2527__Left posterior basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68233",
+        "sourceMeshId": "FJ2527",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68233",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2528",
+    "conceptId": "FMA68233",
+    "name": "Left posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2528.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2528",
+        "nodeName": "partof:FJ2528__Left posterior basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68233",
+        "sourceMeshId": "FJ2528",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68233",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2529",
+    "conceptId": "FMA68233",
+    "name": "Left posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2529.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2529",
+        "nodeName": "partof:FJ2529__Left posterior basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68233",
+        "sourceMeshId": "FJ2529",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68233",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2530",
+    "conceptId": "FMA68233",
+    "name": "Left posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2530.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2530",
+        "nodeName": "partof:FJ2530__Left posterior basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68233",
+        "sourceMeshId": "FJ2530",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68233",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2531",
+    "conceptId": "FMA68233",
+    "name": "Left posterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2531.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2531",
+        "nodeName": "partof:FJ2531__Left posterior basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68233",
+        "sourceMeshId": "FJ2531",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68233",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2532",
+    "conceptId": "FMA68232",
+    "name": "Left lateral basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2532.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2532",
+        "nodeName": "partof:FJ2532__Left lateral basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68232",
+        "sourceMeshId": "FJ2532",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68232",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2533",
+    "conceptId": "FMA68232",
+    "name": "Left lateral basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2533.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2533",
+        "nodeName": "partof:FJ2533__Left lateral basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68232",
+        "sourceMeshId": "FJ2533",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68232",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2534",
+    "conceptId": "FMA68232",
+    "name": "Left lateral basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2534.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2534",
+        "nodeName": "partof:FJ2534__Left lateral basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68232",
+        "sourceMeshId": "FJ2534",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68232",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2535",
+    "conceptId": "FMA68231",
+    "name": "Left anterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2535.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2535",
+        "nodeName": "partof:FJ2535__Left anterior basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68231",
+        "sourceMeshId": "FJ2535",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68231",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2536",
+    "conceptId": "FMA68231",
+    "name": "Left anterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2536.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2536",
+        "nodeName": "partof:FJ2536__Left anterior basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68231",
+        "sourceMeshId": "FJ2536",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68231",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2537",
+    "conceptId": "FMA68230",
+    "name": "Left medial basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2537.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2537",
+        "nodeName": "partof:FJ2537__Left medial basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68230",
+        "sourceMeshId": "FJ2537",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68230",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2538",
+    "conceptId": "FMA68231",
+    "name": "Left anterior basal segmental bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2538.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2538",
+        "nodeName": "partof:FJ2538__Left anterior basal segmental bronchial tree",
+        "recordId": "bp3d:FMA68231",
+        "sourceMeshId": "FJ2538",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68231",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2539",
+    "conceptId": "FMA68418",
+    "name": "Right main bronchus proper",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2539.obj",
+    "bindings": [
+      {
+        "assetId": "respiratory-airways",
+        "meshId": "partof:FJ2539",
+        "nodeName": "partof:FJ2539__Right main bronchus proper",
+        "recordId": "bp3d:FMA68418",
+        "sourceMeshId": "FJ2539",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68418",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2540",
+    "conceptId": "FMA68226",
+    "name": "Superior lingular bronchial tree",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2540.obj",
+    "bindings": [
+      {
+        "assetId": "left-lung",
+        "meshId": "partof:FJ2540",
+        "nodeName": "partof:FJ2540__Superior lingular bronchial tree",
+        "recordId": "bp3d:FMA68226",
+        "sourceMeshId": "FJ2540",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA68226",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2541",
+    "conceptId": "FMA7394",
+    "name": "Trachea",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2541.obj",
+    "bindings": [
+      {
+        "assetId": "respiratory-airways",
+        "meshId": "partof:FJ2541",
+        "nodeName": "partof:FJ2541__Trachea",
+        "recordId": "bp3d:FMA7394",
+        "sourceMeshId": "FJ2541",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA7394",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2556",
+    "conceptId": "FMA59513",
+    "name": "Left lateral nasal cartilage",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2556.obj",
+    "bindings": [
+      {
+        "assetId": "external-nose-components",
+        "meshId": "partof:FJ2556",
+        "nodeName": "partof:FJ2556__Left lateral nasal cartilage",
+        "recordId": "bp3d:FMA59513",
+        "sourceMeshId": "FJ2556",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA59513",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2557",
+    "conceptId": "FMA59503",
+    "name": "Septal nasal cartilage",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2557.obj",
+    "bindings": []
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2558",
+    "conceptId": "FMA59512",
+    "name": "Right lateral nasal cartilage",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2558.obj",
+    "bindings": [
+      {
+        "assetId": "external-nose-components",
+        "meshId": "partof:FJ2558",
+        "nodeName": "partof:FJ2558__Right lateral nasal cartilage",
+        "recordId": "bp3d:FMA59512",
+        "sourceMeshId": "FJ2558",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA59512",
+        "systemIds": [
+          "system:respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ2655",
+    "conceptId": "FMA4706",
+    "name": "Coronary sinus",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ2655.obj",
+    "bindings": [
+      {
+        "assetId": "heart",
+        "meshId": "partof:FJ2655",
+        "nodeName": "partof:FJ2655__Coronary sinus",
+        "recordId": "bp3d:FMA4706",
+        "sourceMeshId": "FJ2655",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA4706",
+        "systemIds": [
+          "system:cardiovascular"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ3131",
+    "conceptId": "FMA13295",
+    "name": "Diaphragm",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ3131.obj",
+    "bindings": []
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ3144",
+    "conceptId": "FMA15572",
+    "name": "Left ureter",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ3144.obj",
+    "bindings": [
+      {
+        "assetId": "urinary-tract",
+        "meshId": "partof:FJ3144",
+        "nodeName": "partof:FJ3144__Left ureter",
+        "recordId": "bp3d:FMA15572",
+        "sourceMeshId": "FJ3144",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA15572",
+        "systemIds": [
+          "system:urinary"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ3145",
+    "conceptId": "FMA7205",
+    "name": "Left kidney",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ3145.obj",
+    "bindings": [
+      {
+        "assetId": "left-kidney",
+        "meshId": "partof:FJ3145",
+        "nodeName": "partof:FJ3145__Left kidney",
+        "recordId": "bp3d:FMA7205",
+        "sourceMeshId": "FJ3145",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA7205",
+        "systemIds": [
+          "system:urinary"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ3146",
+    "conceptId": "FMA15571",
+    "name": "Right ureter",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ3146.obj",
+    "bindings": [
+      {
+        "assetId": "urinary-tract",
+        "meshId": "partof:FJ3146",
+        "nodeName": "partof:FJ3146__Right ureter",
+        "recordId": "bp3d:FMA15571",
+        "sourceMeshId": "FJ3146",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA15571",
+        "systemIds": [
+          "system:urinary"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ3147",
+    "conceptId": "FMA7204",
+    "name": "Right kidney",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ3147.obj",
+    "bindings": [
+      {
+        "assetId": "right-kidney",
+        "meshId": "partof:FJ3147",
+        "nodeName": "partof:FJ3147__Right kidney",
+        "recordId": "bp3d:FMA7204",
+        "sourceMeshId": "FJ3147",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA7204",
+        "systemIds": [
+          "system:urinary"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ3148",
+    "conceptId": "FMA19667",
+    "name": "Urethra",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ3148.obj",
+    "bindings": [
+      {
+        "assetId": "urinary-tract",
+        "meshId": "partof:FJ3148",
+        "nodeName": "partof:FJ3148__Urethra",
+        "recordId": "bp3d:FMA19667",
+        "sourceMeshId": "FJ3148",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA19667",
+        "systemIds": [
+          "system:urinary"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ3149",
+    "conceptId": "FMA15900",
+    "name": "Urinary bladder",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ3149.obj",
+    "bindings": [
+      {
+        "assetId": "urinary-tract",
+        "meshId": "partof:FJ3149",
+        "nodeName": "partof:FJ3149__Urinary bladder",
+        "recordId": "bp3d:FMA15900",
+        "sourceMeshId": "FJ3149",
+        "sourceTree": "partof",
+        "sourceAnatomicalId": "bp3d:FMA15900",
+        "systemIds": [
+          "system:urinary"
+        ]
+      }
+    ]
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ3263",
+    "conceptId": "FMA54738",
+    "name": "Left inferior nasal concha",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ3263.obj",
+    "bindings": []
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ3272",
+    "conceptId": "FMA53648",
+    "name": "Left nasal bone",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ3272.obj",
+    "bindings": []
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ3369",
+    "conceptId": "FMA54737",
+    "name": "Right inferior nasal concha",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ3369.obj",
+    "bindings": []
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ3378",
+    "conceptId": "FMA53647",
+    "name": "Right nasal bone",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ3378.obj",
+    "bindings": []
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ3481",
+    "conceptId": "FMA70493",
+    "name": "Ureteric segment of left renal artery",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ3481.obj",
+    "bindings": []
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ3581",
+    "conceptId": "FMA70492",
+    "name": "Ureteric segment of right renal artery",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ3581.obj",
+    "bindings": []
+  },
+  {
+    "tree": "partof",
+    "meshId": "partof:FJ3582",
+    "conceptId": "FMA70492",
+    "name": "Ureteric segment of right renal artery",
+    "downloaded": true,
+    "file": "third-party/bodyparts3d/acquisitions/partof-v1/meshes/FJ3582.obj",
+    "bindings": []
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "modelId": "79149850d98842f981a1c60e7498413b",
+  "title": "Lungs - normal study",
+  "author": "valchanov",
+  "sourceUrl": "https://sketchfab.com/3d-models/lungs-normal-study-79149850d98842f981a1c60e7498413b",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "licenseEvidence": "Live model page lists CC Attribution and links directly to CC BY 4.0.",
+  "sourceDescription": "Publisher describes CT-derived geometry at 2 mm slice thickness.",
+  "additionalAuthorEvidence": "Live page author comment describes segmenting air within lungs from a cardiological patient CT dataset and converting it to STL.",
+  "anatomicalSuitability": "Not accepted for the requested lung tissue surface role: one connected air-segmentation mesh includes both lung-shaped volumes and proximal airway, without separately labeled organs or lobes. Geometry integrity alone does not validate tissue semantics.",
+  "downloadStatus": "User supplied official-download ZIP at third-party/lungs-normal-study.zip; nested archive CRC and STL integrity checked.",
+  "alignmentStatus": "Native coordinates compared with existing source lung/airway coordinates. No units, orientation metadata or corresponding named landmarks supplied; anatomical registration not established. No runtime transform applied.",
+  "integrationStatus": "Not integrated. Candidate retained unmodified outside public runtime assets. All 38 baseline mesh, manifest, identity-index and attribution files hash-identical.",
+  "nextSteps": [
+    "Select tissue-surface assets with explicit anatomy, laterality and units, or obtain source segmentation/landmarks and anatomical review for this candidate.",
+    "Do not relabel this air segmentation as pleura or split it into invented lobes."
+  ]
+}

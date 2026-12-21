@@ -1,0 +1,22 @@
+{
+  "url": "http://127.0.0.1:3277",
+  "respiratory": {
+    "availableIdentities": 82,
+    "loadedIdentities": 82,
+    "visibleIdentities": 82,
+    "unavailableChecklistEntries": 15,
+    "screenshot": "output/respiratory-audit.png"
+  },
+  "urinary": {
+    "availableIdentities": 6,
+    "loadedIdentities": 6,
+    "visibleIdentities": 6,
+    "unavailableChecklistEntries": 0,
+    "screenshot": "output/urinary-audit.png"
+  },
+  "consoleErrors": 0,
+  "warnings": [
+    "Existing THREE.Clock deprecation"
+  ],
+  "anatomicalAcceptance": "pending"
+}

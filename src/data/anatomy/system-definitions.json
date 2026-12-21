@@ -55,13 +55,25 @@
     "id": "system:respiratory",
     "name": "Respiratory system",
     "description": "Exchanges oxygen and carbon dioxide.",
-    "coverage": "Available lung components only. Lung surface coverage remains unresolved; upper airways are not integrated.",
+    "coverage": "Partial external nose skeleton, airways, lung-lobe component groups and breathing muscles. Lung/lobe surfaces, complete upper airways, pleura and microscopic structures remain unavailable.",
     "groups": [
       {
         "tree": "partof",
         "conceptId": "FMA7158",
         "name": "respiratory system"
       }
+    ],
+    "conceptIds": [
+      "bp3d:FMA13295",
+      "bp3d:FMA9756",
+      "bp3d:FMA9757",
+      "bp3d:FMA9758",
+      "bp3d:FMA59505",
+      "bp3d:FMA59506",
+      "bp3d:FMA59513",
+      "bp3d:FMA59512",
+      "bp3d:FMA53648",
+      "bp3d:FMA53647"
     ]
   },
   {
@@ -81,7 +93,7 @@
     "id": "system:urinary",
     "name": "Urinary system",
     "description": "Excretes wastes and regulates water balance.",
-    "coverage": "Two kidney meshes only. Ureters, bladder and urethra are not integrated.",
+    "coverage": "Both kidneys, both ureters, bladder and source urethra. One source body; anatomical review and variant coverage remain pending.",
     "groups": [
       {
         "tree": "partof",

@@ -1,0 +1,93 @@
+{
+  "archive": "third-party/lungs-normal-study.zip",
+  "archiveSha256": "3013773dadfc337c2e3ddc9adc3f0fdeb11666bd0aa9c2a846d97d5ff9034599",
+  "nestedArchiveSha256": "a9f433aad20048904a3359974e28fa5eb7ab5a472df1022d25fc7ba3c7847b69",
+  "sourceFile": "third-party/lung-candidate/lung2.stl",
+  "sourceSha256": "9c1917db2f035e327103e4a5cd02ccf61d306502fcef397b457c83cad39e5e1b",
+  "archiveCrcVerified": true,
+  "packageMembers": [
+    "lung2.stl"
+  ],
+  "stlHeader": "Exported from Blender-2.79 (sub 0)",
+  "triangles": 905468,
+  "uniqueVerticesExact": 452588,
+  "finiteCoordinates": true,
+  "boundsSourceUnits": [
+    [
+      -167.40170288085938,
+      -93.98323059082031,
+      -135.15260314941406
+    ],
+    [
+      173.96119689941406,
+      119.32014465332031,
+      157.97314453125
+    ]
+  ],
+  "dimensionsSourceUnits": [
+    341.3629150390625,
+    213.30337524414062,
+    293.125732421875
+  ],
+  "edgeIncidence": {
+    "boundary": 0,
+    "nonManifold": 0
+  },
+  "zeroAreaTriangles": 0,
+  "connectedComponentsExactVertexWelding": 1,
+  "largestComponents": [
+    {
+      "vertices": 452588,
+      "triangles": 905468,
+      "boundsSourceUnits": [
+        [
+          -167.40170288085938,
+          -93.98323059082031,
+          -135.15260314941406
+        ],
+        [
+          173.96119689941406,
+          119.32014465332031,
+          157.97314453125
+        ]
+      ]
+    }
+  ],
+  "reference": {
+    "units": "mm",
+    "coordinates": "Original source XYZ, before (x,z,-y) glTF conversion",
+    "bounds": [
+      [
+        -116.54,
+        -177.871,
+        1014.59
+      ],
+      [
+        125.432,
+        -20.3139,
+        1395.44
+      ]
+    ],
+    "dimensions": [
+      241.972,
+      157.55710000000002,
+      380.85
+    ]
+  },
+  "registration": {
+    "nativeCoordinateAabbOverlapVolume": 0.0,
+    "candidateToReferenceSpanRatios": [
+      1.4107537857233998,
+      1.3538163322639258,
+      0.7696618942414992
+    ],
+    "sharedCoordinateFrameEstablished": false,
+    "unitsSpecified": false,
+    "anatomicalLandmarksSpecified": false,
+    "transformApplied": null,
+    "note": "AABB/extent diagnostics only. Similar bounding boxes or a fitted affine transform cannot validate anatomical registration across specimens."
+  },
+  "semantics": "Publisher author describes intrapulmonary air segmentation, not segmented pleural tissue.",
+  "decision": "Not suitable for integration as validated lung tissue surfaces at this checkpoint.",
+  "runtimeChanges": false
+}

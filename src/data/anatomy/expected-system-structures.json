@@ -1,0 +1,184 @@
+{
+  "system:respiratory": [
+    {
+      "name": "External nose surface",
+      "conceptIds": [],
+      "note": "No exact mesh identified in retained archive headers; component anatomy may exist."
+    },
+    {
+      "name": "Nasal cavity",
+      "conceptIds": [],
+      "note": "No exact mesh identified in retained archive headers; component anatomy may exist."
+    },
+    {
+      "name": "Paranasal sinuses",
+      "conceptIds": [],
+      "note": "No exact mesh identified in retained archive headers; component anatomy may exist."
+    },
+    {
+      "name": "Pharynx",
+      "conceptIds": [],
+      "note": "No exact mesh identified in retained archive headers; component anatomy may exist."
+    },
+    {
+      "name": "Larynx",
+      "conceptIds": [],
+      "note": "No exact mesh identified in retained archive headers; component anatomy may exist."
+    },
+    {
+      "name": "Trachea",
+      "conceptIds": [
+        "bp3d:FMA7394"
+      ],
+      "note": "Publisher identity; specialist anatomical acceptance pending."
+    },
+    {
+      "name": "Right main bronchus (proper component)",
+      "conceptIds": [
+        "bp3d:FMA68418"
+      ],
+      "note": "Publisher identity; specialist anatomical acceptance pending."
+    },
+    {
+      "name": "Left main bronchus",
+      "conceptIds": [
+        "bp3d:FMA7396"
+      ],
+      "note": "Publisher identity; specialist anatomical acceptance pending."
+    },
+    {
+      "name": "Bronchial branches",
+      "conceptIds": [
+        "bp3d:FMA68211",
+        "bp3d:FMA68212",
+        "bp3d:FMA68213",
+        "bp3d:FMA68214",
+        "bp3d:FMA68215",
+        "bp3d:FMA68216",
+        "bp3d:FMA68218",
+        "bp3d:FMA68220",
+        "bp3d:FMA68221",
+        "bp3d:FMA68222",
+        "bp3d:FMA68223",
+        "bp3d:FMA68225",
+        "bp3d:FMA68228",
+        "bp3d:FMA68230",
+        "bp3d:FMA68231",
+        "bp3d:FMA68232",
+        "bp3d:FMA68233",
+        "bp3d:FMA68321"
+      ],
+      "note": "Publisher identity; specialist anatomical acceptance pending."
+    },
+    {
+      "name": "Bronchioles",
+      "conceptIds": [],
+      "note": "No exact mesh identified in retained archive headers; component anatomy may exist."
+    },
+    {
+      "name": "Right lung surface",
+      "conceptIds": [],
+      "note": "No exact mesh identified in retained archive headers; component anatomy may exist."
+    },
+    {
+      "name": "Left lung surface",
+      "conceptIds": [],
+      "note": "No exact mesh identified in retained archive headers; component anatomy may exist."
+    },
+    {
+      "name": "Right superior lobe surface",
+      "conceptIds": [],
+      "note": "No exact mesh identified in retained archive headers; component anatomy may exist."
+    },
+    {
+      "name": "Right middle lobe surface",
+      "conceptIds": [],
+      "note": "No exact mesh identified in retained archive headers; component anatomy may exist."
+    },
+    {
+      "name": "Right inferior lobe surface",
+      "conceptIds": [],
+      "note": "No exact mesh identified in retained archive headers; component anatomy may exist."
+    },
+    {
+      "name": "Left superior lobe surface",
+      "conceptIds": [],
+      "note": "No exact mesh identified in retained archive headers; component anatomy may exist."
+    },
+    {
+      "name": "Left inferior lobe surface",
+      "conceptIds": [],
+      "note": "No exact mesh identified in retained archive headers; component anatomy may exist."
+    },
+    {
+      "name": "Alveoli",
+      "conceptIds": [],
+      "note": "No exact mesh identified in retained archive headers; component anatomy may exist."
+    },
+    {
+      "name": "Pleura",
+      "conceptIds": [],
+      "note": "No exact mesh identified in retained archive headers; component anatomy may exist."
+    },
+    {
+      "name": "Diaphragm",
+      "conceptIds": [
+        "bp3d:FMA13295"
+      ],
+      "note": "Publisher identity; specialist anatomical acceptance pending."
+    },
+    {
+      "name": "Intercostal muscles",
+      "conceptIds": [
+        "bp3d:FMA9756",
+        "bp3d:FMA9757",
+        "bp3d:FMA9758"
+      ],
+      "note": "Publisher identity; specialist anatomical acceptance pending."
+    }
+  ],
+  "system:urinary": [
+    {
+      "name": "Right kidney",
+      "conceptIds": [
+        "bp3d:FMA7204"
+      ],
+      "note": "Publisher identity; specialist anatomical acceptance pending."
+    },
+    {
+      "name": "Left kidney",
+      "conceptIds": [
+        "bp3d:FMA7205"
+      ],
+      "note": "Publisher identity; specialist anatomical acceptance pending."
+    },
+    {
+      "name": "Right ureter",
+      "conceptIds": [
+        "bp3d:FMA15571"
+      ],
+      "note": "Publisher identity; specialist anatomical acceptance pending."
+    },
+    {
+      "name": "Left ureter",
+      "conceptIds": [
+        "bp3d:FMA15572"
+      ],
+      "note": "Publisher identity; specialist anatomical acceptance pending."
+    },
+    {
+      "name": "Urinary bladder",
+      "conceptIds": [
+        "bp3d:FMA15900"
+      ],
+      "note": "Publisher identity; specialist anatomical acceptance pending."
+    },
+    {
+      "name": "Urethra",
+      "conceptIds": [
+        "bp3d:FMA19667"
+      ],
+      "note": "Publisher identity; specialist anatomical acceptance pending."
+    }
+  ]
+}

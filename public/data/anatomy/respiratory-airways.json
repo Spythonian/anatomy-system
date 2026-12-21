@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "assetId": "respiratory-airways",
+  "modelUrl": "/models/bodyparts3d/respiratory-airways.glb",
+  "records": [
+    {
+      "id": "bp3d:FMA7394",
+      "name": "Trachea",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA7396",
+      "name": "Left main bronchus",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bp3d:FMA68418",
+      "name": "Right main bronchus proper",
+      "type": "structure",
+      "functions": [],
+      "parentIds": [],
+      "relatedStructureIds": [],
+      "systemIds": [
+        "system:respiratory"
+      ],
+      "referenceIds": [
+        "bp3d",
+        "body-systems",
+        "bp3d-memberships"
+      ],
+      "simplifications": [],
+      "identityStatus": "publisher-mapped",
+      "review": {
+        "status": "pending"
+      }
+    }
+  ],
+  "bindings": [
+    {
+      "meshId": "partof:FJ2541",
+      "nodeName": "partof:FJ2541__Trachea",
+      "recordId": "bp3d:FMA7394",
+      "sourceMeshId": "FJ2541",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7394",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2450",
+      "nodeName": "partof:FJ2450__Left main bronchus",
+      "recordId": "bp3d:FMA7396",
+      "sourceMeshId": "FJ2450",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA7396",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    },
+    {
+      "meshId": "partof:FJ2539",
+      "nodeName": "partof:FJ2539__Right main bronchus proper",
+      "recordId": "bp3d:FMA68418",
+      "sourceMeshId": "FJ2539",
+      "sourceTree": "partof",
+      "sourceAnatomicalId": "bp3d:FMA68418",
+      "systemIds": [
+        "system:respiratory"
+      ]
+    }
+  ]
+}

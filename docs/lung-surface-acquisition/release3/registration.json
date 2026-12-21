@@ -1,0 +1,44 @@
+{
+  "method": "Trimmed rigid ICP of tracheal surface vertices; no scale, reflection or deformation. Diagnostic only; independent bronchial/diaphragm relationships require verification.",
+  "rotation": [
+    [
+      0.9999864570931382,
+      -0.004238116540840504,
+      -0.003020595719325317
+    ],
+    [
+      0.004418046909092654,
+      0.9980485606393845,
+      0.06228604552516028
+    ],
+    [
+      0.0027507256901423,
+      -0.062298547124628706,
+      0.9980537683583678
+    ]
+  ],
+  "translationMm": [
+    3.732091252291,
+    -78.93607058179165,
+    -24.90065357648973
+  ],
+  "tracheaResidualMm": {
+    "median": 0.914006189229926,
+    "p95": 6.1132888294539685,
+    "max": 9.439121781106143
+  },
+  "scale": 1,
+  "accepted": false,
+  "bronchialTreeIndependentResidualMm": {
+    "candidateToReferenceMedian": 8.18620356276779,
+    "candidateToReferenceP95": 28.167191550990005,
+    "referenceToCandidateMedian": 5.5037114076630225,
+    "referenceToCandidateP95": 17.78937196928574
+  },
+  "diaphragmIndependentResidualMm": {
+    "candidateToReferenceMedian": 5.743116776082466,
+    "candidateToReferenceP95": 22.043291411989884,
+    "referenceToCandidateMedian": 4.708174697776279,
+    "referenceToCandidateP95": 12.197007321769027
+  }
+}

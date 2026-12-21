@@ -110,5 +110,29 @@
     "identitiesAndAttributesBitExact": true,
     "bytes": 8652,
     "sha256": "d5219a278d219511299e0f77fb62d8cf34f124722486240d60f7cd93e44db0c4"
+  },
+  {
+    "id": "respiratory-airways",
+    "meshes": 3,
+    "triangles": 13600,
+    "identitiesAndAttributesBitExact": true,
+    "bytes": 189280,
+    "sha256": "5baa938aa627abe5c5da50e2914ca1e5861ec4b3cea00a7fb8213814b2472634"
+  },
+  {
+    "id": "urinary-tract",
+    "meshes": 4,
+    "triangles": 4652,
+    "identitiesAndAttributesBitExact": true,
+    "bytes": 75172,
+    "sha256": "0b7b986cf809426c372861e5fff25a2f915a45a07b98b69815494e173a3f0a55"
+  },
+  {
+    "id": "external-nose-components",
+    "meshes": 4,
+    "triangles": 1680,
+    "identitiesAndAttributesBitExact": true,
+    "bytes": 34884,
+    "sha256": "c5af067177b6b007db329213a09002de2d91ff2d786887115cdbf79efaeed1b0"
   }
 ]

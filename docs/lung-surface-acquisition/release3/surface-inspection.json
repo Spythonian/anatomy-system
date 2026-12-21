@@ -1,0 +1,117 @@
+[
+  {
+    "id": "FMA7333",
+    "publisherName": "upper lobe of right lung",
+    "sourceFile": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA7333.obj",
+    "sha256": "df7dd723ba18e8fe663152d9a22f290bb5548a12d0982e2c55416befa53c4543",
+    "vertices": 3978,
+    "triangles": 6078,
+    "finitePositions": true,
+    "boundsSourceMm": [
+      [
+        -116.002,
+        -181.058,
+        1183.27
+      ],
+      [
+        -7.12815,
+        -27.383,
+        1372.38
+      ]
+    ],
+    "boundaryEdgesBySourceVertexIndex": 1806,
+    "nonManifoldEdgesBySourceVertexIndex": 0
+  },
+  {
+    "id": "FMA7383",
+    "publisherName": "middle lobe of lung",
+    "sourceFile": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA7383.obj",
+    "sha256": "9336a11328886cd6e3c066d216539e6e195044a5de09e817b0b6695cd2ad7724",
+    "vertices": 3726,
+    "triangles": 4694,
+    "finitePositions": true,
+    "boundsSourceMm": [
+      [
+        -121.349,
+        -197.439,
+        1160.83
+      ],
+      [
+        -5.71029,
+        -51.2323,
+        1266.29
+      ]
+    ],
+    "boundaryEdgesBySourceVertexIndex": 2340,
+    "nonManifoldEdgesBySourceVertexIndex": 0
+  },
+  {
+    "id": "FMA7337",
+    "publisherName": "lower lobe of right lung",
+    "sourceFile": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA7337.obj",
+    "sha256": "07d009c0f8f27fe51826f7f97ed85ef2085be919ddfd7b1e760cc42ee6b79e7d",
+    "vertices": 7375,
+    "triangles": 13118,
+    "finitePositions": true,
+    "boundsSourceMm": [
+      [
+        -128.054,
+        -190.638,
+        1118.04
+      ],
+      [
+        -1.5859,
+        -16.4378,
+        1297.02
+      ]
+    ],
+    "boundaryEdgesBySourceVertexIndex": 1800,
+    "nonManifoldEdgesBySourceVertexIndex": 0
+  },
+  {
+    "id": "FMA7370",
+    "publisherName": "upper lobe of left lung",
+    "sourceFile": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA7370.obj",
+    "sha256": "f035beaeb26687be4d480234c8a723371f08a4876b3dfabd84cb7edd5eee3e3f",
+    "vertices": 5179,
+    "triangles": 8130,
+    "finitePositions": true,
+    "boundsSourceMm": [
+      [
+        5.3392,
+        -196.705,
+        1165.47
+      ],
+      [
+        119.017,
+        -29.1877,
+        1373.47
+      ]
+    ],
+    "boundaryEdgesBySourceVertexIndex": 2048,
+    "nonManifoldEdgesBySourceVertexIndex": 0
+  },
+  {
+    "id": "FMA7371",
+    "publisherName": "lower lobe of left lung",
+    "sourceFile": "third-party/bodyparts3d/acquisitions/release3-lungs/FMA7371.obj",
+    "sha256": "6835d97626a8da61be4f35bcf93eb57f4019955a21ff00a7942ff2041be5392c",
+    "vertices": 6096,
+    "triangles": 8860,
+    "finitePositions": true,
+    "boundsSourceMm": [
+      [
+        16.0421,
+        -195.425,
+        1114.65
+      ],
+      [
+        125.315,
+        -17.3328,
+        1307.82
+      ]
+    ],
+    "boundaryEdgesBySourceVertexIndex": 2950,
+    "nonManifoldEdgesBySourceVertexIndex": 0
+  }
+]
